@@ -41,7 +41,13 @@ pip install -r requirements.txt
 python evaluate_all.py
 ```
 
-This prints every result in [WRITEUP.md](WRITEUP.md) from the saved readings in a few seconds. The one figure it leaves out is the student-maths copying test, which was an earlier idea. `--read` reads our own pages again on your GPUs.
+This prints every result in [WRITEUP.md](WRITEUP.md) from the saved readings in a few seconds. It leaves out two figures: the student-maths copying test, which was an earlier idea, and the full-size result on real handwriting (10 of 10 pairs), which was run by hand on a separate PC without its readings being added here. `--read` reads our own pages again on your GPUs.
+
+To repeat that full-size run, after `setup_gpu.sh`:
+
+```bash
+PATRAM_PYTHONPATH="$PWD/.patram_libs" python evaluate.py --set hand --read --bits 0 --saved answers_0.json
+```
 
 ## How it works
 

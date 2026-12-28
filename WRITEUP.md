@@ -62,9 +62,11 @@ Every value was right in 36 of 40 pairs, against 17 when asked once.
 | All offence sections right | 47 | 46 | 44 |
 | Police station right | 45 | 45 | 45 |
 | Accepted, and right | 32 of 32 | 31 of 32 | 30 of 30 |
-| Real handwriting: pairs with every value right | not run | 9 of 10 | 10 of 10 |
+| Real handwriting: pairs with every value right | 10 of 10* | 9 of 10 | 10 of 10 |
 | Patram's time per report (median) | 59 s | 74 s | 51 s |
 | Memory once loaded | 15.5 GB, two cards | 9.1 GB | 6.2 GB |
+
+\*Run by hand on a separate PC. Its readings aren't in the repo, so the script doesn't print this figure. The README has the command to repeat it.
 
 ## Speed, and a cost legal aid can pay
 

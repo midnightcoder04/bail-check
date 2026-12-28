@@ -103,3 +103,6 @@ b000f603a3b87de6533272d043d76bdfbafa055c91142114ef7f4b00ccbb24fc  demo/static/in
 
 2026-12-28 22:25 IST wording on the home screen only; reading and scoring rules unchanged
 67790d844ea1b3a45e70add2f2443876de3954589906423a00a858be1af889c6  demo/static/index.html
+
+2026-12-28 22:45 IST evaluate_all.py also prints a full-size run on hand/ if its readings (answers_0.json) are present; scoring rules unchanged
+fcbd64241352f5246edca19aa465eb87ce92fef245192bf26b2899fd2c30bba9  repo_src/evaluate_all.py

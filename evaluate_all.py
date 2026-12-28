@@ -18,6 +18,7 @@ for s, t in own:
         env['STRUCK'] = '0'; run(t + ' (AS FIRST SCORED)', 'evaluate.py', '--set', s, '-v', '--price', PRICE); env['STRUCK'] = '1'; t += ' (with the crossed-out rule, added after seeing page hand10)'
     run(t, 'evaluate.py', '--set', s, '-v', '--price', PRICE)
 if os.path.exists(f'{H}/hand/answers_4.json'): run('COMPRESSION, whole pipeline: OWN PAGES 2 again with Patram at 4-bit', 'evaluate.py', '--set', 'hand', '-v', '--price', PRICE, '--saved', 'answers_4.json')
+if os.path.exists(f'{H}/hand/answers_0.json'): run('COMPRESSION, whole pipeline: OWN PAGES 2 again with Patram at full size', 'evaluate.py', '--set', 'hand', '-v', '--price', PRICE, '--saved', 'answers_0.json')
 p = f'{B}/compression.json'
 if os.path.exists(p): run('COMPRESSION: accuracy, speed and memory of Patram at full size, 8-bit and 4-bit', 'compress_score.py', cwd=B)
 print(f'\nCost uses Rs {PRICE} an hour: two T4 cards at Rs 30 each, before tax, E2E Networks list price on 28 Dec 2026. Set GPU_PRICE (rupees an hour) to change it.')
