@@ -47,7 +47,7 @@ This prints every result in [WRITEUP.md](WRITEUP.md) from the saved readings in 
 
 1. **Patram reads each value several ways.** It gets narrow questions on enlarged crops, plus full copies. The offences are written in two places on the form, so it reads both.
 2. **Plain code combines the readings** and rejects section numbers that don't exist.
-3. **Every value gets a status.** *Accepted* means Patram read the same list in both places, or a second small model (Qwen3.5-4B) agrees. Otherwise it is *Check this*, or *Not readable* when Patram answers "I don't know" to a direct question. In the app, these show as *Needs you*, and **How was this read?** lists every reading behind a value.
+3. **Every value gets a status.** *Accepted* means Patram read the same list in both places, or a second small model (Qwen3.5-4B) agrees. Otherwise it is *Check this*, or *Not readable* when Patram answers "I don't know" to a direct question. On screen, both appear under **Action needed** as *Confirm*, and **Show readings** lists every reading behind a value.
 4. **The two papers are compared.** A value nobody confirmed is never compared. When the two numbers are easy to confuse in handwriting, such as 498A and 498, you see both papers side by side instead of a claim that they differ.
 
 | File | What it does |
@@ -68,7 +68,7 @@ This prints every result in [WRITEUP.md](WRITEUP.md) from the saved readings in 
 - English only.
 - The new law (BNS) and bracketed sub-sections were tested only on made-up pages.
 - Bail orders were all made up by us, because real ones are not public.
-- The FIR number ("P.S. Case No." on West Bengal orders) is not the court's own case number. If the order doesn't clearly label the number, the app asks you.
+- The FIR number ("P.S. Case No." on West Bengal orders) is not the court's own case number. If the order doesn't clearly label the number, a person has to confirm it.
 - This is a reading aid, not legal advice. Free legal aid in India: call 15100 (NALSA).
 
 ## Data and privacy

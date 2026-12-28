@@ -90,3 +90,7 @@ ccac6c8461b1ab462a104ff63046d0d8392d1b2bbe4622a67bae222a0f9b43c1  demo/release.p
 2026-12-28 21:21 IST cost shown in rupees at Rs 60 an hour; readings and scoring rules unchanged
 2472bd83750d047f9c5855aa75d2aaae5d41477dfb283be3995db6b45619fbb1  demo/evaluate.py
 14ae31b254d77f6cdfa16af28625ab77c2b55ebbc29ea96a9b82b1ee5c2fec74  repo_src/evaluate_all.py
+
+2026-12-28 21:28 IST screen layout and wording only; reading and scoring rules unchanged
+8345fbe25c1e1803febe5b406f4e35abcba00e7d13b858690a98a05b96a82511  demo/static/index.html
+087a4c5ae1f48c60d6d4a9e553bc2a66d5e3f6e54c36b0a6931439f9623c5b75  demo/reader.py

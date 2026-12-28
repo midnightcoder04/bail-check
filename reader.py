@@ -101,7 +101,7 @@ def read_fir(src, doc, listed=True, progress=lambda: None):
     if 'informationreport' not in head and 'firstinformation' not in head: notes.append('This page does not look like a First Information Report, so treat every value with care.')
     law = brackets(n, out) if more else None; y = int(out['year']['value'] or 0); newlaw = law == 'BNS' or law is None and (y >= 2025 or (y == 2024 and bool(re.search(r'\bB\s?\.?\s?N\s?\.?\s?S\b', plain(p('topcopy')) + plain(p('copy'))))))
     if newlaw:          # the Indian Penal Code was replaced on 1 July 2024; the section rules here were only tested on the old numbers
-        notes.append('This report uses the new criminal law (BNS). The tool has only been tested on a few made-up pages of this kind, so read the sections yourself too.')
+        notes.append('This report uses the new criminal law (BNS), which was tested only on a few made-up pages. Read the sections on the page too.')
         if out['sections']['status'] == 'accept' and not more: out['sections'].update(status='check this', why='New law, not tested')
     if STRUCK and struck(n) >= 2: out['sections'] = cell(None, 'not readable', 'Patram marks these numbers as crossed out or illegible')
     return dict(fields=out, trace=trace_fir(n.a, law), notes=notes, newlaw=newlaw, law=law or ('BNS' if newlaw else 'IPC'), seconds={m: round(sum(x['seconds'] for x in a.values()), 1) for m, a in n.a.items()}, answers=n.a)
