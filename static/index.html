@@ -49,13 +49,13 @@ canvas{display:block;width:100%;height:auto;border:1px solid var(--line);border-
 
 section.band{border-top:1px solid var(--line);padding:36px 0}
 section.band h2+p{margin-top:4px}
-.list{list-style:none;padding:0;margin-top:14px;border-top:1px solid var(--line)}
-.ex{width:100%;display:grid;grid-template-columns:220px 1fr 170px;gap:16px;align-items:center;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:12px 4px}
-.ex:hover:not(:disabled){background:var(--bg)}
-.ex:hover:not(:disabled) b{text-decoration:underline}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:16px}
+.ex{display:flex;flex-direction:column;gap:6px;text-align:left;background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px}
+.ex:hover:not(:disabled){border-color:var(--blue)}
 .ex:disabled{opacity:.6}
-.ex b{font-weight:600;color:var(--blue)}
-.ex>span:not(.tag){color:var(--soft);font-size:15px}
+.ex b{font-weight:600;line-height:1.35}
+.ex>span:not(.tag){color:var(--soft);font-size:15px;line-height:1.45}
+.ex .tag{margin-top:auto;padding-top:6px}
 .tag{font-size:14px;font-weight:600;white-space:nowrap}
 .tag.red{color:var(--red)}.tag.amber{color:var(--amber)}.tag.green{color:var(--green)}
 
@@ -136,8 +136,9 @@ dialog::backdrop{background:rgba(20,25,32,.55)}
 .sheet{position:relative}.sheet img{display:block;width:100%}
 .mark{position:absolute;border:2px solid var(--blue);background:rgba(26,86,196,.08);border-radius:3px}
 
+@media(max-width:940px){.cards{grid-template-columns:1fr 1fr}}
 @media(max-width:720px){.wrap{padding-left:16px;padding-right:16px}h1{font-size:26px}.pair,.howbox{grid-template-columns:1fr}
-.ex{grid-template-columns:1fr;gap:2px}.todo>li{grid-template-columns:1fr;gap:2px}
+.cards{grid-template-columns:1fr}.todo>li{grid-template-columns:1fr;gap:2px}
 .cmp,.cmp tbody,.cmp tr,.cmp td{display:block;width:100%}.cmp thead,.cmp colgroup{display:none}.cmp td{border:0;padding:5px 0}.cmp tr.main{border-top:1px solid var(--line);padding:10px 0}.cmp tbody tr.main:first-child{border-top:0}.cmp td[data-h]:before{content:attr(data-h);display:block;font-size:13px;color:var(--soft)}.scroll{overflow-x:auto}}
 @media print{.top,.link,.ask,.btn,footer{display:none!important}}
 </style>
@@ -158,7 +159,7 @@ dialog::backdrop{background:rgba(20,25,32,.55)}
   </div>
   <section class="band" id="examples"><div class="wrap">
     <h2>Examples</h2><p class="soft">Made-up police reports and bail orders.</p>
-    <div class="list" id="cases"></div>
+    <div class="cards" id="cases"></div>
     <p class="soft small" id="source" style="margin-top:12px"></p>
   </div></section>
   <section class="band" id="yours"><div class="wrap">
