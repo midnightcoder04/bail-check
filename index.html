@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bail Check</title>
+<style>
+:root{--ink:#1c1e21;--soft:#5c636b;--line:#e1e4e8;--bg:#f7f8f9;--blue:#1a56c4;--blue-d:#14459f;
+--red:#b3261e;--red-bg:#fdf3f2;--red-l:#efc9c6;--amber:#855000;--amber-bg:#fef9ed;--amber-l:#ecd9ac;--green:#1b6e3c;--green-bg:#f2f9f4;--green-l:#c3e0cd}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;color:var(--ink);background:#f4f6f9}
+h1,h2,h3,p,figure,ol,ul,dl,dd{margin:0}
+h1{font-size:30px;line-height:1.25;font-weight:650}
+h2{font-size:20px;line-height:1.35;font-weight:650}
+h3{font-size:16px;line-height:1.4;font-weight:600}
+a{color:var(--blue)}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #8fb0f2;outline-offset:2px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+.soft{color:var(--soft)}
+.small{font-size:14px}
+[hidden]{display:none!important}
+
+.top{border-bottom:1px solid var(--line);background:#fff}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 24px;padding-top:14px;padding-bottom:14px}
+.brand{font-weight:700;font-size:18px;color:var(--ink);text-decoration:none;margin-right:auto}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 22px}
+.top nav a{color:var(--soft);text-decoration:none;font-size:15px}
+.top nav a:hover{color:var(--ink);text-decoration:underline}
+
+.btn{display:inline-block;border:1px solid var(--blue);background:var(--blue);color:#fff;border-radius:6px;padding:8px 16px;font-weight:600;text-decoration:none}
+.btn:hover:not(:disabled){background:var(--blue-d)}
+.btn:disabled{background:#eceef0;border-color:var(--line);color:var(--soft);cursor:not-allowed}
+.btn.plain{background:#fff;color:var(--ink);border-color:#c4c9cf}
+.btn.plain:hover{background:var(--bg)}
+.btn.sm{padding:6px 14px;font-size:15px}
+.link{border:0;background:none;padding:0;color:var(--blue);text-decoration:underline;font-size:14px;text-align:left}
+
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding-top:48px;padding-bottom:48px}
+.herobg{background:#fff;border-bottom:1px solid var(--line)}
+.hero h1{font-size:36px}
+.hero h1+p{margin-top:14px;font-size:18px;color:var(--soft)}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.demo{border:1px solid var(--line);border-radius:12px;padding:20px;background:#fff;box-shadow:0 6px 24px rgba(28,40,64,.08)}
+.demo .doc{border-radius:8px;padding:14px 16px;background:var(--bg)}
+.demo .doc+.doc{margin-top:12px}
+.demo h3{font-size:14px;color:var(--soft);display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.demo h3 b{color:var(--ink);font-size:16px}
+.demo .doc.bad h3 b{color:var(--red)}
+.demo figcaption{font-size:14px;color:var(--soft);margin-top:14px}
+canvas{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:4px;background:#fff}
+
+section.band{padding:36px 0 8px}
+section.band h2+p{margin-top:4px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:16px}
+.ex{display:flex;flex-direction:column;gap:6px;text-align:left;background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;transition:box-shadow .15s,border-color .15s}
+.ex:hover:not(:disabled){border-color:var(--blue);box-shadow:0 4px 16px rgba(28,40,64,.1)}
+.ex:disabled{opacity:.6}
+.ex b{font-weight:600;line-height:1.35}
+.ex>span:not(.tag){color:var(--soft);font-size:15px;line-height:1.45}
+.ex .tag{order:-1;align-self:flex-start;margin-bottom:4px}
+.tag{display:inline-block;font-size:14px;font-weight:600;white-space:nowrap;border-radius:20px;padding:2px 10px}
+.tag.red{color:var(--red);background:#fbe6e4}.tag.amber{color:var(--amber);background:#fdf0cf}.tag.green{color:var(--green);background:#e0f3e7}
+
+.steps{list-style:none;padding:0;margin-top:16px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:s}
+.steps li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;counter-increment:s;font-size:15px}
+.steps li:before{content:counter(s);display:flex;width:30px;height:30px;border-radius:50%;background:#e6eefc;color:var(--blue);font-weight:700;align-items:center;justify-content:center;margin-bottom:10px}
+.steps b{display:block;font-size:16px;margin-bottom:2px}
+
+.form{margin-top:16px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;align-items:end}
+.form label{font-weight:600;font-size:15px}
+.form label i,.need{font-style:normal;font-weight:400;font-size:14px;color:var(--soft);margin-left:6px}
+.form input,.form select{display:block;width:100%;margin-top:6px;border:1px solid #b5bbc2;border-radius:6px;padding:8px;background:#fff;font-weight:400}
+.form input:disabled,.form select:disabled{background:var(--bg);color:var(--soft);border-color:var(--line)}
+.form .btn{justify-self:start}
+.formnote{margin-top:12px;font-size:15px}
+
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-size:14px;color:var(--soft);font-weight:600;padding:0 20px 8px 0;vertical-align:bottom}
+td{border-top:1px solid var(--line);padding:14px 20px 14px 0;vertical-align:top}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0 14px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}
+.stat b{display:block;font-size:30px;line-height:1.2;font-weight:700}
+.stat b small{font-size:17px;font-weight:600;color:var(--soft)}
+.nums{margin:0 0 16px}
+.nums td,.nums th{padding:9px 16px 9px 0}
+.nums thead+tbody tr:first-child td{border-top:1px solid var(--line)}
+.nums td:not(:first-child),.nums th:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}
+#results .panel p+p{margin-top:6px}
+
+#status{padding:28px 0}
+progress{width:100%;height:8px;margin-top:10px}
+.err{color:var(--red);font-weight:600}
+
+.rhead{padding:22px 0 18px}
+.rhead a{font-size:15px}
+.rhead h1{font-size:28px;margin-top:8px}
+.sum{display:grid;grid-template-columns:310px 310px 1fr;gap:18px;align-items:stretch}
+.sum.one{grid-template-columns:310px 1fr}
+.paper{position:relative;display:flex;flex-direction:column;align-items:flex-start;border:1px solid var(--line);background:#fff;border-radius:12px;padding:10px 10px 12px;text-align:left;font-size:14px;color:var(--soft);cursor:zoom-in;transition:box-shadow .15s,border-color .15s}
+.paper:hover{border-color:var(--blue);box-shadow:0 6px 20px rgba(28,40,64,.14)}
+.paper .pic{position:relative;display:block;width:100%;height:250px;overflow:hidden;border-radius:6px;border:1px solid var(--line);margin-bottom:10px;background:#fff}
+.paper .in{position:relative;display:block;transition:transform .2s}
+.paper:hover .in{transform:scale(1.04)}
+.paper img{display:block;width:100%}
+.paper b{display:block;font-size:16px;color:var(--ink)}
+.paper .zoom{position:absolute;right:8px;bottom:8px;background:rgba(20,28,40,.82);color:#fff;border-radius:20px;padding:4px 12px 4px 9px;font-size:13px;font-weight:600;display:flex;gap:6px;align-items:center}
+.verdict{border:1px solid;border-radius:12px;padding:22px 24px;display:flex;flex-direction:column;align-items:flex-start}
+.verdict h2{font-size:24px}
+.verdict .btn{margin-top:auto}
+.verdict p:last-of-type{margin-bottom:16px}
+.verdict.stop{background:var(--red-bg);border-color:var(--red-l)}.verdict.stop h2{color:var(--red)}
+.verdict.look{background:var(--amber-bg);border-color:var(--amber-l)}.verdict.look h2{color:var(--amber)}
+.verdict.match{background:var(--green-bg);border-color:var(--green-l)}.verdict.match h2{color:var(--green)}
+.verdict p{margin-top:4px}
+
+.step{padding-top:32px}
+.group{margin-top:20px;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.group>h3{padding:12px 20px;font-size:17px;display:flex;gap:10px;align-items:center;background:var(--amber-bg);color:var(--amber);border-bottom:1px solid var(--amber-l)}
+.group>h3 span{background:var(--amber);color:#fff;border-radius:20px;min-width:24px;height:24px;padding:0 7px;font-size:14px;display:inline-flex;align-items:center;justify-content:center}
+.group.stop>h3{background:var(--red-bg);color:var(--red);border-bottom-color:var(--red-l)}.group.stop>h3 span{background:var(--red)}
+.group.calm>h3{background:var(--green-bg);color:var(--green);border-bottom-color:var(--green-l)}.group.calm>h3 span{background:var(--green)}
+.group table{width:calc(100% - 40px);margin:0 20px 8px}
+.cmp canvas{cursor:zoom-in}
+.cmp canvas:hover{border-color:var(--blue)}
+.cmp{table-layout:fixed}
+.cmp col.a{width:160px}.cmp col.r{width:150px}
+.cmp tbody tr:first-child td{border-top:0}
+.cmp th{padding-top:10px;padding-bottom:0;font-weight:400}
+.cmp td:first-child{font-weight:600}
+.cmp td:first-child span{display:block;font-weight:400;font-size:13px;color:var(--soft)}
+.cmp canvas+canvas{margin-top:6px}
+.val{overflow-wrap:anywhere}
+.val{font-size:18px;font-weight:600;margin-top:8px}
+.val.none{font-weight:400!important;color:var(--soft)}
+.res .link{display:block;margin-top:4px}
+.cmp tr.sub td{border-top:0;padding-top:0}
+.howbox{background:var(--bg);border-radius:6px;padding:14px 16px;display:grid;grid-template-columns:1fr 1fr;gap:20px;font-size:15px}
+.howbox ul{padding-left:18px;margin:8px 0}
+.ask{border:1px solid var(--amber-l);background:var(--amber-bg);border-radius:6px;padding:14px 16px}
+.ask .opts{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;align-items:center}
+.ask form{display:flex;gap:8px;flex-wrap:wrap}
+.ask input{border:1px solid #b5bbc2;border-radius:6px;padding:6px 10px;background:#fff;width:200px}
+
+.todo{list-style:none;padding:4px 20px;margin-top:14px;background:#fff;border:1px solid var(--line);border-radius:12px}
+.todo>li{display:grid;grid-template-columns:130px 1fr;gap:16px;padding:16px 0}
+.todo>li+li{border-top:1px solid var(--line)}
+.todo .req{justify-self:start;align-self:start;font-size:14px;font-weight:600;border-radius:20px;padding:2px 10px;background:#e6eefc;color:var(--blue)}
+.todo .req.no{background:#eceff2;color:var(--soft)}
+.todo ul{padding-left:18px;margin-top:4px}
+pre{white-space:pre-wrap;font:15px/1.5 inherit;font-family:inherit;border:1px solid var(--line);border-radius:6px;padding:16px;margin:10px 0}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 20px}
+details+details{margin-top:10px}
+details summary{cursor:pointer;font-weight:600}
+details>div{margin-top:12px}
+details td{padding:9px 16px 9px 0;font-size:15px}
+.note{border:1px solid var(--amber-l);background:var(--amber-bg);border-radius:6px;padding:10px 14px;margin-top:14px}
+footer{margin-top:36px;border-top:1px solid var(--line);padding:20px 0 36px;font-size:14px;color:var(--soft)}
+dialog{border:0;border-radius:12px;padding:0;width:min(1060px,96vw);height:94vh;max-height:94vh;overflow:hidden}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:rgba(16,22,32,.7)}
+.dlg{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line)}
+.tabs{display:flex;background:#eceff3;border-radius:8px;padding:3px;margin-right:auto}
+.tabs button{border:0;background:none;border-radius:6px;padding:6px 14px;font-weight:600;font-size:15px;color:var(--soft)}
+.tabs button[aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.14)}
+.sheetbox{overflow:auto;flex:1;background:#dfe3e8}
+.sheet{position:relative;width:100%;cursor:zoom-in}.sheet.big{width:190%;cursor:zoom-out}.sheet img{display:block;width:100%}
+.mark{position:absolute;border:2px solid var(--blue);background:rgba(26,86,196,.1);border-radius:3px}
+.paper .mark{border-width:1.5px}
+
+@media(max-width:1000px){.cards,.steps{grid-template-columns:1fr 1fr}.hero{grid-template-columns:1fr;gap:28px}.sum{grid-template-columns:1fr 1fr}.sum .verdict{grid-column:1/-1}.form{grid-template-columns:1fr}}
+@media(max-width:720px){.wrap{padding-left:16px;padding-right:16px}h1{font-size:26px}.howbox{grid-template-columns:1fr}
+.hero{padding-top:28px;padding-bottom:28px}.hero h1{font-size:28px}.cards,.steps,.stats{grid-template-columns:1fr}.sum{gap:12px}.paper .pic{height:170px}.paper .zoom{font-size:0;padding:7px;gap:0}.panel{padding:16px}.nums{font-size:14px}.todo>li{grid-template-columns:1fr;gap:2px}
+.cmp,.cmp tbody,.cmp tr,.cmp td{display:block;width:100%}.cmp thead,.cmp colgroup{display:none}.cmp td{border:0;padding:5px 0}.cmp tr.main{border-top:1px solid var(--line);padding:10px 0}.cmp tbody tr.main:first-child{border-top:0}.cmp td[data-h]:before{content:attr(data-h);display:block;font-size:13px;color:var(--soft)}.scroll{overflow-x:auto}}
+@media(max-width:480px){.dlg{gap:6px;padding:10px}.tabs button{padding:6px 7px;font-size:13px}.dlg .btn{padding:6px 9px;font-size:13px;white-space:nowrap}}
+@media print{.top,.link,.ask,.btn,footer{display:none!important}}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><a class="brand" href="#home">Bail Check</a>
+  <nav aria-label="Main"><a href="#examples">Examples</a><a href="#yours">Upload</a><a href="#how">How it works</a><a href="#results">Test results</a></nav></div></div>
+
+<main id="homeview">
+  <div class="herobg"><div class="wrap hero" id="home">
+    <div>
+      <h1>Does the bail order match the police report?</h1>
+      <p>A missing offence or a wrong FIR number on the bail order can delay release. Find the difference first, then ask the court to correct it.</p>
+      <div class="acts"><a class="btn" href="#case7" id="first">See an example</a><a class="btn plain" href="#yours">Upload papers</a></div>
+    </div>
+    <figure class="demo" id="demo">
+      <div class="doc"><h3>Police report, handwritten <b>Section 5(1)</b></h3><div id="d1"></div></div>
+      <div class="doc bad"><h3>Bail order, typed <b>Section 5</b></h3><div id="d2"></div></div>
+      <figcaption>Sample papers, fictional case. In 2025 a jail held a man 28 days past his release order over a gap like this (<a href="https://www.livelaw.in/top-stories/supreme-court-slams-up-govt-for-not-releasing-prisoner-over-clerical-omission-in-bail-order-5-lakh-interim-compensation-295703" target="_blank" rel="noopener">LiveLaw</a>).</figcaption>
+    </figure>
+  </div></div>
+  <section class="band" id="examples"><div class="wrap">
+    <h2>Examples</h2><p class="soft">Fictional cases filled into the police form and a typed bail order. Open one to compare the two papers.</p>
+    <div class="cards" id="cases"></div>
+    <p class="soft small" id="source" style="margin-top:12px"></p>
+  </div></section>
+  <section class="band" id="yours"><div class="wrap"><div class="panel">
+    <h2>Upload papers</h2><p class="soft" id="ownnote"></p>
+    <form class="form" id="own">
+      <label>Police report (FIR), first page <i>Required</i><input type="file" id="f-fir" accept="image/*,application/pdf" required></label>
+      <label>Police district <i>Required</i><select id="f-place"><option value="1">Bidhannagar</option><option value="0">Somewhere else</option></select></label>
+      <label>Bail order, first page <i>Optional</i><input type="file" id="f-order" accept="image/*,application/pdf"></label>
+      <button class="btn" id="go">Check papers</button>
+    </form></div>
+  </div></section>
+  <section class="band" id="how"><div class="wrap">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><b>Read</b> Patram reads each detail several times, from close-ups and from the whole page.</li>
+      <li><b>Cross-check</b> A second model reads the same pages. A value is accepted only when enough readings agree.</li>
+      <li><b>Compare</b> Police station, FIR number, year and offences are compared across the two papers.</li>
+      <li><b>Confirm</b> Anything unclear is shown with the handwriting, for you to confirm.</li>
+    </ol>
+  </div></section>
+  <section class="band" id="results"><div class="wrap">
+    <h2>Test results</h2><p class="soft">146 real handwritten police reports, not used during development.</p>
+    <div class="stats"><div class="stat"><b><small>23% →</small> 73%</b>Reports with station, year and all offences right, against asking Patram once</div><div class="stat"><b><small>40 →</small> 8</b>False alarms, out of 73 matching pairs</div><div class="stat"><b>About Rs 4</b>GPU cost to check one case of two pages, before tax</div></div>
+    <div class="panel"><table class="nums"><thead><tr><th>Read correctly</th><th>Patram asked once</th><th>Bail Check</th></tr></thead><tbody>
+      <tr><td>Police station</td><td>48%</td><td>89%</td></tr><tr><td>FIR number</td><td>73%</td><td>95%</td></tr><tr><td>Year</td><td>97%</td><td>99%</td></tr><tr><td>All offence sections</td><td>49%</td><td>83%</td></tr></tbody></table>
+    <p id="r-err"><b>Errors:</b> about 1 in 10 reports accepted in full still had a mistake. Always compare with the page.</p></div>
+  </div></section>
+</main>
+
+<main id="caseview" hidden><div class="wrap">
+  <div id="status"><p id="msg" role="status" aria-live="polite"></p><progress id="bar"></progress></div>
+  <div id="out"></div>
+</div></main>
+
+<div class="wrap"><footer>A reading aid, not legal advice. English only. Free legal aid in India: 15100 (NALSA). <a href="https://github.com/midnightcoder04/bail-check">Code and write-up</a>.</footer></div>
+<dialog id="dlg" aria-label="Full page"><div class="dlg"><div class="tabs"><button type="button" id="t-fir">Police report</button><button type="button" id="t-order">Bail order</button></div><button class="btn plain sm" type="button" id="dz">Zoom in</button><button class="btn plain sm" type="button" id="dx">Close</button></div><div class="sheetbox" id="dbox"><div class="sheet" id="dsheet"><img id="dimg" alt=""><div id="dmarks"></div></div></div></dialog>
+
+<script>
+const $ = id => document.getElementById(id);
+const el = (tag, props = {}, ...kids) => { const e = document.createElement(tag); for (const [k, v] of Object.entries(props)) k in e && k !== 'list' ? e[k] = v : e.setAttribute(k, v); e.append(...kids.flat().filter(x => x != null && x !== false)); return e; };
+const NAMES = {sections: 'Offence sections', case_no: 'FIR number', year: 'Year', station: 'Police station'}, PAPER = {fir: 'police report', order: 'bail order'}, HEAD = {fir: 'Police report', order: 'Bail order'};
+// where each detail sits on the page, as fractions: top, bottom, left, right. Uploaded pages get wider areas because they line up less exactly.
+const SPOT = {fir: {station: [[.081, .11, .25, .67]], year: [[.081, .11, .58, 1]], case_no: [[.081, .11, .58, 1]], sections: [[.103, .132, .24, .66], [.7, .735, .58, 1]]}, order: {station: [[.154, .181, .07, .66]], year: [[.154, .181, .07, .66]], case_no: [[.154, .181, .07, .66]], sections: [[.176, .203, .07, .66]]}};
+const WIDE = {fir: {station: [[.068, .122, .2, .7]], year: [[.068, .122, .5, 1]], case_no: [[.068, .122, .5, 1]], sections: [[.09, .148, .2, .7], [.685, .765, .4, 1]]}, order: {}};
+const LAWS = {bailable: 'Yes, as of right', 'non-bailable': 'Only if the court allows it', depends: 'Depends on the case'};
+let info, job, meta = {}, openRow = null, turn = 0;
+const text = v => Array.isArray(v) ? v.join(', ') : String(v ?? ''), plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
+const PY = 'https://cdn.jsdelivr.net/pyodide/v0.29.3/full/';
+let py; const file = async p => { const r = await fetch('api/' + p); if (!r.ok) throw Error('Could not load the page data.'); return r; };
+const python = () => py ??= (async () => { const [{loadPyodide}, code, law] = await Promise.all([import(PY + 'pyodide.mjs'), file('release.py').then(r => r.text()), file('law.json').then(r => r.text())]); const p = await loadPyodide({indexURL: PY}); p.FS.writeFile('/home/pyodide/release.py', code); p.FS.writeFile('/home/pyodide/law.json', law);
+  p.runPython("import sys, json; sys.path.insert(0, '/home/pyodide')\nimport release as L\ndef judge(t):\n    d = json.loads(t); law = d.get('law')\n    return json.dumps(dict(law=L.explain(d['fir']['sections']['value'], law or ('BNS' if d.get('newlaw') else 'IPC')), release=L.check(d['fir'], d['order'], law or 'IPC') if d.get('order') else None))"); return p; })().catch(e => { py = null; throw Error('Could not load the checker. Check your connection and try again.'); });
+const api = async (path, body) => {
+  if (path === '/api/info') return (await file('info.json')).json();
+  if (path === '/api/read') { python().catch(() => {}); return {job: body.case}; }
+  if (path.startsWith('/api/job/')) return (await file(path.split('/').pop() + '.json')).json();
+  return JSON.parse((await python()).globals.get('judge')(JSON.stringify(body)));
+};
+const tag = (c, t) => el('span', {className: 'tag ' + c}, el('span', {'aria-hidden': 'true'}, {red: '✕ ', amber: '! ', green: '✓ '}[c]), t);
+function crop(src, [a, b, x0, x1], label) {
+  const c = el('canvas', {role: 'img', 'aria-label': label}), im = new Image();
+  im.onload = () => { c.width = (x1 - x0) * im.width; c.height = (b - a) * im.height; c.getContext('2d').drawImage(im, x0 * im.width, a * im.height, c.width, c.height, 0, 0, c.width, c.height); }; im.src = src; return c;
+}
+
+/* ---------- home ---------- */
+async function start() {
+  info = await api('/api/info');
+  const kind = {'Mistake in the order': ['red', 'Mistake in order'], 'Hard to read': ['amber', 'Hard to read'], 'No mistake': ['green', 'No mistake']};
+  $('cases').replaceChildren(...info.cases.map(c => el('button', {className: 'ex', type: 'button', disabled: !c.ready, onclick: () => location.hash = c.id}, el('b', {}, c.title), el('span', {}, c.ready ? c.about : 'Not read yet'), tag(...kind[c.tag]))));
+  const c = info.cases.find(x => x.id === 'case7');
+  if (c) { $('d1').replaceChildren(crop('samples/' + c.fir, [.103, .132, .02, .62], 'Handwritten: UP Act, sections 3/5(1)')); $('d2').replaceChildren(crop('samples/' + c.order, [.176, .205, .07, .67], 'Typed: under sections 3/5 of the UP Act 3 of 2021')); }
+  else { $('demo').hidden = true; if (info.cases[0]) $('first').href = '#' + info.cases[0].id; }
+  for (const i of ['go', 'f-fir', 'f-order', 'f-place']) $(i).disabled = !info.live;
+  $('ownnote').replaceChildren('Uploads are off on this public site, because reading new pages needs a GPU. To read your own pages free of charge, use the ', el('a', {href: 'https://kaggle.com/kernels/welcome?src=https://github.com/midnightcoder04/bail-check/blob/main/run_on_kaggle.ipynb'}, 'Kaggle notebook'), '.');
+  const m = info.meta; $('source').textContent = m.standin ? 'TEST MODE: the answers shown are test data, not a model’s readings.' : m.gpu ? `Saved readings by ${m.patram}, made on ${m.gpu}, ${m.date}.` : '';
+  route();
+}
+function route() {
+  const h = decodeURIComponent(location.hash.slice(1)), c = info?.cases.find(x => x.id === h && x.ready);
+  if (c) return read({case: c.id}, {title: c.title});
+  if (h === 'result' && job) return;
+  turn++; $('caseview').hidden = true; $('homeview').hidden = false; document.title = 'Bail Check';
+  const t = h && $(h); t && h !== 'home' ? t.scrollIntoView() : scrollTo(0, 0);
+}
+addEventListener('hashchange', route);
+const dataURL = f => new Promise((ok, no) => { const r = new FileReader(); r.onload = () => ok(r.result); r.onerror = () => no(Error('Could not open that file.')); r.readAsDataURL(f); });
+$('own').onsubmit = async e => {
+  e.preventDefault(); const a = $('f-fir').files[0], b = $('f-order').files[0], n = $('ownnote');
+  if (!a) { n.className = 'err'; n.textContent = 'Add the police report first.'; return $('f-fir').focus(); }
+  try { const body = {fir: await dataURL(a), order: b ? await dataURL(b) : null, listed: $('f-place').value === '1'}; job = {}; location.hash = 'result'; read(body, {title: 'Your papers'}); } catch (x) { n.className = 'err'; n.textContent = x.message; }
+};
+
+/* ---------- reading ---------- */
+async function read(body, m) {
+  const mine = ++turn, msg = $('msg'); meta = m; openRow = null; job = {};
+  $('homeview').hidden = true; $('caseview').hidden = false; $('out').replaceChildren(); $('status').hidden = false; $('bar').hidden = false; $('bar').removeAttribute('value'); msg.className = ''; msg.textContent = 'Reading the papers…'; document.title = m.title + ' | Bail Check'; scrollTo(0, 0);
+  try {
+    const {job: j} = await api('/api/read', body);
+    for (;;) {
+      const s = await api('/api/job/' + j); if (mine !== turn) return;
+      if (s.state === 'failed') throw Error(s.error);
+      if (s.state === 'done') { job = s; break; }
+      $('bar').max = s.total; $('bar').value = Math.min(s.done, s.total); msg.textContent = `Reading the papers: ${s.done} of about ${s.total} readings done.`;
+      await new Promise(r => setTimeout(r, s.saved ? 60 : 1500));
+    }
+    $('status').hidden = true; draw();
+  } catch (x) { if (mine === turn) { $('bar').hidden = true; msg.className = 'err'; msg.replaceChildren(x.message + ' ', el('a', {href: '#home'}, 'Go back')); } }
+}
+
+/* ---------- result ---------- */
+const side = f => job.release?.look.find(l => l.side && l.field === f), sure = x => ['accept', 'confirmed'].includes(x.status) && x.value;
+const spots = (d, f) => (job.saved ? SPOT : WIDE)[d][f] || [];
+const marks = d => [...new Set(Object.keys(NAMES).flatMap(f => spots(d, f)).map(String))].map(s => s.split(',')).map(([a, b, l, r]) => el('span', {className: 'mark', style: `top:${a * 100}%;height:${(b - a) * 100}%;left:${l * 100}%;width:${(r - l) * 100}%`}));
+let shown;
+function zoom(big, x = .5, y = 0) {     // keeps the point (x, y) of the page in the middle of the window
+  $('dsheet').className = 'sheet' + (big ? ' big' : ''); $('dz').textContent = big ? 'Zoom out' : 'Zoom in';
+  const b = $('dbox'), s = $('dsheet'); b.scrollTo(x * s.offsetWidth - b.clientWidth / 2, y * s.offsetHeight - b.clientHeight / 2);
+}
+function showPaper(d, spot) {
+  shown = d; for (const k of ['fir', 'order']) { $('t-' + k).hidden = !job.images[k]; $('t-' + k).setAttribute('aria-pressed', String(k === d)); }
+  $('dimg').alt = HEAD[d]; $('dmarks').replaceChildren(...marks(d)); if (!$('dlg').open) $('dlg').showModal();
+  const go = () => spot ? zoom(true, (spot[2] + spot[3]) / 2, (spot[0] + spot[1]) / 2) : zoom(false); $('dimg').onload = go; $('dimg').src = job.images[d]; if ($('dimg').complete) go();
+}
+$('t-fir').onclick = () => showPaper('fir'); $('t-order').onclick = () => showPaper('order'); $('dz').onclick = () => zoom(!$('dsheet').classList.contains('big'), .5, .15);
+$('dsheet').onclick = e => { const r = $('dsheet').getBoundingClientRect(); zoom(!$('dsheet').classList.contains('big'), (e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height); };
+$('dx').onclick = () => $('dlg').close(); $('dlg').onclick = e => { if (e.target === $('dlg')) $('dlg').close(); };
+const GLASS = '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="6.8" cy="6.8" r="4.8"/><path d="M10.5 10.5 14.5 14.5M6.8 4.8v4M4.8 6.8h4"/></svg>';
+const paper = (d, name, sub) => el('button', {className: 'paper', type: 'button', 'aria-label': `Enlarge the ${PAPER[d]}`, onclick: () => showPaper(d)}, el('span', {className: 'pic'}, el('span', {className: 'in'}, el('img', {src: job.images[d], alt: ''}), marks(d)), el('span', {className: 'zoom', innerHTML: GLASS + 'Enlarge'})), el('b', {}, name), sub);
+function outcome(f) {     // [colour, label, what to do]
+  const a = job.fir.fields[f], b = job.order?.fields[f];
+  if (!b) return sure(a) ? ['green', 'Read', ''] : ['amber', 'Confirm', a.value ? 'The readings disagree.' : 'Not readable.'];
+  if (side(f)) return ['amber', 'Confirm', 'These two are easy to confuse in handwriting.'];
+  if (!sure(a) || !sure(b)) { const x = sure(a) ? b : a; return ['amber', 'Confirm', x.value ? `The readings of the ${PAPER[sure(a) ? 'order' : 'fir']} disagree.` : `Not readable on the ${PAPER[sure(a) ? 'order' : 'fir']}.`]; }
+  if (job.release.stop.some(x => x.field === f) || job.release.look.some(x => x.field === f)) return ['red', 'Different', ''];
+  return ['green', 'Match', ''];
+}
+async function confirm(d, f, v) {
+  v = v.trim(); if (!v) return;
+  const val = f === 'sections' ? v.replace(/\s+(?=\()/g, '').split(/[^0-9A-Za-z()]+/).filter(s => /^\d/.test(s)).map(s => s.replace(/^\d+[a-i]/, m => m.toUpperCase())) : v;
+  job[d].fields[f] = {value: val, status: 'confirmed', why: 'Confirmed by you.'};
+  Object.assign(job, await api('/api/check', {fir: job.fir.fields, order: job.order?.fields, law: job.fir.law, newlaw: job.fir.newlaw})); draw(true); scrollTo({top: 0, behavior: 'smooth'});
+}
+function ask(f, note) {
+  const s = side(f), d = s || !job.order || !sure(job.fir.fields[f]) ? 'fir' : 'order', x = job[d].fields[f]; if (!s && sure(x)) return null;
+  const o = job.order?.fields[f], opts = [...new Set([text(x.value), s ? text(o.value) : ''].filter(Boolean))], i = el('input', {placeholder: opts.length ? 'Something else' : f === 'sections' ? 'For example 341, 323' : 'Type the value', 'aria-label': `${NAMES[f]} on the ${PAPER[d]}`}), err = el('p', {className: 'err', role: 'alert'});
+  const go = v => confirm(d, f, v).catch(e => err.textContent = e.message);
+  return el('div', {className: 'ask'}, el('b', {}, `What does the ${PAPER[d]} say?`), ' ', el('span', {className: 'soft'}, note), !opts.length && el('p', {className: 'small soft'}, 'If you can’t read it either, ask the police station for a clear copy.'), el('div', {className: 'opts'}, opts.map(v => el('button', {className: 'btn plain sm', type: 'button', onclick: () => go(v)}, v)), el('form', {onsubmit: e => { e.preventDefault(); i.value.trim() ? go(i.value) : i.focus(); }}, i, el('button', {className: 'btn sm'}, 'Confirm'))), err);
+}
+const crops = (d, f) => spots(d, f).map(s => { const c = crop(job.images[d], s, `${NAMES[f]} as written on the ${PAPER[d]}`); c.title = 'Enlarge'; c.onclick = () => showPaper(d, s); return c; });
+function how(d, f) {
+  const x = job[d].fields[f], lines = (job[d].trace?.[f] || []).map(t => { const top = t.said[0], n = t.said.length;
+    return el('li', {}, `${t.who}, ${t.where.replace(/^item \d+$/, '$& of the form')}: `, top ? el('b', {}, top[0]) : 'not readable', top && t.total > 1 ? ` (${top[1]} of ${t.total} readings)` : '', n > 1 ? `. Also read as ${t.said.slice(1).map(s => s[0]).join('; ')}` : ''); });
+  return el('div', {}, el('h3', {}, HEAD[d]), el('ul', {}, lines), el('p', {className: 'small soft'}, el('b', {}, x.status === 'accept' ? 'Accepted: ' : x.status === 'confirmed' ? 'Confirmed: ' : 'Not accepted: '), x.why.replace(/\.?$/, '.')));
+}
+function row(f) {
+  const [c, label, note] = outcome(f), act = c !== 'green', open = openRow === f, docs = job.order ? ['fir', 'order'] : ['fir'], cols = docs.length + 2, q = act && ask(f, note);
+  const td = d => { const x = job[d].fields[f], v = text(x.value); return el('td', {'data-h': HEAD[d]}, crops(d, f), !spots(d, f).length && el('button', {className: 'link', type: 'button', onclick: () => showPaper(d)}, 'View the page'), el('div', {className: 'val' + (v ? '' : ' none')}, v || 'Not readable', v && !sure(x) ? el('span', {className: 'need'}, 'unconfirmed') : '')); };
+  return [el('tr', {className: 'main'}, el('td', {}, NAMES[f], f === 'case_no' && job.order && el('span', {}, 'P.S. Case No.')), docs.map(td), el('td', {className: 'res'}, tag(c, label), c === 'red' && el('button', {className: 'link', type: 'button', onclick: () => $('next').scrollIntoView()}, 'See what to do'), el('button', {className: 'link', type: 'button', 'aria-expanded': String(open), 'aria-label': `${open ? 'Hide' : 'Show'} the readings for ${NAMES[f]}`, onclick: () => { openRow = open ? null : f; draw(true); }}, open ? 'Hide readings' : 'Show readings'))),
+    q && el('tr', {className: 'sub'}, el('td', {}), el('td', {colSpan: cols - 1}, q)),
+    open && el('tr', {className: 'sub'}, el('td', {}), el('td', {colSpan: cols - 1}, el('div', {className: 'howbox'}, docs.map(d => how(d, f)))))].filter(Boolean);
+}
+function group(title, fields, calm) {
+  if (!fields.length) return null;
+  return el('div', {className: 'group' + (calm ? ' calm' : fields.some(f => outcome(f)[0] === 'red') ? ' stop' : '')}, el('h3', {}, title, el('span', {}, fields.length)), el('table', {className: 'cmp'}, el('colgroup', {}, el('col', {className: 'a'}), el('col'), job.order && el('col'), el('col', {className: 'r'})), el('thead', {}, el('tr', {}, el('th', {}, 'Detail'), el('th', {}, 'Police report'), job.order && el('th', {}, 'Bail order'), el('th', {}, 'Result'))), el('tbody', {}, fields.flatMap(row))));
+}
+const task = (need, title, ...rest) => el('li', {}, el('span', {className: 'req' + (need === 'Required' ? '' : ' no')}, need), el('div', {}, el('b', {}, title), rest));
+function draw(keep) {
+  const y = scrollY, r = job.release, all = Object.keys(NAMES), todo = all.filter(f => outcome(f)[0] !== 'green'), calm = all.filter(f => !todo.includes(f)), waiting = todo.filter(f => outcome(f)[1] === 'Confirm');
+  const extra = r ? r.look.filter(x => outcome(x.field)[1] === 'Different') : [], say = x => x.a ? `${NAMES[x.field]}: ${x.a} on the police report, ${x.b} on the bail order` : x.title;
+  let cls = 'look', head, body = [];
+  if (r?.verdict === 'stop') { cls = 'stop'; head = 'The papers do not match'; body = [...r.stop, ...extra].map(x => el('p', {}, say(x) + '.')); if (waiting.length) body.push(el('p', {}, `${plural(waiting.length, 'more detail')} to confirm.`)); }
+  else if (waiting.length) { head = `Confirm ${plural(waiting.length, 'detail')}`; body = [el('p', {}, r ? 'The result depends on what the handwriting says.' : 'Check the handwriting below.')]; }
+  else if (!r) { cls = 'match'; head = 'Police report read'; body = [el('p', {}, 'Add the bail order to compare the two.')]; }
+  else if (r.verdict === 'match') { cls = 'match'; head = 'The papers match'; body = [el('p', {}, 'No correction needed.')]; }
+  else { head = 'The bail order lists more than the police report'; body = extra.map(x => el('p', {}, say(x) + '.')); }
+  const jump = (t, q) => el('button', {className: 'btn', type: 'button', onclick: () => document.querySelector(q).scrollIntoView({behavior: 'smooth', block: q === '#next' ? 'start' : 'center'})}, t);
+  body.push(waiting.length && r?.verdict !== 'stop' ? jump('Confirm now', '.ask') : r?.letter ? jump('See the letter', '#next') : r ? jump('See what is left', '#next') : null);
+  const out = [el('div', {className: 'rhead'}, el('a', {href: '#examples'}, '← All examples'), el('h1', {}, meta.title)),
+    el('div', {className: 'sum' + (job.order ? '' : ' one')}, paper('fir', 'Police report (FIR)', 'Handwritten by the police'), job.order && paper('order', 'Bail order', 'Issued by the court'), el('div', {className: 'verdict ' + cls, role: 'status'}, el('h2', {}, head), body.filter(Boolean)))];
+  out.push(el('section', {className: 'step', style: 'padding-top:8px'}, group('Action needed', todo), group('No action needed', calm, true), [...job.fir.notes, ...(job.order?.notes || [])].map(n => el('p', {className: 'note'}, n))));
+  if (r) {
+    const items = [];
+    if (waiting.length) items.push(task('Required', `Confirm ${plural(waiting.length, 'detail')} above`));
+    if (r.letter) { const p = el('pre', {}, r.letter), b = el('button', {className: 'btn sm', type: 'button', onclick: async () => { try { await navigator.clipboard.writeText(r.letter); b.textContent = 'Copied'; } catch { getSelection().selectAllChildren(p); b.textContent = 'Selected, now copy it'; } }}, 'Copy letter'); items.push(task('Required', 'Ask the court to correct the bail order', el('p', {className: 'soft'}, 'Fill in the blanks and send this letter.'), p, b)); }
+    if (extra.length) items.push(task('Required', 'Ask the police for the latest case papers', el('p', {className: 'soft'}, 'Offences can be added after the report.')));
+    items.push(...r.todo.map(x => task('Required', x.title, el('p', {className: 'soft'}, x.detail))));
+    items.push(task('Recommended', 'Check for other cases', el('p', {className: 'soft'}, 'The person may still be wanted in another case.')));
+    if (job.order.conditions?.length) items.push(task('After release', 'Follow the conditions in the bail order', el('ul', {}, job.order.conditions.map(c => el('li', {}, c.replace(/^\s*\d+[.)]\s*/, ''))))));
+    out.push(el('section', {className: 'step', id: 'next'}, el('h2', {}, 'Before release'), el('ul', {className: 'todo'}, items)));
+  }
+  const reads = Object.values(job.fir.reads || {}).concat(Object.values(job.order?.reads || {})).reduce((a, b) => a + b, 0), secs = Math.round(Math.max(...Object.values(job.fir.seconds)) + (job.order ? Math.max(...Object.values(job.order.seconds)) : 0)), ref = [];
+  if (job.law.length) {
+    const s = sure(job.fir.fields.sections), L = job.fir.law, known = job.law.some(x => x.meaning), bail = known && L !== 'BNS';
+    ref.push(el('details', {}, el('summary', {}, 'What the offences mean'), el('div', {}, !s && el('p', {className: 'note', style: 'margin:0 0 14px'}, 'The section numbers are not confirmed, so this list may be wrong.'), known && el('p', {className: 'soft small', style: 'margin-bottom:12px'}, L === 'BNS' ? 'Bharatiya Nyaya Sanhita, with the closest old Indian Penal Code number.' : 'Indian Penal Code, with the matching number in the new law. State changes are not included.'),
+      known ? el('div', {className: 'scroll'}, el('table', {}, el('thead', {}, el('tr', {}, ['Section', 'Meaning', bail && 'Longest punishment', bail && 'Bail'].filter(Boolean).map(h => el('th', {}, h)))), el('tbody', {}, job.law.map(x => el('tr', {}, el('td', {}, el('b', {}, x.section), (x.new || x.old) && el('div', {className: 'soft small'}, x.new ? 'New law: ' + x.new : 'Old law: ' + x.old)), el('td', {}, x.meaning || 'No explanation available. Ask a lawyer.'), bail && el('td', {}, x.punishment || ''), bail && el('td', {}, LAWS[x.bail] || '')))))) : el('p', {}, `Sections ${job.law.map(x => x.section).join(' and ')} are from another Act and are not explained here. Ask a lawyer.`))));
+  }
+  if (reads) ref.push(el('details', {}, el('summary', {}, 'How the pages were read'), el('div', {}, el('p', {}, info.meta.standin && job.saved ? 'Test data, not a model’s reading.' : `Two models gave ${reads} answers in about ${secs} seconds${job.saved && info.meta.gpu ? ` on ${info.meta.gpu}` : ''}.${job.saved ? ' The answers were saved.' : ''} “Show readings” beside a detail lists them.`))));
+  if (ref.length) out.push(el('section', {className: 'step'}, el('h2', {style: 'margin-bottom:12px'}, 'Reference', el('span', {className: 'need'}, 'Optional')), ref));
+  $('out').replaceChildren(...out); if (keep) scrollTo({top: y, behavior: 'instant'});
+}
+start().catch(e => { $('homeview').hidden = true; $('caseview').hidden = false; $('bar').hidden = true; $('msg').className = 'err'; $('msg').textContent = e.message; });
+</script>
+</body>
+</html>
