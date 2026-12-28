@@ -1,0 +1,966 @@
+{
+ "meta": {
+  "gpu": "2 x Tesla T4",
+  "bits": 8,
+  "patram": "Patram1.5-7B",
+  "date": "24 and 28 Dec 2026"
+ },
+ "answers": {
+  "case1_fir.jpg": {
+   "patram": {
+    "pick2": {
+     "output": "{\"written\": \"Lake Town\", \"station\": \"Lake Town\"}",
+     "seconds": 6.71
+    },
+    "top": {
+     "output": "```json\n{\n  \"station\": \"Lake Town\",\n  \"year\": \"2019\",\n  \"statutes\": \"IPC 379/411/34\"\n}\n```",
+     "seconds": 7.8
+    },
+    "action": {
+     "output": "\"379/41/34\"",
+     "seconds": 4.21
+    },
+    "topz": {
+     "output": "{\"statutes\": \"379/411/34\"}",
+     "seconds": 4.35
+    },
+    "actz": {
+     "output": "\"379/41/34\"",
+     "seconds": 3.52
+    },
+    "pick": {
+     "output": "{\"written\": \"Lake Town\", \"station\": \"Lake Town\"}",
+     "seconds": 5.32
+    },
+    "stamp": {
+     "output": "{\"stamp\": \"LAKE TOWN POLICE\"}",
+     "seconds": 4.98
+    },
+    "extract": {
+     "output": "```json\n{\n    \"station\": \"Lake Town\",\n    \"year\": \"2019\",\n    \"statutes\": \"379/411/34\"\n}\n```",
+     "seconds": 7.87
+    },
+    "topcopy": {
+     "output": "W.B.P.E Form No. 27\n\n<img alt=\"Circular stamp with text 'TOWN POLICE' around the perimeter and 'SPECIMEN' in the center.\"/>\n\nFIRST INFORMATION REPORT\n\nFirst Information of a cognizable crime reported under section 154 Cr. P. C. at P. S.\n\n1. Dist. <u>24 Pgs (N)</u> Sub-Divn. <u>BDN</u> P.S. <u>Lake Town</u> Year <u>2019</u> FIR No. <u>214</u> Date <u>12/03/19</u>\n\n2. (i) Act <u>IPC</u> Sections <u>379/411/34</u> (ii) Act ..... Sections .....\n\n(iii) Act ..... Sections ..... Other Acts & Sections .....\n\n3. (a) General Diary Reference : Entry No. <u>1322</u> Time <u>15:30 hrs</u>\n\n(b) Occurrence of Offence : Day <u>Friday</u> Date <u>12/03/19</u> Time .....\n\n(c) Information Received Date <u>12/03/19</u> Time .....\n\n4. Type of Information : Written / Oral\n\n5. Place of Occurrence : .....",
+     "seconds": 38.33
+    },
+    "actcopy": {
+     "output": "10. Total value of Properties stolen / involved\n\n11. Inquest report / U.D. : Case No., if any\n\n12. FIR Contents : (Attach separate sheet, if required)\n\nWritten complaint of the\ncomplainant is attached and treated as FIR.\n\n13. Action taken : Since the above report reveals commission of offence (s) u/s\n\n379/411/34\n\nIPC\n\nSI T. sample\n\nregistered the case and took up the investigation / directed\n\nto take up the investigation / transferred to P.S.\n\non point of jurisdiction.\n\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.",
+     "seconds": 20.74
+    },
+    "copy": {
+     "output": "W.B.P. Form No. 27\n\n<img alt=\"Circular stamp of Lake Town Police Station, Specimen, with handwritten '24 Pgs (N)' over it.\"/>\n\nFIRST INFORMATION REPORT\n\nFirst Information of a cognizable crime reported under section 154 Cr. P. C. at P. S.\n\n1. Dist. <u>24 Pgs (N)</u> Sub-Divn. <u>BDN</u> P.S. <u>Lake Town</u> Year <u>2019</u> FIR No. <u>214</u> Date <u>12/03/19</u>\n\n2. (i) Act <u>IPC</u> Sections <u>379/411/34</u> (ii) Act ..... Sections .....\n\n(iii) Act ..... Sections ..... Other Acts & Sections .....\n\n3. (a) General Diary Reference : Entry No. <u>1322</u> Time <u>15:30 hrs</u>\n\n(b) Occurrence of Offence : Day <u>Friday</u> Date <u>12/03/19</u> Time .....\n\n(c) Information Received Date <u>12/03/19</u> Time .....\n\n4. Type of Information : Written / Oral\n\n5. Place of Occurrence : (a) Direction and Distance from P.S. <u>About 2 km, east</u>\n\n(a) Address <u>Near Specimen Market</u>\n\n(b) In case outside limit of this Police Station, then the name of P.S. ....\n\n6. Complainant / Informant :\n\n(a) Name <u>Ananda Specimen</u>\n\n(b) Father's / Husband's Name <u>Bimal Specimen</u>\n\n(c) Date / Year of Birth <u>41 years</u>\n\n(d) Nationality <u>Indian</u>\n\n(e) Address <u>Flat 3, Block C, Specimen Lane</u>\n\n7. Details of Known / Suspected / Unknown / Accused with full particulars\n\n(Attach separate sheet, if necessary) <u>Rafia Example</u>\n\n8. Reasons for delay in reporting by the Complainant / Informant .....\n\n9. Particulars of Properties stolen / involved ; (Attach separate sheet, if required)\n\n<u>One mobile phone, one purse</u>\n\n10. Total value of Properties stolen / involved .....\n\n11. Inquest report / U.D. : Case No., if any .....\n\n12. FIR Contents : (Attach separate sheet, if required) <u>Written complaint of the complainant is attached and treated as FIR.</u>\n\n13. Action taken : Since the above report reveals commission of offence (s) u/s <u>379/411/34</u>\n\n<u>IPC</u>\n\nregistered the case and took up the investigation / directed <u>SI T. Sample</u>\n\nto take up the investigation / transferred to P.S. .... on point of jurisdiction.\n\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.\n\n<u>Ananda</u>\n\nSignature / Thumb Impression of\nComplainant / Informant\n\n<u>T. Sample</u>\n\nSignature of the Officer-in-Charge, Police Station\nName : <u>SI T. Sample</u>\n\nSPECIMEN FOR SOFTWARE TESTING. Every name and event is made up.",
+     "seconds": 92.94
+    }
+   },
+   "qwen": {
+    "pick2": {
+     "output": "{\"written\": \"Lake Town\", \"station\": \"Lake Town\"}\n",
+     "seconds": 9.61
+    },
+    "top": {
+     "output": "{\n  \"station\": \"Lake Town\",\n  \"year\": \"2019\",\n  \"statutes\": [\n    \"IPC 379/411/34\"\n  ]\n}\n",
+     "seconds": 6.85
+    },
+    "action": {
+     "output": "```json\n{\n    \"statutes\": \"379/411/34 IPC\"\n}\n```\n",
+     "seconds": 4.93
+    },
+    "topz": {
+     "output": "```json\n{\n    \"statutes\": \"379/411/34\"\n}\n```\n",
+     "seconds": 7.26
+    },
+    "actz": {
+     "output": "```json\n{\n    \"statutes\": \"379/411/34 IPC\"\n}\n```\n",
+     "seconds": 7.63
+    },
+    "pick": {
+     "output": "{\"written\": \"Lake TOWN\", \"station\": \"Lake Town\"}\n",
+     "seconds": 4.6
+    },
+    "stamp": {
+     "output": "```json\n{\n    \"stamp\": \"LAKE TOWN POLICE\"\n}\n```\n",
+     "seconds": 11.01
+    },
+    "extract": {
+     "output": "```json\n{\n    \"station\": \"Lake Town\",\n    \"year\": \"2019\",\n    \"statutes\": \"379/411/34\"\n}\n```\n",
+     "seconds": 6.86
+    },
+    "topcopy": {
+     "output": "W.B.P. Form No. 27\nFIRST INFORMATION REPORT\nFirst Information of a cognizable crime reported under section 154 Cr. P. C. at P. S.\n1. Dist. 24 Pgs (N) Sub-Divn BDN P.S. Lake TOWN Year 2019 FIR No. 214 Date 12/03/19\n2. (i) Act IPC Sections 379/411/34 (ii) Act Sections\n(iii) Act Sections Other Acts & Sections\n3. (a) General Diary Reference : Entry No. 1322 Time 15:30 hrs\n(b) Occurrence of Offence : Day Friday Date 12/03/19 Time\n(c) Information Received Date 12/03/19 Time\n4. Type of Information : Written / Oral\n",
+     "seconds": 17.58
+    },
+    "actcopy": {
+     "output": "10. Total value of Properties stolen / involved\n11. Inquest report / U.D. : Case No., if any\n12. FIR Contents : (Attach separate sheet, if required) Written complaint of the\ncomplainant is attached and treated as FIR.\n13. Action taken : Since the above report reveals commission of offence (s) u/s 379/411/34\nIPC\nregistered the case and took up the investigation / directed SIT. Sample\nto take up the investigation / transferred to P.S. on point of jurisdiction.\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.\n",
+     "seconds": 13.84
+    },
+    "copy": {
+     "output": "W.B.P. Form No. 27\nFIRST INFORMATION REPORT\nFirst information of a cognizable crime reported under section 154 Cr. P. C. at P. S.\n1. Dist. 24 Dgs (N) Sub-Div. BDN P.S. Lake Town Year 2019 FIR No. 214 Date 12/03/19\n2. (i) Act IPC Sections 379/411/34 (ii) Act Sections\n(iii) Act Sections Other Acts & Sections\n3. (a) General Diary Reference : Entry No. 1322 Time 15:30 hrs\n(b) Occurrence of Offence : Day Friday Date 12/03/19 Time\n(c) Information Received Date 12/03/19 Time\n4. Type of Information : Written / Oral\n5. Place of Occurrence : (a) Direction and Distance from P.S. About 2 km. east\n(a) Address Near Specimen Market\n(b) In case outside limit of this Police Station, then the name of P.S.\n6. Complainant / Informant :\n(a) Name Ananda Specimen\n(b) Father's / Husband's Name Bimal Specimen\n(c) Date / Year of Birth 41 years\n(d) Nationality Indian\n(e) Address Flat 3, Block C, Specimen Lane\n7. Details of Known / Suspected / Unknown / Accused with full particulars\n(Attach separate sheet, if necessary) Rafiq Example\n8. Reasons for delay in reporting by the Complainant / Informant\n9. Particulars of Properties stolen / involved ; (Attach separate sheet, if required)\nOne mobile phone, one purse\n10. Total value of Properties stolen / involved\n11. Inquest report / U.D. : Case No., if any\n12. FIR Contents : (Attach separate sheet, if required) Written complaint of the\ncomplainant is attached and treated as FIR.\n13. Action taken : Since the above report reveals commission of offence (s) u/s 379/411/34\nIPC\nregistered the case and took up the investigation / directed SI T. Sample\nto take up the investigation / transferred to P.S. on point of jurisdiction.\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.\nAnanda\nSignature / Thumb Impression of\nComplainant / Informant\nT. Sample\nSignature of the Officer-in-Charge, Police Station\nName : SI T. Sample\nSPECIMEN FOR SOFTWARE TESTING. Every name and event is made up.\n",
+     "seconds": 45.99
+    }
+   },
+   "wall": 196.8
+  },
+  "case1_order.jpg": {
+   "patram": {
+    "order": {
+     "output": "```json\n{\n  \"station\": \"Lake Town P.S.\",\n  \"case_no\": \"214\",\n  \"year\": \"2019\",\n  \"statutes\": \"379/34\",\n  \"bond\": \"10,000/-\",\n  \"sureties\": \"one\",\n  \"conditions\": [\n    \"The accused shall appear before the Investigating Officer once a week.\",\n    \"The accused shall not leave the district without permission of this Court.\",\n    \"The accused shall not contact or threaten any witness.\"\n  ]\n}\n```",
+     "seconds": 17.61
+    },
+    "ordercopy": {
+     "output": "IN THE COURT OF THE JUDICIAL MAGISTRATE, SPECIMEN COURT\n\nBidhannagar, North 24 Parganas\n\n<u>ORDER ON BAIL AND RELEASE</u>\n\nBail Application No. 825/2019\n\nRef : Lake Town P.S. Case No. 214 of 2019 dated 12/03/19\n\nUnder section(s) 379/34 of the Indian Penal Code\n\nState of West Bengal versus Rafiq Example\n\nOrder dated 22/04/2019\n\nThe accused person, Rafiq Example, son of Karim Example, has been produced from custody. Heard the learned advocate for the accused and the learned Assistant Public Prosecutor. Perused the case diary.\n\nConsidering the period of detention and the progress of the investigation, the prayer for bail is allowed.\n\nThe accused may be released on bail in connection with the above case, on furnishing a bond of Rs. 10,000/- with one surety of like amount, to the satisfaction of this Court, subject to the following conditions :\n\n1. The accused shall appear before the Investigating Officer once a week.\n2. The accused shall not leave the district without permission of this Court.\n3. The accused shall not contact or threaten any witness.\n\nIssue release order to the Superintendent of the Correctional Home accordingly, if the accused is not wanted in any other case.\n\nSd/- (Specimen)\n\nJudicial Magistrate\n\nSPECIMEN FOR SOFTWARE TESTING. Every name and event is made up.",
+     "seconds": 41.64
+    }
+   },
+   "qwen": {
+    "order": {
+     "output": "```json\n{\n    \"station\": \"Lake Town P.S.\",\n    \"case_no\": \"214\",\n    \"year\": \"2019\",\n    \"statutes\": \"379/34\",\n    \"bond\": \"10000\",\n    \"sureties\": \"1\",\n    \"conditions\": [\n        \"The accused shall appear before the Investigating Officer once a week.\",\n        \"The accused shall not leave the district without permission of this Court.\",\n        \"The accused shall not contact or threaten any witness.\"\n    ]\n}\n```\n",
+     "seconds": 12.63
+    }
+   },
+   "wall": 59.3
+  },
+  "case2_fir.jpg": {
+   "patram": {
+    "pick2": {
+     "output": "{\"written\": \"Baguiati\", \"station\": \"Baguiati\"}",
+     "seconds": 5.6
+    },
+    "top": {
+     "output": "```json\n{\n  \"station\": \"Baguati\",\n  \"year\": \"2018\",\n  \"statutes\": \"279/338/427\"\n}\n```",
+     "seconds": 8.35
+    },
+    "action": {
+     "output": "\"IPC\"",
+     "seconds": 4.28
+    },
+    "topz": {
+     "output": "\"279/338/427\"",
+     "seconds": 4.36
+    },
+    "actz": {
+     "output": "\"IPC\"",
+     "seconds": 3.53
+    },
+    "pick": {
+     "output": "{\"written\": \"Baguiati\", \"station\": \"Baguiati\"}",
+     "seconds": 6.07
+    },
+    "stamp": {
+     "output": "{\"stamp\": \"BAGUIATI POLICE\"}",
+     "seconds": 5.46
+    },
+    "extract": {
+     "output": "```json\n{\n    \"station\": \"Baguati\",\n    \"year\": \"2018\",\n    \"statutes\": \"279/338/427\"\n}\n```",
+     "seconds": 8.19
+    },
+    "topcopy": {
+     "output": "<img alt=\"Circular stamp of the Baguati Police Station with 'SPECIMEN' in the center.\"/>\n\nW.B.P. Form No. 27\n\nFIRST INFORMATION REPORT\n\nFirst Information of a cognizable crime reported under section 154 Cr. P. C. at P. S.\n\n1. Dist. <u>24 Pgs (N)</u> Sub-Divn. <u>BDN</u> P.S. <u>Baguati</u> Year <u>2018</u> FIR No. <u>87</u> Date <u>05/02/18</u>\n\n2. (i) Act <u>IPC</u> Sections <u>279/338/427</u> (ii) Act ..... Sections .....\n\n(iii) Act ..... Sections ..... Other Acts & Sections .....\n\n3. (a) General Diary Reference : Entry No. <u>1738</u> Time <u>15:45 hrs</u>\n\n(b) Occurrence of Offence : Day <u>Monday</u> Date <u>05/02/18</u> Time .....\n\n(c) Information Received Date <u>05/02/18</u> Time .....\n\n4. Type of Information : Written / Oral\n\nAbout 2 km",
+     "seconds": 38.19
+    },
+    "actcopy": {
+     "output": "10. Total value of Properties stolen / involved\n\n11. Inquest report / U.D. : Case No., if any\n\n12. FIR Contents : (Attach separate sheet, if required)\n\nWritten complaint of the\ncomplainant is attached and treated as FIR.\n\n13. Action taken : Since the above report reveals commission of offence (s) u/s\n\n279/338/427\n\nIPC\n\nSI A. Sample\n\nregistered the case and took up the investigation / directed\n\nto take up the investigation / transferred to P.S.\n\non point of jurisdiction.\n\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.",
+     "seconds": 21.34
+    },
+    "copy": {
+     "output": "W.B.P. Form No. 27\n\nFIRST INFORMATION REPORT\n\nFirst Information of a cognizable crime reported under section 154 Cr. P. C. at P. S.\n\n1. Dist. <u>24/10</u> P.S. <u>Baguati</u> Year <u>2018</u> FIR No. <u>87</u> Date <u>05/02/18</u>\n\n2. (i) Act <u>IPC</u> Sections <u>279/338/427</u> (ii) Act ..... Sections .....\n\n(iii) Act ..... Sections ..... Other Acts & Sections .....\n\n3. (a) General Diary Reference : Entry No. <u>1738</u> Time <u>15.45 hrs</u>\n\n(b) Occurrence of Offence : Day <u>Monday</u> Date <u>05/02/18</u> Time .....\n\n(c) Information Received Date ..... Time .....\n\n4. Type of Information : Written / Oral\n\n5. Place of Occurrence : (a) Direction and Distance from P.S. <u>About 2 km, east</u>\n\n(a) Address <u>Specimen Road crossing</u>\n\n(b) In case outside limit of this Police Station, then the name of P.S. ....\n\n6. Complainant / Informant : <u>Mitali Specimen</u>\n\n(a) Name <u>Arun Specimen</u>\n\n(b) Father's / Husband's Name <u>41 years</u>\n\n(c) Date / Year of Birth <u>Indian</u>\n\n(d) Nationality <u>Flat 3, Block C, Specimen Lane</u>\n\n7. Details of Known / Suspected / Unknown / Accused with full particulars\n\n(Attach separate sheet, if necessary) <u>Joseph Example</u>\n\n8. Reasons for delay in reporting by the Complainant / Informant .....\n\n9. Particulars of Properties stolen / involved ; (Attach separate sheet, if required)\n\n<u>Damage to one motorcycle</u>\n\n10. Total value of Properties stolen / involved .....\n\n11. Inquest report / U.D. : Case No., if any .....\n\n12. FIR Contents : (Attach separate sheet, if required) <u>Written complaint of the</u>\n\n<u>complainant is attached and treated as FIR</u>\n\n13. Action taken : Since the above report reveals commission of offence (s) u/s <u>279/338/427</u>\n\n<u>IPC</u>\n\nregistered the case and took up the investigation / directed <u>SI A. Sample</u>\n\nto take up the investigation / transferred to P.S. .... on point of jurisdiction.\n\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.\n\n<u>Mitali</u>\n\nSignature / Thumb Impression of\nComplainant / Informant\n\n<u>A Sample</u>\n\nSignature of the Officer-in-Charge, Police Station\nName : <u>SI A. Sample</u>\n\nSPECIMEN FOR SOFTWARE TESTING. Every name and event is made up.",
+     "seconds": 88.04
+    }
+   },
+   "qwen": {
+    "pick2": {
+     "output": "{\"written\": \"BDN Baguiati\", \"station\": \"Baguiati\"}\n",
+     "seconds": 7.11
+    },
+    "top": {
+     "output": "{\n  \"station\": \"Baguiati\",\n  \"year\": \"2018\",\n  \"statutes\": [\n    \"IPC 279/338/427\"\n  ]\n}\n",
+     "seconds": 7.34
+    },
+    "action": {
+     "output": "```json\n{\n    \"statutes\": \"279/338/427\"\n}\n```\n",
+     "seconds": 5.27
+    },
+    "topz": {
+     "output": "```json\n{\n    \"statutes\": \"279/338/427\"\n}\n```\n",
+     "seconds": 7.84
+    },
+    "actz": {
+     "output": "```json\n{\n    \"statutes\": \"279/338/427\"\n}\n```\n",
+     "seconds": 8.47
+    },
+    "pick": {
+     "output": "{\"written\": \"Baguiati\", \"station\": \"Baguiati\"}\n",
+     "seconds": 5.09
+    },
+    "stamp": {
+     "output": "```json\n{\n    \"stamp\": \"BAGUIATI POLICE STATION\"\n}\n```\n",
+     "seconds": 11.95
+    },
+    "extract": {
+     "output": "```json\n{\n    \"station\": \"Baguiati\",\n    \"year\": \"2018\",\n    \"statutes\": \"279/338/427\"\n}\n```\n",
+     "seconds": 7.08
+    },
+    "topcopy": {
+     "output": "W.B.P Form No. 27\nFIRST INFORMATION REPORT\nFirst Information of a cognizable crime reported under section 154 Cr. P. C. at P. S.\n1. Dist. 24 Dgs (N) Sub-Divn BDN P.S. Baguiati Year 2018 FIR No. 87 Date 05/02/18\n2. (i) Act IPC Sections 279/338/427 (ii) Act Sections\n(iii) Act Sections Other Acts & Sections\n3. (a) General Diary Reference : Entry No. 1738 Time 15:45 hrs\n(b) Occurrence of Offence : Day Monday Date 05/02/18 Time\n(c) Information Received Date 05/02/18 Time\n4. Type of Information : Written / Oral\nAbout 2 km east\n",
+     "seconds": 17.75
+    },
+    "actcopy": {
+     "output": "10. Total value of Properties stolen / involved\n11. Inquest report / U.D. : Case No., if any\n12. FIR Contents : (Attach separate sheet, if required) Written complaint of the\ncomplainant is attached and treated as FIR.\n13. Action taken : Since the above report reveals commission of offence (s) u/s\n279/338/427\nIPC\nregistered the case and took up the investigation / directed\nSI A. Sample\nto take up the investigation / transferred to P.S.\non point of jurisdiction.\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.\n",
+     "seconds": 13.95
+    },
+    "copy": {
+     "output": "W.B.P. Form No. 27\nSPECIMEN\nFIRST INFORMATION REPORT\nFirst information of a cognizable crime reported under section 154 Cr. P. C. at P. S.\n1. Dist. 240gs (N) Sub-Div. BDN P.S. Baguiati Year 2018 FIR No. 87 Date 05/02/18\n2. (i) Act IPC Sections 279/338/427 (ii) Act Sections\n(iii) Act Sections Other Acts & Sections\n3. (a) General Diary Reference : Entry No. 1738 Time 15:45 hrs\n(b) Occurrence of Offence : Day Monday Date 05/02/18 Time\n(c) Information Received Date 05/02/18 Time\n4. Type of Information : Written / Oral\n5. Place of Occurrence : (a) Direction and Distance from P.S. About 2 km, east\n(a) Address Specimen Road crossing\n(b) In case outside limit of this Police Station, then the name of P.S.\n6. Complainant / Informant :\n(a) Name Mitali Specimen\n(b) Father's / Husband's Name Arun Specimen\n(c) Date / Year of Birth 41 years\n(d) Nationality Indian\n(e) Address Flat 3, Block C, Specimen Lane\n7. Details of Known / Suspected / Unknown / Accused with full particulars\n(Attach separate sheet, if necessary) Joseph Example\n8. Reasons for delay in reporting by the Complainant / Informant\n9. Particulars of Properties stolen / involved ; (Attach separate sheet, if required)\nDamage to one motorcycle.\n10. Total value of Properties stolen / involved\n11. Inquest report / U.D. : Case No., if any\n12. FIR Contents : (Attach separate sheet, if required) Written complaint of the\ncomplainant is attached and treated as FIR.\n13. Action taken : Since the above report reveals commission of offence (s) u/s\n279/338/427\nIPC\nregistered the case and took up the investigation / directed SI A. Sample\nto take up the investigation / transferred to P.S. on point of jurisdiction.\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.\nMitali\nSignature / Thumb Impression of\nComplainant / Informant\nA. Sample\nSignature of the Officer-in-Charge, Police Station\nName : SI A. Sample\nSPECIMEN FOR SOFTWARE TESTING. Every name and event is made up.\n",
+     "seconds": 45.51
+    }
+   },
+   "wall": 193.4
+  },
+  "case2_order.jpg": {
+   "patram": {
+    "order": {
+     "output": "```json\n{\n  \"station\": \"Baguiati P.S.\",\n  \"case_no\": \"87\",\n  \"year\": \"2018\",\n  \"statutes\": \"279/338/427\",\n  \"bond\": \"5,000/-\",\n  \"sureties\": \"one\",\n  \"conditions\": [\n    \"The accused shall appear before the Investigating Officer once a week.\",\n    \"The accused shall not leave the district without permission of this Court.\",\n    \"The accused shall not contact or threaten any witness.\"\n  ]\n}\n```",
+     "seconds": 18.29
+    },
+    "ordercopy": {
+     "output": "IN THE COURT OF THE JUDICIAL MAGISTRATE, SPECIMEN COURT\n\nBidhannagar, North 24 Parganas\n\n<u>ORDER ON BAIL AND RELEASE</u>\n\nBail Application No. 698/2018\n\nRef : Baguiati P.S. Case No. 87 of 2018 dated 05/02/18\n\nUnder section(s) 279/338/427 of the Indian Penal Code\n\nState of West Bengal versus Joseph Example\n\nOrder dated 15/03/2018\n\nThe accused person, Joseph Example, son of Peter Example, has been produced from custody. Heard the learned advocate for the accused and the learned Assistant Public Prosecutor. Perused the case diary.\n\nConsidering the period of detention and the progress of the investigation, the prayer for bail is allowed.\n\nThe accused may be released on bail in connection with the above case, on furnishing a bond of Rs. 5,000/- with one surety of like amount, to the satisfaction of this Court, subject to the following conditions :\n\n1. The accused shall appear before the Investigating Officer once a week.\n2. The accused shall not leave the district without permission of this Court.\n3. The accused shall not contact or threaten any witness.\n\nIssue release order to the Superintendent of the Correctional Home accordingly, if the accused is not wanted in any other case.\n\nSd/- (Specimen)\nJudicial Magistrate\n\nSPECIMEN FOR SOFTWARE TESTING. Every name and event is made up.",
+     "seconds": 41.65
+    }
+   },
+   "qwen": {
+    "order": {
+     "output": "```json\n{\n    \"station\": \"Baguiati P.S.\",\n    \"case_no\": \"87\",\n    \"year\": \"2018\",\n    \"statutes\": \"279/338/427\",\n    \"bond\": \"5000\",\n    \"sureties\": \"1\",\n    \"conditions\": [\n        \"The accused shall appear before the Investigating Officer once a week.\",\n        \"The accused shall not leave the district without permission of this Court.\",\n        \"The accused shall not contact or threaten any witness.\"\n    ]\n}\n```\n",
+     "seconds": 12.76
+    }
+   },
+   "wall": 59.9
+  },
+  "case3_fir.jpg": {
+   "patram": {
+    "pick2": {
+     "output": "{\"written\": \"BDN EC\", \"station\": null}",
+     "seconds": 5.22
+    },
+    "top": {
+     "output": "```json\n{\n  \"station\": \"EC\",\n  \"year\": \"2020\",\n  \"statutes\": \"IPC 420/406/120B\"\n}\n```",
+     "seconds": 8.41
+    },
+    "action": {
+     "output": "\"IPC\"",
+     "seconds": 4.35
+    },
+    "topz": {
+     "output": "{\"statutes\": \"420/406/120B\"}",
+     "seconds": 5.04
+    },
+    "actz": {
+     "output": "{\"statutes\": \"IPC\"}",
+     "seconds": 4.04
+    },
+    "pick": {
+     "output": "{\"written\": \"EC\", \"station\": \"Electronics Complex\"}",
+     "seconds": 5.77
+    },
+    "stamp": {
+     "output": "\"POLICE STATION\"",
+     "seconds": 4.83
+    },
+    "extract": {
+     "output": "```json\n{\n    \"station\": \"BDN P.S. EC\",\n    \"year\": \"2020\",\n    \"statutes\": \"420/406/120B\"\n}\n```",
+     "seconds": 8.73
+    },
+    "topcopy": {
+     "output": "W.B.P Form No. 27\n\n<img alt=\"Circular stamp of the Electronics Complex, P.S. EC, with 'SPECIMEN' in the center.\"/>\n\nFIRST INFORMATION REPORT\n\nFirst Information of a cognizable crime reported under section 154 Cr. P. C. at P. S.\n\n1. Dist. <u>24s</u> Pgs (N) Sub-Divn. <u>BDN</u> P.S. <u>EC</u> Year <u>2020</u> FIR No. <u>163</u> Date <u>21/08/20</u>\n\n2. (i) Act <u>JPC</u> Sections <u>420/406/120B</u> (ii) Act ..... Sections .....\n\n(iii) Act ..... Sections ..... Other Acts & Sections .....\n\n3. (a) General Diary Reference : Entry No. <u>1167</u> Time <u>16:45 hrs</u>\n\n(b) Occurrence of Offence : Day <u>Tuesday</u> Date <u>21/08/20</u> Time .....\n\n(c) Information Received Date <u>21/08/20</u> Time .....\n\n4. Type of Information : Written / Oral\n\n<i>About 2 cm etc</i>",
+     "seconds": 38.63
+    },
+    "actcopy": {
+     "output": "10. Total value of Properties stolen / involved\n\n11. Inquest report / U.D. : Case No., if any\n\n12. FIR Contents : (Attach separate sheet, if required)\n\n<i>Written complaint of the</i>\n\n<i>complainant is attached and treated as FIR.</i>\n\n13. Action taken : Since the above report reveals commission of offence (s) u/s\n\n<i>IPC</i>\n\n<i>420/406/120B</i>\n\nregistered the case and took up the investigation / directed\n\n<i>SJ R Sample</i>\n\nto take up the investigation / transferred to P.S.\n\non point of jurisdiction.\n\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.",
+     "seconds": 23.86
+    },
+    "copy": {
+     "output": "W.B. P. Form No. 27\n\n<img alt=\"Circular stamp of the Electronics Commission, Specimen, with a central emblem.\"/>\n\nFIRST INFORMATION REPORT\n\nFirst Information of a cognizable crime reported under section 154 Cr. P. C. at P. S.\n\n1. Dist. <u>Pgs (N)</u> Sub-Divn. <u>BDN</u> P.S. <u>EC</u> Year <u>2020</u> FIR No. <u>163</u> Date <u>21/08/20</u>\n\n2. (i) Act <u>IPC</u> Sections <u>420/406/120B</u> (ii) Act ..... Sections .....\n\n(iii) Act ..... Sections ..... Other Acts & Sections .....\n\n3. (a) General Diary Reference : Entry No. <u>1167</u> Time <u>16:45 hrs</u>\n\n(b) Occurrence of Offence : Day <u>Tuesday</u> Date <u>21/08/20</u> Time .....\n\n(c) Information Received Date <u>21/08/20</u> Time .....\n\n4. Type of Information : Written / Oral\n\n5. Place of Occurrence : (a) Direction and Distance from P.S. <u>About 2 km, east</u>\n\n(a) Address <u>Specimen Tower, Sector V</u>\n\n(b) In case outside limit of this Police Station, then the name of P.S. ....\n\n6. Complainant / Informant :\n\n(a) Name <u>Sourav Specimen</u>\n\n(b) Father's / Husband's Name <u>Dipak Specimen</u>\n\n(c) Date / Year of Birth <u>41 years</u>\n\n(d) Nationality <u>Indian</u>\n\n(e) Address <u>Flat 3, Block C, Specimen Lane</u>\n\n7. Details of Known / Suspected / Unknown / Accused with full particulars\n\n(Attach separate sheet, if necessary) <u>Vikram Example</u>\n\n8. Reasons for delay in reporting by the Complainant / Informant .....\n\n9. Particulars of Properties stolen / involved ; (Attach separate sheet, if required)\n\n<u>Rs. 48,000 paid online</u>\n\n10. Total value of Properties stolen / involved .....\n\n11. Inquest report / U.D. : Case No., if any .....\n\n12. FIR Contents : (Attach separate sheet, if required) <u>Written complaint of the</u>\n\n<u>complainant is attached and treated as FIR.</u>\n\n13. Action taken : Since the above report reveals commission of offence (s) u/s <u>420/406/120B</u>\n\n<u>IPC</u>\n\nregistered the case and took up the investigation / directed <u>S.I.R. Sample</u>\n\nto take up the investigation / transferred to P.S. .... on point of jurisdiction.\n\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.\n\n<u>Sourav</u>\n\nSignature / Thumb Impression of\nComplainant / Informant\n\n<u>R Sample</u>\n\nSignature of the Officer-in-Charge, Police Station\nName : <u>S.I.R. Sample</u>\n\nSPECIMEN FOR SOFTWARE TESTING. Every name and event is made up.",
+     "seconds": 93.98
+    }
+   },
+   "qwen": {
+    "pick2": {
+     "output": "```json\n{\n    \"written\": \"EC\",\n    \"station\": \"Eco Park\"\n}\n```\n",
+     "seconds": 7.65
+    },
+    "top": {
+     "output": "{\n  \"station\": \"EC\",\n  \"year\": \"2020\",\n  \"statutes\": [\n    \"TPC\",\n    \"420/406/120B\"\n  ]\n}\n",
+     "seconds": 7.51
+    },
+    "action": {
+     "output": "```json\n{\n    \"statutes\": \"420/406/120B IPC\"\n}\n```\n",
+     "seconds": 5.33
+    },
+    "topz": {
+     "output": "```json\n{\n    \"statutes\": \"420/406/120B\"\n}\n```\n",
+     "seconds": 8.06
+    },
+    "actz": {
+     "output": "```json\n{\n    \"statutes\": \"420/406/120B IPC\"\n}\n```\n",
+     "seconds": 8.56
+    },
+    "pick": {
+     "output": "{\"written\": \"EC\", \"station\": \"Electronics Complex\"}\n",
+     "seconds": 4.88
+    },
+    "stamp": {
+     "output": "```json\n{\n    \"stamp\": \"ELECTRONICS COMPLEX POLICE STATION\"\n}\n```\n",
+     "seconds": 11.91
+    },
+    "extract": {
+     "output": "```json\n{\n    \"station\": \"BDN\",\n    \"year\": \"2020\",\n    \"statutes\": [\n        \"420/406/120B\"\n    ]\n}\n```\n",
+     "seconds": 7.59
+    },
+    "topcopy": {
+     "output": "W.B.P. Form No. 27\nFIRST INFORMATION REPORT\nFirst information of a cognizable crime reported under section 154 Cr. P. C. at P. S.\n1. Dist. 24 Pgs (N) Sub-Divn BDN P.S. EC Year 2020 FIR No. 163 Date 21/08/20\n2. (i) Act JPC Sections 420/406/120B (ii) Act Sections\n(iii) Act Sections Other Acts & Sections\n3. (a) General Diary Reference : Entry No. 1167 Time 16:45 hrs\n(b) Occurrence of Offence : Day Tuesday Date 21/08/20 Time\n(c) Information Received Date 21/08/20 Time\n4. Type of Information : Written / Oral\nAbout 2 km east\n",
+     "seconds": 18.18
+    },
+    "actcopy": {
+     "output": "10. Total value of Properties stolen / involved\n11. Inquest report / U.D. : Case No., if any\n12. FIR Contents : (Attach separate sheet, if required) Written complaint of the\ncomplainant is attached and treated as FIR.\n13. Action taken : Since the above report reveals commission of offence (s) u/s\n420/406/120B\nIPC\nregistered the case and took up the investigation / directed\nS I R. Sample\nto take up the investigation / transferred to P.S. on point of jurisdiction.\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.\n",
+     "seconds": 13.7
+    },
+    "copy": {
+     "output": "W.B.P. Form No. 27\nELECTRONICS COMPLEX\nSPECIMEN\nFIRST INFORMATION REPORT\nFirst information of a cognizable crime reported under section 154 Cr. P. C. at P. S.\n1. Dist. 34s Pgs (N) Sub-Div. BDN P.S. EC Year 2020 FIR No. 163 Date 21/08/20\n2. (i) Act IPC Sections 420/406/120B (ii) Act Sections\n(iii) Act Sections Other Acts & Sections\n3. (a) General Diary Reference : Entry No. 1167 Time 16:45 hrs\n(b) Occurrence of Offence : Day Tuesday Date 21/08/20 Time\n(c) Information Received Date 21/08/20 Time\n4. Type of Information : Written / Oral\n5. Place of Occurrence : (a) Direction and Distance from P.S. About 2 km, east\n(a) Address Specimen Tower, Sector V\n(b) In case outside limit of this Police Station, then the name of P.S.\n6. Complainant / Informant :\n(a) Name Souray Specimen\n(b) Father's / Husband's Name Dipak Specimen\n(c) Date / Year of Birth 41 years\n(d) Nationality Indian\n(e) Address Flat 3, Block C, Specimen Lane\n7. Details of Known / Suspected / Unknown / Accused with full particulars\n(Attach separate sheet, if necessary) Vikram Example\n8. Reasons for delay in reporting by the Complainant / Informant\n9. Particulars of Properties stolen / involved ; (Attach separate sheet, if required)\nRs. 48,000 paid online\n10. Total value of Properties stolen / involved\n11. Inquest report / U.D. : Case No., if any\n12. FIR Contents : (Attach separate sheet, if required) Written complaint of the\ncomplainant is attached and treated as FIR.\n13. Action taken : Since the above report reveals commission of offence (s) u/s\n420/406/120B\nIPC\nregistered the case and took up the investigation / directed\nSI R. Sample\nto take up the investigation / transferred to P.S. on point of jurisdiction.\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.\nSourav\nSignature / Thumb Impression of\nComplainant / Informant\nR Sample\nSignature of the Officer-in-Charge, Police Station\nName : SI R. Sample\nSPECIMEN FOR SOFTWARE TESTING. Every name and event is made up.\n",
+     "seconds": 47.19
+    }
+   },
+   "wall": 202.9
+  },
+  "case3_order.jpg": {
+   "patram": {
+    "order": {
+     "output": "```json\n{\n  \"station\": \"Electronics Complex P.S.\",\n  \"case_no\": \"136\",\n  \"year\": \"2020\",\n  \"statutes\": \"420/406/120B\",\n  \"bond\": \"20,000/-\",\n  \"sureties\": \"two\",\n  \"conditions\": [\n    \"The accused shall appear before the Investigating Officer once a week.\",\n    \"The accused shall not leave the district without permission of this Court.\",\n    \"The accused shall not contact or threaten any witness.\"\n  ]\n}\n```",
+     "seconds": 18.32
+    },
+    "ordercopy": {
+     "output": "IN THE COURT OF THE JUDICIAL MAGISTRATE, SPECIMEN COURT\n\nBidhannagar, North 24 Parganas\n\n<u>ORDER ON BAIL AND RELEASE</u>\n\nBail Application No. 774/2020\n\nRef : Electronics Complex P.S. Case No. 136 of 2020 dated 21/08/20\n\nUnder section(s) 420/406/120B of the Indian Penal Code\n\nState of West Bengal versus Vikram Example\n\nOrder dated 04/09/2020\n\nThe accused person, Vikram Example, son of Mohan Example, has been produced from custody.\n\nHeard the learned advocate for the accused and the learned Assistant Public Prosecutor. Perused the case diary.\n\nConsidering the period of detention and the progress of the investigation, the prayer for bail is allowed.\n\nThe accused may be released on bail in connection with the above case, on furnishing a bond of Rs. 20,000/- with two sureties of like amount each, one of whom must be local, to the satisfaction of this Court, subject to the following conditions :\n\n1. The accused shall appear before the Investigating Officer once a week.\n2. The accused shall not leave the district without permission of this Court.\n3. The accused shall not contact or threaten any witness.\n\nIssue release order to the Superintendent of the Correctional Home accordingly, if the accused is not wanted in any other case.\n\nSd/- (Specimen)\nJudicial Magistrate\n\nSPECIMEN FOR SOFTWARE TESTING. Every name and event is made up.",
+     "seconds": 43.06
+    }
+   },
+   "qwen": {
+    "order": {
+     "output": "```json\n{\n    \"station\": \"Electronics Complex P.S.\",\n    \"case_no\": \"136\",\n    \"year\": \"2020\",\n    \"statutes\": \"420/406/120B\",\n    \"bond\": \"20000\",\n    \"sureties\": \"2\",\n    \"conditions\": [\n        \"The accused shall appear before the Investigating Officer once a week.\",\n        \"The accused shall not leave the district without permission of this Court.\",\n        \"The accused shall not contact or threaten any witness.\"\n    ]\n}\n```\n",
+     "seconds": 13.04
+    }
+   },
+   "wall": 61.4
+  },
+  "case4_fir.jpg": {
+   "patram": {
+    "pick2": {
+     "output": "{\"written\": \"BDN(S)\", \"station\": \"BDN(S)\"}",
+     "seconds": 5.71
+    },
+    "top": {
+     "output": "```json\n{\n  \"station\": \"BDN (S)\",\n  \"year\": \"2019\",\n  \"statutes\": null\n}\n```",
+     "seconds": 7.79
+    },
+    "action": {
+     "output": "{\"statutes\": \"IPC\"}",
+     "seconds": 4.84
+    },
+    "topz": {
+     "output": "{\"statutes\": null}",
+     "seconds": 4.26
+    },
+    "actz": {
+     "output": "{\"statutes\": \"IPC\"}",
+     "seconds": 3.99
+    },
+    "pick": {
+     "output": "{\"written\": \"BDN (S)\", \"station\": \"not readable\"}",
+     "seconds": 5.99
+    },
+    "stamp": {
+     "output": "{\"stamp\": \"BIDHANNAGAR SOUTH POLICE\"}",
+     "seconds": 5.72
+    },
+    "extract": {
+     "output": "{\"station\": \"BDN (S)\", \"year\": \"2019\", \"statutes\": null}",
+     "seconds": 6.71
+    },
+    "topcopy": {
+     "output": "<img alt=\"Circular stamp of the South Bidhannagar Police Station with 'SPECIMEN' in the center.\"/>\n\nW.B.P. Form No. 27\n\nFIRST INFORMATION REPORT\n\nFirst Information of a cognizable crime reported under section 154 Cr. P. C. at P. S.\n\n1. Dist. <u>24 Pgs (N)</u> Sub-Divn. <u>BDN</u> P.S. <u>BDN (S)</u> Year <u>2019</u> FIR No. <u>58</u> Date <u>17/06/19</u>\n\n2. (i) Act <u>IPC</u> Sections ..... (ii) Act ..... Sections .....\n\n(iii) Act ..... Sections ..... Other Acts & Sections .....\n\n3. (a) General Diary Reference : Entry No. <u>1174</u> Time <u>15:45 hrs</u>\n\n(b) Occurrence of Offence : Day <u>Friday</u> Date <u>17/06/19</u> Time .....\n\n(c) Information Received Date <u>17/06/19</u> Time .....\n\n4. Type of Information : Written / Oral\n\nAbout 2 km east",
+     "seconds": 36.83
+    },
+    "actcopy": {
+     "output": "10. Total value of Properties stolen / involved\n\n11. Inquest report / U.D. : Case No., if any\n\n12. FIR Contents : (Attach separate sheet, if required)\n\nwritten complaint of the\n\ncomplainant is attached and treated as FIR.\n\n13. Action taken : Since the above report reveals commission of offence (s) u/s\n\nIPC\n\nregistered the case and took up the investigation / directed\n\nASI P. Sample\n\nto take up the investigation / transferred to P.S. on point of jurisdiction.\n\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.",
+     "seconds": 20.6
+    },
+    "copy": {
+     "output": "W.B.P. Form No. 27\n\n<img alt=\"Circular stamp of the B.D. HANNAGAR POLICE STATION, SPECIMEN, with handwritten text '24 PGS (NS)' over it.\"/>\n\nFIRST INFORMATION REPORT\n\nFirst Information of a cognizable crime reported under section 154 Cr. P. C. at P. S.\n\n1. Dist. <u>24 PGS (NS)</u> Sub-Divn. <u>BDN</u> P.S. <u>BDN (S)</u> Year <u>2019</u> FIR No. <u>58</u> Date <u>17/06/19</u>\n\n2. (i) Act <u>IPC</u> Sections ..... (ii) Act ..... Sections .....\n\n(iii) Act ..... Sections ..... Other Acts & Sections .....\n\n3. (a) General Diary Reference : Entry No. <u>1174</u> Time <u>15:45 hrs</u>\n\n(b) Occurrence of Offence : Day <u>Friday</u> Date <u>17/06/19</u> Time .....\n\n(c) Information Received Date <u>17/06/19</u> Time .....\n\n4. Type of Information : Written / Oral\n\n5. Place of Occurrence : (a) Direction and Distance from P.S. <u>About 2 Km, east</u>\n\n(a) Address <u>CK Block, Specimen Park</u>\n\n(b) In case outside limit of this Police Station, then the name of P.S. ....\n\n6. Complainant / Informant :\n\n(a) Name <u>Farida Specimen</u>\n\n(b) Father's / Husband's Name <u>salim Specimen</u>\n\n(c) Date / Year of Birth <u>41 years</u>\n\n(d) Nationality <u>Indian</u>\n\n(e) Address <u>Flat 3, Block C, Specimen Lane</u>\n\n7. Details of Known / Suspected / Unknown / Accused with full particulars\n\n(Attach separate sheet, if necessary) <u>Gopal Example</u>\n\n8. Reasons for delay in reporting by the Complainant / Informant .....\n\n9. Particulars of Properties stolen / involved ; (Attach separate sheet, if required)\n\n<u>Nil</u>\n\n10. Total value of Properties stolen / involved .....\n\n11. Inquest report / U.D. : Case No., if any .....\n\n12. FIR Contents : (Attach separate sheet, if required) <u>written complaint of the</u>\n\n<u>complainant is attached and treated as FIR.</u>\n\n13. Action taken : Since the above report reveals commission of offence (s) u/s\n\n<u>IPC</u>\n\nregistered the case and took up the investigation / directed\n\n<u>ASI P. Sample</u>\n\nto take up the investigation / transferred to P.S. .... on point of jurisdiction.\n\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.\n\n<u>Farida</u>\n\nSignature / Thumb Impression of\nComplainant / Informant\n\n<u>P. Sample</u>\n\nSignature of the Officer-in-Charge, Police Station\nName : <u>ASI P. Sample</u>\n\nSPECIMEN FOR SOFTWARE TESTING. Every name and event is made up.",
+     "seconds": 92.85
+    },
+    "ask_sections": {
+     "output": "I don't know",
+     "seconds": 4.44
+    }
+   },
+   "qwen": {
+    "pick2": {
+     "output": "{\"written\": \"BDN(S)\", \"station\": \"Bidhannagar South\"}\n",
+     "seconds": 7.07
+    },
+    "top": {
+     "output": "{\n  \"station\": \"BDN(S)\",\n  \"year\": \"2019\",\n  \"statutes\": [\n    \"IPC\"\n  ]\n}\n",
+     "seconds": 6.31
+    },
+    "action": {
+     "output": "```json\n{\n    \"statutes\": \"IPC\"\n}\n```\n",
+     "seconds": 4.4
+    },
+    "topz": {
+     "output": "{\"statutes\": \"null\"}\n",
+     "seconds": 6.44
+    },
+    "actz": {
+     "output": "```json\n{\n    \"statutes\": \"IPC\"\n}\n```\n",
+     "seconds": 7.71
+    },
+    "pick": {
+     "output": "```json\n{\n    \"written\": \"BDN(S)\",\n    \"station\": \"Bidhannagar South\"\n}\n```\n",
+     "seconds": 6.09
+    },
+    "stamp": {
+     "output": "```json\n{\n    \"stamp\": \"BIDHANNAGAR SOUTH POLICE STATION\"\n}\n```\n",
+     "seconds": 12.21
+    },
+    "extract": {
+     "output": "```json\n{\n    \"station\": \"BDN P.S.\",\n    \"year\": \"2019\",\n    \"statutes\": \"IPC\"\n}\n```\n",
+     "seconds": 6.61
+    },
+    "topcopy": {
+     "output": "W.B.P. Form No. 27\nFIRST INFORMATION REPORT\nFirst Information of a cognizable crime reported under section 154 Cr. P. C. at P. S.\n1. Dist. 24 DGS (N) Sub-Divn BDN P.S. BDN (S) Year 2019 FIR No. 58 Date 17/06/19\n2. (i) Act IPC Sections (ii) Act Sections\n(iii) Act Sections Other Acts & Sections\n3. (a) General Diary Reference : Entry No. 1174 Time 15:45 hrs\n(b) Occurrence of Offence : Day Friday Date 17/06/19 Time\n(c) Information Received Date 17/06/19 Time\n4. Type of Information : Written / Oral\n",
+     "seconds": 16.86
+    },
+    "actcopy": {
+     "output": "10. Total value of Properties stolen / involved\n11. Inquest report / U.D. : Case No., if any\n12. FIR Contents : (Attach separate sheet, if required) written complaint of the\ncomplainant is attached and treated as FIR.\n13. Action taken : Since the above report reveals commission of offence (s) u/s\nIPC\nregistered the case and took up the investigation / directed\nASIP. Sample\nto take up the investigation / transferred to P.S.\non point of jurisdiction.\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.\n",
+     "seconds": 13.01
+    },
+    "copy": {
+     "output": "W.B.P. Form No. 27\nB. ANNAGAR S.\nSPECIMEN\nFIRST INFORMATION REPORT\nFirst information of a cognizable crime reported under section 154 Cr. P. C. at P. S.\n1. Dist. BGS (N) Sub-Div. BDN P.S. BDN (S) Year 2019 FIR No. 58 Date 17/06/19\n2. (i) Act IPC Sections (ii) Act Sections\n(iii) Act Sections Other Acts & Sections\n3. (a) General Diary Reference : Entry No. 1174 Time 15:45 hrs\n(b) Occurrence of Offence : Day Friday Date 17/06/19 Time\n(c) Information Received Date 17/06/19 Time\n4. Type of Information : Written / Oral\n5. Place of Occurrence : (a) Direction and Distance from P.S. About 2 Km, east\n(a) Address CK Block, Specimen Park\n(b) In case outside limit of this Police Station, then the name of P.S.\n6. Complainant / Informant :\n(a) Name Farida Specimen\n(b) Father's / Husband's Name Salim Specimen\n(c) Date / Year of Birth 41 years\n(d) Nationality Indian\n(e) Address Flat 3, Block C, Specimen Lane\n7. Details of Known / Suspected / Unknown / Accused with full particulars\n(Attach separate sheet, if necessary) Gopal Example\n8. Reasons for delay in reporting by the Complainant / Informant\n9. Particulars of Properties stolen / involved ; (Attach separate sheet, if required)\nNil\n10. Total value of Properties stolen / involved\n11. Inquest report / U.D. : Case No., if any\n12. FIR Contents : (Attach separate sheet, if required) written complaint of the\ncomplainant is attached and treated as FIR.\n13. Action taken : Since the above report reveals commission of offence (s) u/s\nIPC\nregistered the case and took up the investigation / directed\nASI P. Sample\nto take up the investigation / transferred to P.S. on point of jurisdiction.\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.\nFarida\nSignature / Thumb Impression of\nComplainant / Informant\nP. Sample\nSignature of the Officer-in-Charge, Police Station\nName : ASI P. Sample\nSPECIMEN FOR SOFTWARE TESTING. Every name and event is made up.\n",
+     "seconds": 44.71
+    }
+   },
+   "wall": 199.7
+  },
+  "case4_order.jpg": {
+   "patram": {
+    "order": {
+     "output": "```json\n{\n  \"station\": \"Bidhannagar South P.S.\",\n  \"case_no\": \"58\",\n  \"year\": \"2019\",\n  \"statutes\": \"341/323/506/34\",\n  \"bond\": \"10,000\",\n  \"sureties\": \"one\",\n  \"conditions\": [\n    \"The accused shall appear before the Investigating Officer once a week.\",\n    \"The accused shall not leave the district without permission of this Court.\",\n    \"The accused shall not contact or threaten any witness.\"\n  ]\n}\n```",
+     "seconds": 18.46
+    },
+    "ordercopy": {
+     "output": "<b>IN THE COURT OF THE JUDICIAL MAGISTRATE, SPECIMEN COURT</b>\n\n<b>Bidhannagar, North 24 Parganas</b>\n\n<b><u>ORDER ON BAIL AND RELEASE</u></b>\n\nBail Application No. 669/2019\n\nRef : Bidhannagar South P.S. Case No. 58 of 2019 dated 17/06/19\n\nUnder section(s) 341/323/506/34 of the Indian Penal Code\n\nState of West Bengal versus Gopal Example\n\nOrder dated 27/07/2019\n\nThe accused person, Gopal Example, son of Hari Example, has been produced from custody. Heard the learned advocate for the accused and the learned Assistant Public Prosecutor. Perused the case diary.\n\nConsidering the period of detention and the progress of the investigation, the prayer for bail is allowed.\n\nThe accused may be released on bail in connection with the above case, on furnishing a bond of Rs. 10,000/- with one surety of like amount, to the satisfaction of this Court, subject to the following conditions :\n\n1. The accused shall appear before the Investigating Officer once a week.\n2. The accused shall not leave the district without permission of this Court.\n3. The accused shall not contact or threaten any witness.\n\nIssue release order to the Superintendent of the Correctional Home accordingly, if the accused is not wanted in any other case.\n\nSd/- (Specimen)\nJudicial Magistrate\n\n<b>SPECIMEN FOR SOFTWARE TESTING. Every name and event is made up.</b>",
+     "seconds": 44.55
+    }
+   },
+   "qwen": {
+    "order": {
+     "output": "```json\n{\n    \"station\": \"Bidhannagar South P.S.\",\n    \"case_no\": \"58\",\n    \"year\": \"2019\",\n    \"statutes\": \"341/323/506/34\",\n    \"bond\": \"10000\",\n    \"sureties\": \"1\",\n    \"conditions\": [\n        \"The accused shall appear before the Investigating Officer once a week.\",\n        \"The accused shall not leave the district without permission of this Court.\",\n        \"The accused shall not contact or threaten any witness.\"\n    ]\n}\n```\n",
+     "seconds": 13.09
+    }
+   },
+   "wall": 63.0
+  },
+  "case5_fir.jpg": {
+   "patram": {
+    "pick2": {
+     "output": "{\"written\": \"Rajarhat\", \"station\": \"Rajarhat\"}",
+     "seconds": 5.58
+    },
+    "top": {
+     "output": "```json\n{\n  \"station\": \"Rajarhat\",\n  \"year\": null,\n  \"statutes\": \"IPC 380/457\"\n}\n```",
+     "seconds": 8.19
+    },
+    "action": {
+     "output": "{\"statutes\": \"IPC\"}",
+     "seconds": 4.83
+    },
+    "topz": {
+     "output": "{\"statutes\": \"380/457\"}",
+     "seconds": 4.66
+    },
+    "actz": {
+     "output": "{\"statutes\": \"IPC\"}",
+     "seconds": 4.03
+    },
+    "pick": {
+     "output": "{\"written\": \"Rajarhat\", \"station\": \"Rajarhat\"}",
+     "seconds": 6.04
+    },
+    "stamp": {
+     "output": "{\"stamp\": \"RAJARHAT POLICE\"}",
+     "seconds": 5.52
+    },
+    "extract": {
+     "output": "```json\n{\n    \"station\": \"Rajarhat\",\n    \"year\": \"2017\",\n    \"statutes\": \"380/457\"\n}\n```",
+     "seconds": 8.03
+    },
+    "topcopy": {
+     "output": "W.B.P. Form No. 27\n\n<img alt=\"Circular stamp of the Rajarhat Police Station with 'SPECIMEN' in the center.\"/>\n\nFIRST INFORMATION REPORT\n\nFirst Information of a cognizable crime reported under section 154 Cr. P. C. at P. S.\n\n1. Dist. <u>22 P.S. (M)</u> Sub-Divn. <u>BDN</u> P.S. <u>Rajarhat</u> Year ..... FIR No. <u>302</u> Date <u>29/11/17</u>\n\n2. (i) Act <u>IPC</u> Sections <u>380/457</u> (ii) Act ..... Sections .....\n\n(iii) Act ..... Sections ..... Other Acts & Sections .....\n\n3. (a) General Diary Reference : Entry No. <u>966</u> Time <u>08:30 hrs</u>\n\n(b) Occurrence of Offence : Day <u>Friday</u> Date <u>29/11/17</u> Time .....\n\n(c) Information Received Date <u>29/11/17</u> Time .....\n\n4. Type of Information : Written / Oral\n\n<u>About 2 km east</u>",
+     "seconds": 37.12
+    },
+    "actcopy": {
+     "output": "10. Total value of Properties stolen / involved\n\n11. Inquest report / U.D. : Case No., if any\n\n12. FIR Contents : (Attach separate sheet, if required)\n\n<i>Written complaint of the\ncomplainant is attached and treated as FIR.</i>\n\n13. Action taken : Since the above report reveals commission of offence (s) u/s\n\n<i>IPC</i>\n\n<i>380/457</i>\n\nregistered the case and took up the investigation / directed\n\n<i>S. K. Sample</i>\n\nto take up the investigation / transferred to P.S.\n\non point of jurisdiction.\n\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.",
+     "seconds": 23.18
+    },
+    "copy": {
+     "output": "W.B.P. Form No. 27\n\n<img alt=\"Circular stamp of the Rajarhat Police Station with 'SPECIMEN' in the center.\"/>\n\nFIRST INFORMATION REPORT\n\nFirst Information of a cognizable crime reported under section 154 Cr. P. C. at P. S.\n\n1. Dist. <u>IPC</u> Sub-Divn. <u>BDN</u> P.S. <u>Rajarhat</u> Year <u>08</u> FIR No. <u>302</u> Date <u>29/11/17</u>\n\n2. (i) Act <u>IPC</u> Sections <u>380/457</u> (ii) Act ..... Sections .....\n\n(iii) Act ..... Sections ..... Other Acts & Sections .....\n\n3. (a) General Diary Reference : Entry No. <u>966</u> Time <u>08:30 hrs</u>\n\n(b) Occurrence of Offence : Day <u>Friday</u> Date <u>29/11/17</u> Time .....\n\n(c) Information Received Date ..... Time .....\n\n4. Type of Information : Written / Oral ..... <u>About 2 km, east</u>\n\n5. Place of Occurrence : (a) Direction and Distance from P.S. <u>Specimen Pally, House 12</u>\n\n(a) Address .....\n\n(b) In case outside limit of this Police Station, then the name of P.S. ....\n\n6. Complainant / Informant : <u>Lakshmi Specimen</u>\n\n(a) Name ..... <u>Ratan Specimen</u>\n\n(b) Father's / Husband's Name ..... <u>41 years</u>\n\n(c) Date / Year of Birth ..... <u>Indian</u>\n\n(d) Nationality ..... <u>Flat 3, Block C, Specimen Lane</u>\n\n7. Details of Known / Suspected / Unknown / Accused with full particulars\n(Attach separate sheet, if necessary) ..... <u>Imran Example</u>\n\n8. Reasons for delay in reporting by the Complainant / Informant .....\n\n9. Particulars of Properties stolen / involved : (Attach separate sheet, if required)\n<u>Gold chain, cash Rs. 9,000</u>\n\n10. Total value of Properties stolen / involved .....\n\n11. Inquest report / U.D. : Case No., if any ..... <u>Written complaint of the</u>\n\n12. FIR Contents : (Attach separate sheet, if required)\n<u>complainant is attached and treated as FIR.</u>\n\n13. Action taken : Since the above report reveals commission of offence (s) u/s <u>380/457</u>\n<u>IPC</u>\n\nregistered the case and took up the investigation / directed ..... <u>S.I K. Sample</u>\nto take up the investigation / transferred to P.S. ..... on point of jurisdiction.\n\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.\n\n<u>Lakshmi</u>\nSignature / Thumb Impression of\nComplainant / Informant\n\n<u>K. Sample</u>\nSignature of the Officer-in-Charge, Police Station\nName : <u>S.I K. Sample</u>\n\nSPECIMEN FOR SOFTWARE TESTING. Every name and event is made up.",
+     "seconds": 93.37
+    },
+    "ask_year": {
+     "output": "I don't know",
+     "seconds": 4.4
+    }
+   },
+   "qwen": {
+    "pick2": {
+     "output": "```json\n{\n    \"written\": \"Rajarhat\",\n    \"station\": \"Rajarhat\"\n}\n```\n",
+     "seconds": 7.77
+    },
+    "top": {
+     "output": "{\n  \"station\": \"Rajarhat\",\n  \"year\": null,\n  \"statutes\": [\n    \"IPC 380/457\"\n  ]\n}\n",
+     "seconds": 6.76
+    },
+    "action": {
+     "output": "```json\n{\n    \"statutes\": \"380/457 IPC\"\n}\n```\n",
+     "seconds": 4.93
+    },
+    "topz": {
+     "output": "```json\n{\n    \"statutes\": \"380/457\"\n}\n```\n",
+     "seconds": 7.52
+    },
+    "actz": {
+     "output": "```json\n{\n    \"statutes\": \"380/457 IPC\"\n}\n```\n",
+     "seconds": 8.24
+    },
+    "pick": {
+     "output": "{\"written\": \"Rajarhat\", \"station\": \"Rajarhat\"}\n",
+     "seconds": 5.04
+    },
+    "stamp": {
+     "output": "```json\n{\n    \"stamp\": \"RAJARHAT POLICE\"\n}\n```\n",
+     "seconds": 11.81
+    },
+    "extract": {
+     "output": "```json\n{\n    \"station\": \"Rajarhat\",\n    \"year\": null,\n    \"statutes\": \"380/457\"\n}\n```\n",
+     "seconds": 6.65
+    },
+    "topcopy": {
+     "output": "W.B.P. Form No. 27\nFIRST INFORMATION REPORT\nFirst Information of a cognizable crime reported under section 154 Cr. P. C. at P. S.\n1. Dist. 24 Parg (N) Sub-Divn BDN P.S. Rajarhat Year FIR No. 302 Date 29/11/17\n2. (i) Act IPC Sections 380/457 (ii) Act Sections\n(iii) Act Sections Other Acts & Sections\n3. (a) General Diary Reference : Entry No. 966 Time 08:30 hrs\n(b) Occurrence of Offence : Day Friday Date 29/11/17 Time\n(c) Information Received Date 29/11/17 Time\n4. Type of Information : Written / Oral\nAbout 2 km east\n",
+     "seconds": 17.21
+    },
+    "actcopy": {
+     "output": "10. Total value of Properties stolen / involved\n11. Inquest report / U.D. : Case No., if any\n12. FIR Contents : (Attach separate sheet, if required) Written complaint of the\ncomplainant is attached and treated as FIR.\n13. Action taken : Since the above report reveals commission of offence (s) u/s\n380/457\nIPC\nregistered the case and took up the investigation / directed\nS J K. Sample\nto take up the investigation / transferred to P.S.\non point of jurisdiction.\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.\n",
+     "seconds": 13.69
+    },
+    "copy": {
+     "output": "W.B.P. Form No. 27\nSPECIMEN\nFIRST INFORMATION REPORT\nFirst information of a cognizable crime reported under section 154 Cr. P. C. at P. S.\n1. Dist. (M) Sub-Div. BSN P.S. Rajarhat Year FIR No. 302 Date 29/4/17\n2. (i) Act IPC Sections 380/457 (ii) Act Sections\n(iii) Act Sections Other Acts & Sections\n3. (a) General Diary Reference : Entry No. 966 Time 08:30 hrs\n(b) Occurrence of Offence : Day Friday Date 29/11/17 Time\n(c) Information Received Date 29/11/17 Time\n4. Type of Information : Written / Oral\n5. Place of Occurrence : (a) Direction and Distance from P.S. About 2 km, east\n(a) Address Specimen Pally, House 12\n(b) In case outside limit of this Police Station, then the name of P.S.\n6. Complainant / Informant :\n(a) Name Lakshmi Specimen\n(b) Father's / Husband's Name Ratan Specimen\n(c) Date / Year of Birth 41 years\n(d) Nationality Indian\n(e) Address Flat 3, Block C, Specimen Lane\n7. Details of Known / Suspected / Unknown / Accused with full particulars\n(Attach separate sheet, if necessary) Imran Example\n8. Reasons for delay in reporting by the Complainant / Informant\n9. Particulars of Properties stolen / involved : (Attach separate sheet, if required)\nGold chain, cash Rs. 9,000\n10. Total value of Properties stolen / involved\n11. Inquest report / U.D. : Case No., if any\n12. FIR Contents : (Attach separate sheet, if required) Written complaint of the\ncomplaint is attached and treated as FIR.\n13. Action taken : Since the above report reveals commission of offence (s) u/s 380/457\nIPC\nregistered the case and took up the investigation / directed S.K. Sample\nto take up the investigation / transferred to P.S. on point of jurisdiction.\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.\nLakshmi\nSignature / Thumb Impression of\nComplainant / Informant\nK. Sample\nSignature of the Officer-in-Charge, Police Station\nName : S.K. Sample\nSPECIMEN FOR SOFTWARE TESTING. Every name and event is made up.\n",
+     "seconds": 46.08
+    }
+   },
+   "wall": 205.0
+  },
+  "case5_order.jpg": {
+   "patram": {
+    "order": {
+     "output": "```json\n{\n  \"station\": \"Rajarhat P.S.\",\n  \"case_no\": \"302\",\n  \"year\": \"2017\",\n  \"statutes\": \"380/457\",\n  \"bond\": \"10,000\",\n  \"sureties\": \"one\",\n  \"conditions\": [\n    \"The accused shall appear before the Investigating Officer once a week.\",\n    \"The accused shall not leave the district without permission of this Court.\",\n    \"The accused shall not contact or threaten any witness.\"\n  ]\n}\n```",
+     "seconds": 17.75
+    },
+    "ordercopy": {
+     "output": "<b>IN THE COURT OF THE JUDICIAL MAGISTRATE, SPECIMEN COURT</b>\n\n<b>Bidhannagar, North 24 Parganas</b>\n\n<b><u>ORDER ON BAIL AND RELEASE</u></b>\n\nBail Application No. 913/2017\n\nRef : Rajarhat P.S. Case No. 302 of 2017 dated 29/11/17\n\nUnder section(s) 380/457 of the Indian Penal Code\n\nState of West Bengal versus Imran Example\n\nOrder dated 12/12/2017\n\nThe accused person, Imran Example, son of Yusuf Example, has been produced from custody. Heard the learned advocate for the accused and the learned Assistant Public Prosecutor. Perused the case diary.\n\nConsidering the period of detention and the progress of the investigation, the prayer for bail is allowed.\n\nThe accused may be released on bail in connection with the above case, on furnishing a bond of Rs. 10,000/- with one surety of like amount, to the satisfaction of this Court, subject to the following conditions :\n\n1. The accused shall appear before the Investigating Officer once a week.\n2. The accused shall not leave the district without permission of this Court.\n3. The accused shall not contact or threaten any witness.\n\nIssue release order to the Superintendent of the Correctional Home accordingly, if the accused is not wanted in any other case.\n\nSd/- (Specimen)\nJudicial Magistrate\n\n<b>SPECIMEN FOR SOFTWARE TESTING. Every name and event is made up.</b>",
+     "seconds": 44.2
+    }
+   },
+   "qwen": {
+    "order": {
+     "output": "```json\n{\n    \"station\": \"Rajarhat P.S.\",\n    \"case_no\": \"302\",\n    \"year\": \"2017\",\n    \"statutes\": \"380/457\",\n    \"bond\": \"10000\",\n    \"sureties\": \"1\",\n    \"conditions\": [\n        \"The accused shall appear before the Investigating Officer once a week.\",\n        \"The accused shall not leave the district without permission of this Court.\",\n        \"The accused shall not contact or threaten any witness.\"\n    ]\n}\n```\n",
+     "seconds": 12.71
+    }
+   },
+   "wall": 62.0
+  },
+  "case6_fir.jpg": {
+   "patram": {
+    "pick2": {
+     "output": "{\"written\": \"Airport\", \"station\": \"Airport\"}",
+     "seconds": 5.15
+    },
+    "top": {
+     "output": "```json\n{\n    \"station\": \"Airport\",\n    \"year\": \"2018\",\n    \"statutes\": \"420/467/468/471/120B/34\"\n}\n```",
+     "seconds": 8.81
+    },
+    "action": {
+     "output": "{\"statutes\": \"420/467/468/471\"}",
+     "seconds": 5.56
+    },
+    "topz": {
+     "output": "\"420/467/468/471/120B/34\"",
+     "seconds": 5.22
+    },
+    "actz": {
+     "output": "{\"statutes\": \"120B/34 IPC\"}",
+     "seconds": 4.49
+    },
+    "pick": {
+     "output": "{\"written\": \"Airport\", \"station\": \"Airport\"}",
+     "seconds": 5.7
+    },
+    "stamp": {
+     "output": "\"AIRPORT POLICE\"",
+     "seconds": 4.84
+    },
+    "extract": {
+     "output": "```json\n{\n    \"station\": \"BON\",\n    \"year\": \"2018\",\n    \"statutes\": \"420/467/468/47/120B/34 IPC\"\n}\n```",
+     "seconds": 9.09
+    },
+    "topcopy": {
+     "output": "W.B.P Form No. 27\n\nFIRST INFORMATION REPORT\n\nFirst Information of a cognizable crime reported under section 154 Cr. P. C. at P. S.\n\n1. Dist. <u>24 Dgs (N)</u> Sub-Divn. <u>BDN</u> P.S. <u>Airport</u> Year <u>2018</u> FIR No. <u>119</u> Date <u>08/09/18</u>\n\n2. (i) Act <u>IPC</u> Sections <u>420/467/468/471/120B/34</u> (ii) Act ..... Sections .....\n\n(iii) Act ..... Sections ..... Other Acts & Sections .....\n\n3. (a) General Diary Reference : Entry No. <u>1696</u> Time <u>09:30 hrs</u>\n\n(b) Occurrence of Offence : Day <u>Monday</u> Date <u>08/09/18</u> Time .....\n\n(c) Information Received Date <u>08/09/18</u> Time .....\n\n4. Type of Information : Written / Oral\n\nAbout 2 km east",
+     "seconds": 36.17
+    },
+    "actcopy": {
+     "output": "10. Total value of Properties stolen / involved\n\n11. Inquest report / U.D. : Case No., if any\n\n12. FIR Contents : (Attach separate sheet, if required)\n\nWritten complaint of the\ncomplainant is attached and treated as FIR.\n\n13. Action taken : Since the above report reveals commission of offence (s) u/s\n\n420/467/468/471\n\n120B/34 IPC\n\nSI D. Sample\n\nregistered the case and took up the investigation / directed\n\nto take up the investigation / transferred to P.S.\n\non point of jurisdiction.\n\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.",
+     "seconds": 21.85
+    },
+    "copy": {
+     "output": "W.B.P. Form No. 27\n\nFIRST INFORMATION REPORT\n\nFirst Information of a cognizable crime reported under section 154 Cr. P. C. at P. S.\n\n1. Dist. 24 Dgs (M) Sub-Divn BDN P.S. Airport Year 2018 FIR No. 119 Date 08/09/18\n\n2. (i) Act IPC Sections 420/467/468/47/120B/34 (ii) Act Sections (iii) Act Sections Other Acts & Sections\n\n3. (a) General Diary Reference : Entry No. 1696 Time 09:30 hrs (b) Occurrence of Offence : Day Monday Date 08/09/18 Time (c) Information Received Date 08/09/18 Time\n\n4. Type of Information : Written / Oral\n\n5. Place of Occurrence : (a) Direction and Distance from P.S. About 2 km, east (b) Address Specimen Travels, Gate 2\n\n6. Complainant / Informant : (a) Name Ritu Specimen (b) Father's / Husband's Name Ashok Specimen (c) Date / Year of Birth 41 years (d) Nationality Indian (e) Address Flat 3, Block C, Specimen Lane\n\n7. Details of Known / Suspected / Unknown / Accused with full particulars (Attach separate sheet, if necessary) Suresh Example\n\n8. Reasons for delay in reporting by the Complainant / Informant\n\n9. Particulars of Properties stolen / involved : (Attach separate sheet, if required) Forged tickets, 6 nos.\n\n10. Total value of Properties stolen / involved\n\n11. Inquest report / U.D. : Case No., if any Written complaint of the complainant is attached and treated as FIR\n\n12. FIR Contents : (Attach separate sheet, if required) 420/467/468/471 120B/34 IPC\n\n13. Action taken : Since the above report reveals commission of offence (s) u/s registered the case and took up the investigation / directed SI D. Sample to take up the investigation / transferred to P.S. on point of jurisdiction.\n\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.\n\nRitu Signature / Thumb Impression of Complainant / Informant\n\nD. Sample Signature of the Officer-in-Charge, Police Station Name : SI D. Sample\n\nSPECIMEN FOR SOFTWARE TESTING. Every name and event is made up.",
+     "seconds": 70.72
+    }
+   },
+   "qwen": {
+    "pick2": {
+     "output": "```json\n{\n    \"written\": \"Airport\",\n    \"station\": \"Airport\"\n}\n```\n",
+     "seconds": 7.47
+    },
+    "top": {
+     "output": "{\n  \"station\": \"Airport\",\n  \"year\": \"2018\",\n  \"statutes\": \"IPC 420/467/468/47/120B/34\"\n}\n",
+     "seconds": 7.55
+    },
+    "action": {
+     "output": "```json\n{\n    \"statutes\": \"420/467/468/471 120B/34 IPC\"\n}\n```\n",
+     "seconds": 6.13
+    },
+    "topz": {
+     "output": "```json\n{\n    \"statutes\": \"420/467/468/47/120B/34\"\n}\n```\n",
+     "seconds": 8.64
+    },
+    "actz": {
+     "output": "```json\n{\n    \"statutes\": \"420/467/468/471 120B/34 IPC\"\n}\n```\n",
+     "seconds": 9.34
+    },
+    "pick": {
+     "output": "{\"written\": \"Airport\", \"station\": \"Airport\"}\n",
+     "seconds": 4.72
+    },
+    "stamp": {
+     "output": "```json\n{\n    \"stamp\": \"AIRPORT POLICE\"\n}\n```\n",
+     "seconds": 11.57
+    },
+    "extract": {
+     "output": "```json\n{\n    \"station\": \"Airport\",\n    \"year\": \"2018\",\n    \"statutes\": \"420/467/468/471/120B/34 IPC\"\n}\n```\n",
+     "seconds": 7.85
+    },
+    "topcopy": {
+     "output": "W.B.P. Form No. 27\nAIRPORT POLICE\nSPECIMEN\nFIRST INFORMATION REPORT\nFirst Information of a cognizable crime reported under section 154 Cr. P. C. at P. S.\n1. Dist. 24 Dgs (N) Sub-Divn BDN P.S. Airport Year 2018 FIR No. 119 Date 08/09/18\n2. (i) Act IPC Sections 420/467/468/47/120B/34 (ii) Act Sections\n(iii) Act Sections Other Acts & Sections\n3. (a) General Diary Reference : Entry No. 1696 Time 09:30 hrs\n(b) Occurrence of Offence : Day Monday Date 08/09/18 Time\n(c) Information Received Date 08/09/18 Time\n4. Type of Information : Written / Oral\nAbout 2 km east\n",
+     "seconds": 19.66
+    },
+    "actcopy": {
+     "output": "10. Total value of Properties stolen / involved\n11. Inquest report / U.D. : Case No., if any\n12. FIR Contents : (Attach separate sheet, if required) Written complaint of the\ncomplainant is attached and treated as FIR.\n13. Action taken : Since the above report reveals commission of offence (s) u/s\n420/467/468/471\n120B/34 IPC\nregistered the case and took up the investigation / directed\nSI D. Sample\nto take up the investigation / transferred to P.S.\non point of jurisdiction.\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.\n",
+     "seconds": 14.57
+    },
+    "copy": {
+     "output": "W.B.P.S. Form No. 27\nAIRPORT POLICE\nSPECIMEN\nFIRST INFORMATION REPORT\nFirst information of a cognizable crime reported under section 154 Cr. P. C. at P.S.\n1. Dist. 24 Dgs (N) Sub-Div. BDN P.S. Airport Year 2018 FIR No. 119 Date 08/09/18\n2. (i) Act IPC Sections 420/467/468/47/120B/34 (ii) Act Sections\n(iii) Act Sections Other Acts & Sections\n3. (a) General Diary Reference : Entry No. 1696 Time 09:30 hrs\n(b) Occurrence of Offence : Day Monday Date 08/09/18 Time\n(c) Information Received Date 08/09/18 Time\n4. Type of Information : Written / Oral\n5. Place of Occurrence : (a) Direction and Distance from P.S. About 2 km, east\n(a) Address Specimen Travels, Gate 2\n(b) In case outside limit of this Police Station, then the name of P.S.\n6. Complainant / Informant :\n(a) Name Ritu Specimen\n(b) Father's / Husband's Name Ashok Specimen\n(c) Date / Year of Birth 41 years\n(d) Nationality Indian\n(e) Address Flat 3, Block C, Specimen Lane\n7. Details of Known / Suspected / Unknown / Accused with full particulars\n(Attach separate sheet, if necessary) Suresh Example\n8. Reasons for delay in reporting by the Complainant / Informant\n9. Particulars of Properties stolen / involved ; (Attach separate sheet, if required)\nForged tickets, 6 nos.\n10. Total value of Properties stolen / involved\n11. Inquest report / U.D. : Case No., if any\n12. FIR Contents : (Attach separate sheet, if required) Written complaint of the\ncomplainant is attached and treated as FIR.\n13. Action taken : Since the above report reveals commission of offence (s) u/s\n420/467/468/471\n120B/34 IPC\nregistered the case and took up the investigation / directed SI D. Sample\nto take up the investigation / transferred to P.S. on point of jurisdiction.\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.\nRitu\nD. Sample\nSignature / Thumb Impression of Signature of the Officer-in-Charge, Police Station\nComplainant / Informant Name : SI D. Sample\nSPECIMEN FOR SOFTWARE TESTING. Every name and event is made up.\n",
+     "seconds": 48.13
+    }
+   },
+   "wall": 177.6
+  },
+  "case6_order.jpg": {
+   "patram": {
+    "order": {
+     "output": "```json\n{\n  \"station\": \"Airport P.S.\",\n  \"case_no\": \"119\",\n  \"year\": \"2018\",\n  \"statutes\": \"420/467/468/120B/34\",\n  \"bond\": \"25,000/-\",\n  \"sureties\": \"two\",\n  \"conditions\": [\n    \"The accused shall appear before the Investigating Officer once a week.\",\n    \"The accused shall not leave the district without permission of this Court.\",\n    \"The accused shall not contact or threaten any witness.\"\n  ]\n}\n```",
+     "seconds": 18.24
+    },
+    "ordercopy": {
+     "output": "<b>IN THE COURT OF THE JUDICIAL MAGISTRATE, SPECIMEN COURT</b>\n\n<b>Bidhannagar, North 24 Parganas</b>\n\n<b><u>ORDER ON BAIL AND RELEASE</u></b>\n\nBail Application No. 730/2018\n\nRef : Airport P.S. Case No. 119 of 2018 dated 08/09/18\n\nUnder section(s) 420/467/468/120B/34 of the Indian Penal Code\n\nState of West Bengal versus Suresh Example\n\nOrder dated 18/10/2018\n\nThe accused person, Suresh Example, son of Ramesh Example, has been produced from custody.\n\nHeard the learned advocate for the accused and the learned Assistant Public Prosecutor. Perused the case diary.\n\nConsidering the period of detention and the progress of the investigation, the prayer for bail is allowed.\n\nThe accused may be released on bail in connection with the above case, on furnishing a bond of Rs. 25,000/- with two sureties of like amount each, one of whom must be local, to the satisfaction of this Court, subject to the following conditions :\n\n1. The accused shall appear before the Investigating Officer once a week.\n2. The accused shall not leave the district without permission of this Court.\n3. The accused shall not contact or threaten any witness.\n\nIssue release order to the Superintendent of the Correctional Home accordingly, if the accused is not wanted in any other case.\n\nSd/- (Specimen)\n\nJudicial Magistrate\n\n<b>SPECIMEN FOR SOFTWARE TESTING. Every name and event is made up.</b>",
+     "seconds": 45.95
+    }
+   },
+   "qwen": {
+    "order": {
+     "output": "```json\n{\n    \"station\": \"Airport P.S.\",\n    \"case_no\": \"119\",\n    \"year\": \"2018\",\n    \"statutes\": \"420/467/468/120B/34\",\n    \"bond\": \"25000\",\n    \"sureties\": \"2\",\n    \"conditions\": [\n        \"The accused shall appear before the Investigating Officer once a week.\",\n        \"The accused shall not leave the district without permission of this Court.\",\n        \"The accused shall not contact or threaten any witness.\"\n    ]\n}\n```\n",
+     "seconds": 13.39
+    }
+   },
+   "wall": 64.2
+  },
+  "case7_fir.jpg": {
+   "patram": {
+    "pick2": {
+     "output": "{\"written\": \"BDN\", \"station\": \"null\"}",
+     "seconds": 4.8
+    },
+    "top": {
+     "output": "```json\n{\n  \"station\": \"Rajarhat\",\n  \"year\": \"2023\",\n  \"statutes\": \"UP Act 3/5(1)\"\n}\n```",
+     "seconds": 8.3
+    },
+    "action": {
+     "output": "\"UP Act\"",
+     "seconds": 4.04
+    },
+    "topz": {
+     "output": "\"3/5(1)\"",
+     "seconds": 3.93
+    },
+    "actz": {
+     "output": "\"UP Act\"",
+     "seconds": 3.32
+    },
+    "pick": {
+     "output": "{\"written\": \"Rajarhat\", \"station\": \"Rajarhat\"}",
+     "seconds": 5.77
+    },
+    "stamp": {
+     "output": "\"RAJARHAT POLICE\"",
+     "seconds": 4.73
+    },
+    "extract": {
+     "output": "```json\n{\n    \"station\": \"Rajarhat\",\n    \"year\": \"2023\",\n    \"statutes\": \"3/5(1)\"\n}\n```",
+     "seconds": 7.93
+    },
+    "topcopy": {
+     "output": "<img alt=\"Circular stamp of the Rajarhat Police Station with 'SPECIMEN' in the center and '24/10/23' at the bottom.\"/>\n\nW.B.P Form No. 27\n\nFIRST INFORMATION REPORT\n\nFirst Information of a cognizable crime reported under section 154 Cr. P. C. at P. S.\n\n1. Dist. <u>24 Pgs (N)</u> Sub-Divn. <u>BDN</u> P.S. <u>Rajarhat</u> Year <u>2023</u> FIR No. <u>246</u> Date <u>10/10/23</u>\n\n2. (i) Act <u>UP Act</u> Sections <u>3/5(1)</u> (ii) Act ..... Sections .....\n\n(iii) Act ..... Sections ..... Other Acts & Sections .....\n\n3. (a) General Diary Reference : Entry No. <u>883</u> Time <u>20:30 hrs</u>\n\n(b) Occurrence of Offence : Day <u>Friday</u> Date <u>10/10/23</u> Time .....\n\n(c) Information Received Date <u>10/10/23</u> Time .....\n\n4. Type of Information : Written / Oral\n\n5. Place of Occurrence : .....",
+     "seconds": 37.87
+    },
+    "actcopy": {
+     "output": "10. Total value of Properties stolen / involved\n\n11. Inquest report / U.D. : Case No., if any\n\n12. FIR Contents : (Attach separate sheet, if required)\n\nwritten complaint of the\ncomplainant is attached and treated as FIR.\n\n13. Action taken : Since the above report reveals commission of offence (s) u/s\n\n3/5(1)\n\nUP Act\n\nregistered the case and took up the investigation / directed\n\nS.I.E. Sample\n\nto take up the investigation / transferred to P.S.\n\non point of jurisdiction.\n\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.",
+     "seconds": 20.96
+    },
+    "copy": {
+     "output": "W.B.P. RAJARHAT POLICE\nSPECIMEN\n\nFIRST INFORMATION REPORT\n\nFirst Information of a cognizable crime reported under section 154 Cr. P. C. at P. S.\n\n1. Dist. <u>UP Act</u> (N) Sub-Divn. <u>BDN</u> P.S. <u>Rajarhat</u> Year <u>2023</u> FIR No. <u>246</u> Date <u>10/10/23</u>\n\n2. (i) Act ..... Sections <u>3/5(1)</u> ..... (ii) Act ..... Sections .....\n\n(iii) Act ..... Sections ..... Other Acts & Sections .....\n\n3. (a) General Diary Reference : Entry No. <u>883</u> Time <u>20:30 hrs</u>\n\n(b) Occurrence of Offence : Day <u>Friday</u> Date <u>10/10/23</u> Time .....\n\n(c) Information Received Date <u>10/10/23</u> Time .....\n\n4. Type of Information : Written / Oral\n\n5. Place of Occurrence : (a) Direction and Distance from P.S. <u>About 2 km, east</u>\n\n(a) Address <u>Specimen Market</u>\n\n(b) In case outside limit of this Police Station, then the name of P.S. ....\n\n6. Complainant / Informant :\n\n(a) Name <u>Kamal Specimen</u>\n\n(b) Father's / Husband's Name <u>Leela Specimen</u>\n\n(c) Date / Year of Birth <u>41 years</u>\n\n(d) Nationality <u>Indian</u>\n\n(e) Address <u>Flat 3, Block C, Specimen Lane</u>\n\n7. Details of Known / Suspected / Unknown / Accused with full particulars\n\n(Attach separate sheet, if necessary) <u>Tanla Example</u>\n\n8. Reasons for delay in reporting by the Complainant / Informant .....\n\n9. Particulars of Properties stolen / involved ; (Attach separate sheet, if required)\n\n<u>One mobile phone</u>\n\n10. Total value of Properties stolen / involved .....\n\n11. Inquest report / U.D. : Case No., if any .....\n\n12. FIR Contents : (Attach separate sheet, if required) <u>written complaint of the</u>\n\n<u>complainant is attached and treated as FIR.</u>\n\n13. Action taken : Since the above report reveals commission of offence (s) u/s <u>3/5(1)</u>\n\n<u>UP Act</u>\n\nregistered the case and took up the investigation / directed <u>S.I.E. Sample</u>\n\nto take up the investigation / transferred to P.S. .... on point of jurisdiction.\n\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.\n\n<u>Kamal</u>\n\nSignature / Thumb Impression of\nComplainant / Informant\n\n<u>E. Sample</u>\n\nSignature of the Officer-in-Charge, Police Station\n\nName : <u>S.I.E. Sample</u>\n\nSPECIMEN FOR SOFTWARE TESTING. Every name and event is made up.",
+     "seconds": 89.47
+    },
+    "exact_top": {
+     "output": "{\"act\": \"UP Act\", \"sections\": \"3/5(1)\"}",
+     "seconds": 5.16
+    },
+    "exact_act": {
+     "output": "{\"act\": \"UP Act\", \"sections\": \"3/5(1)\"}",
+     "seconds": 4.86
+    },
+    "ask_sections": {
+     "output": "3/5(1)",
+     "seconds": 4.26
+    }
+   },
+   "qwen": {
+    "pick2": {
+     "output": "```json\n{\n    \"written\": \"Rajarhat\",\n    \"station\": \"Rajarhat\"\n}\n```\n",
+     "seconds": 7.02
+    },
+    "top": {
+     "output": "{\n  \"station\": \"Rajarhat\",\n  \"year\": \"2023\",\n  \"statutes\": [\n    \"UP Act 3/5(1)\"\n  ]\n}\n",
+     "seconds": 6.27
+    },
+    "action": {
+     "output": "```json\n{\n    \"statutes\": \"3/5(1) UP Act\"\n}\n```\n",
+     "seconds": 4.65
+    },
+    "topz": {
+     "output": "```json\n{\n    \"statutes\": \"3/5(1)\"\n}\n```\n",
+     "seconds": 6.51
+    },
+    "actz": {
+     "output": "```json\n{\n    \"statutes\": \"3/5(1) UP Act\"\n}\n```\n",
+     "seconds": 7.18
+    },
+    "pick": {
+     "output": "{\"written\": \"Rajarhat\", \"station\": \"Rajarhat\"}\n",
+     "seconds": 4.41
+    },
+    "stamp": {
+     "output": "```json\n{\n    \"stamp\": \"RAJARHAT POLICE STATION\"\n}\n```\n",
+     "seconds": 10.37
+    },
+    "extract": {
+     "output": "```json\n{\n    \"station\": \"Rajarhat\",\n    \"year\": \"2023\",\n    \"statutes\": [\n        \"3/5(1)\"\n    ]\n}\n```\n",
+     "seconds": 6.56
+    },
+    "topcopy": {
+     "output": "W.B.P. Form No. 27\nFIRST INFORMATION REPORT\nFirst Information of a cognizable crime reported under section 154 Cr. P. C. at P. S.\n1. Dist. 24 PGS (N) Sub-Divn. BDN P.S. Rajarhat Year 2023 FIR No. 246 Date 10/10/23\n2. (i) Act UP Act Sections 3/5(1) (ii) Act Sections\n(iii) Act Sections Other Acts & Sections\n3. (a) General Diary Reference : Entry No. 883 Time 20:30 hrs\n(b) Occurrence of Offence : Day Friday Date 10/10/23 Time\n(c) Information Received Date 10/10/23 Time\n4. Type of Information : Written / Oral\n",
+     "seconds": 16.47
+    },
+    "actcopy": {
+     "output": "10. Total value of Properties stolen / involved\n11. Inquest report / U.D. : Case No., if any\n12. FIR Contents : (Attach separate sheet, if required) written complaint of the complainant is attached and treated as FIR.\n13. Action taken : Since the above report reveals commission of offence (s) u/s 3/5(1) UP Act\nregistered the case and took up the investigation / directed SIE, Sample\nto take up the investigation / transferred to P.S. on point of jurisdiction.\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.\n",
+     "seconds": 12.06
+    },
+    "copy": {
+     "output": "W.B.P. Form No. 27\nRAJARHAT POLICE\nSPECIMEN\nFIRST INFORMATION REPORT\nFirst information of a cognizable crime reported under section 154 Cr. P. C. at P. S.\n1. Dist. 24 Pgs (N) Sub-Div. BDN P.S. Rajarhat Year 2023 FIR No. 246 Date 10/10/23\n2. (i) Act UP Act Sections 3/5(1) (ii) Act Sections\n(iii) Act Sections Other Acts & Sections\n3. (a) General Diary Reference : Entry No. 883 Time 20:30 hrs\n(b) Occurrence of Offence : Day Friday Date 10/10/23 Time\n(c) Information Received Date 10/10/23 Time\n4. Type of Information : Written / Oral\n5. Place of Occurrence : (a) Direction and Distance from P.S. About 2 km, east\n(a) Address Specimen Market\n(b) In case outside limit of this Police Station, then the name of P.S.\n6. Complainant / Informant :\n(a) Name Kamal Specimen\n(b) Father's / Husband's Name Leela Specimen\n(c) Date / Year of Birth 41 years\n(d) Nationality Indian\n(e) Address Flat 3, Block C, Specimen Lane\n7. Details of Known / Suspected / Unknown / Accused with full particulars\n(Attach separate sheet, if necessary) Tanta Example\n8. Reasons for delay in reporting by the Complainant / Informant\n9. Particulars of Properties stolen / involved ; (Attach separate sheet, if required)\nOne mobile phone\n10. Total value of Properties stolen / involved\n11. Inquest report / U.D. : Case No., if any\n12. FIR Contents : (Attach separate sheet, if required) Written complaint of the\ncomplainant is attached and treated as FIR.\n13. Action taken : Since the above report reveals commission of offence (s) u/s 3/5(1)\nUP Act\nregistered the case and took up the investigation / directed SI E. Sample\nto take up the investigation / transferred to P.S. on point of jurisdiction.\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.\nKamal\nSignature / Thumb Impression of\nComplainant / Informant\nE. Sample\nSignature of the Officer-in-Charge, Police Station\nName : SI E. Sample\nSPECIMEN FOR SOFTWARE TESTING. Every name and event is made up.\n",
+     "seconds": 43.8
+    },
+    "exact_top": {
+     "output": "```json\n{\n    \"act\": \"UP Act\",\n    \"sections\": \"3/5(1)\"\n}\n```\n",
+     "seconds": 7.48
+    },
+    "exact_act": {
+     "output": "```json\n{\n    \"act\": \"UP Act\",\n    \"sections\": \"3/5(1)\"\n}\n```\n",
+     "seconds": 7.79
+    }
+   },
+   "wall": 205.4
+  },
+  "case7_order.jpg": {
+   "patram": {
+    "order": {
+     "output": "```json\n{\n  \"station\": \"Rajarhat P.S.\",\n  \"case_no\": \"246\",\n  \"year\": \"2023\",\n  \"statutes\": \"3/5\",\n  \"bond\": \"10,000/-\",\n  \"sureties\": \"one\",\n  \"conditions\": [\n    \"The accused shall appear before the Investigating Officer once a week.\",\n    \"The accused shall not leave the district without permission of this Court.\",\n    \"The accused shall not contact or threaten any witness.\"\n  ]\n}\n```",
+     "seconds": 16.87
+    },
+    "ordercopy": {
+     "output": "IN THE COURT OF THE JUDICIAL MAGISTRATE, SPECIMEN COURT\n\nBidhannagar, North 24 Parganas\n\n<u>ORDER ON BAIL AND RELEASE</u>\n\nBail Application No. 857/2023\n\nRef : Rajarhat P.S. Case No. 246 of 2023 dated 10/10/23\n\nUnder section(s) 3/5 of the UP Act 3 of 2021\n\nState of West Bengal versus Tania Example\n\nOrder dated 20/11/2023\n\nThe accused person, Tania Example, son of Bikash Example, has been produced from custody.\n\nHeard the learned advocate for the accused and the learned Assistant Public Prosecutor. Perused the case diary.\n\nConsidering the period of detention and the progress of the investigation, the prayer for bail is allowed.\n\nThe accused may be released on bail in connection with the above case, on furnishing a bond of Rs. 10,000/- with one surety of like amount, to the satisfaction of this Court, subject to the following conditions :\n\n1. The accused shall appear before the Investigating Officer once a week.\n2. The accused shall not leave the district without permission of this Court.\n3. The accused shall not contact or threaten any witness.\n\nIssue release order to the Superintendent of the Correctional Home accordingly, if the accused is not wanted in any other case.\n\nSd/- (Specimen)\n\nJudicial Magistrate\n\nSPECIMEN FOR SOFTWARE TESTING. Every name and event is made up.",
+     "seconds": 41.5
+    }
+   },
+   "qwen": {
+    "order": {
+     "output": "```json\n{\n    \"station\": \"Rajarhat P.S.\",\n    \"case_no\": \"246\",\n    \"year\": \"2023\",\n    \"statutes\": \"3/5 of the UP Act 3 of 2021\",\n    \"bond\": \"10000\",\n    \"sureties\": \"1\",\n    \"conditions\": [\n        \"The accused shall appear before the Investigating Officer once a week.\",\n        \"The accused shall not leave the district without permission of this Court.\",\n        \"The accused shall not contact or threaten any witness.\"\n    ]\n}\n```\n",
+     "seconds": 12.64
+    }
+   },
+   "wall": 58.4
+  },
+  "case8_fir.jpg": {
+   "patram": {
+    "pick2": {
+     "output": "{\"written\": \"Lake Town\", \"station\": \"Lake Town\"}",
+     "seconds": 4.98
+    },
+    "top": {
+     "output": "```json\n{\n  \"station\": \"Lake Town\",\n  \"year\": \"2021\",\n  \"statutes\": \"IPC 341/323/506/34\"\n}\n```",
+     "seconds": 8.26
+    },
+    "action": {
+     "output": "{\"statutes\": \"341/323/506/34 IPC\"}",
+     "seconds": 5.22
+    },
+    "topz": {
+     "output": "\"341/323/506/34\"",
+     "seconds": 4.23
+    },
+    "actz": {
+     "output": "{\"statutes\": \"341/323/506/134 IPC\"}",
+     "seconds": 4.48
+    },
+    "pick": {
+     "output": "{\"written\": \"Lake Town\", \"station\": \"Lake Town\"}",
+     "seconds": 5.49
+    },
+    "stamp": {
+     "output": "null",
+     "seconds": 3.71
+    },
+    "extract": {
+     "output": "```json\n{\n    \"station\": \"P.S. Lake Town\",\n    \"year\": \"2021\",\n    \"statutes\": \"341/323/506/34 IPC\"\n}\n```",
+     "seconds": 8.5
+    },
+    "topcopy": {
+     "output": "W.B.P. Form No. 27\n\nFIRST INFORMATION REPORT\n\nFirst Information of a cognizable crime reported under section 154 Cr. P. C. at P. S.\n\n1. Dist. <u>24</u> Pgs <u>(N)</u> Sub-Divn. <u>BDN</u> P.S. <u>Lake Town</u> Year <u>2021</u> FIR No. <u>86</u> Date <u>03/09/21</u>\n\n2. (i) Act <u>IPC</u> Sections <u>341/323/506/34</u> (ii) Act ..... Sections .....\n\n(iii) Act ..... Sections ..... Other Acts & Sections .....\n\n3. (a) General Diary Reference : Entry No. .... Time .....\n\n(b) Occurrence of Offence : Day ..... Date <u>03/09/21</u> Time .....\n\n(c) Information Received Date <u>03/09/21</u> Time .....\n\n4. Type of Information : Written / Oral",
+     "seconds": 31.96
+    },
+    "actcopy": {
+     "output": "10. Total value of Properties stolen / involved\n\n11. Inquest report / U.D. : Case No., if any\n\n12. FIR Contents : (Attach separate sheet, if required)\n\n13. Action taken : Since the above report reveals commission of offence (s) u/s\n\n341/323/506/34 IPC\n\nregistered the case and took up the investigation / directed\n\nto take up the investigation / transferred to P.S. on point of jurisdiction.\n\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.",
+     "seconds": 18.32
+    },
+    "copy": {
+     "output": "W.B.P. Form No. 27\n\nFIRST INFORMATION REPORT\n\nFirst Information of a cognizable crime reported under section 154 Cr. P. C. at P. S.\n\n1. Dist. <u>24</u> Pgs. (N) Sub-Divn. <u>BDN</u> P.S. <u>Lake Town</u> Year <u>2021</u> FIR No. <u>8.6</u> Date <u>03/09/21</u>\n\n2. (i) Act <u>IPC</u> Sections <u>341/323/506/34</u> (ii) Act ..... Sections .....\n\n(iii) Act ..... Sections ..... Other Acts & Sections .....\n\n3. (a) General Diary Reference : Entry No. .... Time .....\n\n(b) Occurrence of Offence : Day ..... Date <u>03/09/21</u> Time .....\n\n(c) Information Received Date <u>03/09/21</u> Time .....\n\n4. Type of Information : Written / Oral\n\n5. Place of Occurrence : (a) Direction and Distance from P.S. ....\n\n(a) Address .....\n\n(b) In case outside limit of this Police Station, then the name of P.S. ....\n\n6. Complainant / Informant : <u>Bikash Specimen</u>\n\n(a) Name .....\n\n(b) Father's / Husband's Name .....\n\n(c) Date / Year of Birth .....\n\n(d) Nationality .....\n\n(e) Address .....\n\n7. Details of Known / Suspected / Unknown / Accused with full particulars\n\n(Attach separate sheet, if necessary) <u>Umar Example</u>\n\n8. Reasons for delay in reporting by the Complainant / Informant .....\n\n9. Particulars of Properties stolen / involved ; (Attach separate sheet, if required)\n\n10. Total value of Properties stolen / involved .....\n\n11. Inquest report / U.D. : Case No., if any .....\n\n12. FIR Contents : (Attach separate sheet, if required)\n\n13. Action taken : Since the above report reveals commission of offence (s) u/s <u>341/323/506/34 IPC</u>\n\nregistered the case and took up the investigation / directed .....\n\nto take up the investigation / transferred to P.S. .... on point of jurisdiction.\n\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.\n\nSignature / Thumb Impression of\n\nSignature of the Officer-in-Charge, Police Station\n\nComplainant / Informant\n\nName :\n\nSPECIMEN FOR SOFTWARE TESTING. Every name and event is made up. Form 2",
+     "seconds": 74.31
+    },
+    "exact_top": {
+     "output": "{\"act\": \"IPC\", \"sections\": \"341/323/506/34\"}",
+     "seconds": 5.22
+    },
+    "exact_act": {
+     "output": "{\"act\": \"IPC\", \"sections\": \"341/323/506/134\"}",
+     "seconds": 4.9
+    }
+   },
+   "qwen": {
+    "pick2": {
+     "output": "{\"written\": \"BDN P.S. Lake Town\", \"station\": \"Lake Town\"}\n",
+     "seconds": 6.51
+    },
+    "top": {
+     "output": "{\n  \"station\": \"Lake Town\",\n  \"year\": \"2021\",\n  \"statutes\": \"IPC 341/323/506/34\"\n}\n",
+     "seconds": 6.47
+    },
+    "action": {
+     "output": "```json\n{\n    \"statutes\": \"341/323/506/34 IPC\"\n}\n```\n",
+     "seconds": 5.01
+    },
+    "topz": {
+     "output": "```json\n{\n    \"statutes\": \"IPC 341/323/506/34\"\n}\n```\n",
+     "seconds": 7.23
+    },
+    "actz": {
+     "output": "```json\n{\n    \"statutes\": \"341/323/506/34 IPC\"\n}\n```\n",
+     "seconds": 7.75
+    },
+    "pick": {
+     "output": "{\"written\": \"Lake Town\", \"station\": \"Lake Town\"}\n",
+     "seconds": 4.31
+    },
+    "stamp": {
+     "output": "```json\n{\n    \"stamp\": null\n}\n```\n",
+     "seconds": 9.77
+    },
+    "extract": {
+     "output": "```json\n{\n    \"station\": \"Lake Town\",\n    \"year\": \"2021\",\n    \"statutes\": \"341/323/506/34\"\n}\n```\n",
+     "seconds": 6.89
+    },
+    "topcopy": {
+     "output": "W.B.P. Form No. 27\nFIRST INFORMATION REPORT\nFirst Information of a cognizable crime reported under section 154 Cr. P. C. at P. S.\n1. Dist. 24 Pgs (N) Sub-Divn BDN P.S. Lake Town Year 2021 FIR No. 86 Date 03/09/21\n2. (i) Act IPC Sections 341/323/506/34 (ii) Act Sections\n(iii) Act Sections Other Acts & Sections\n3. (a) General Diary Reference : Entry No. Time\n(b) Occurrence of Offence : Day Date 03/09/21 Time\n(c) Information Received Date 03/09/21 Time\n4. Type of Information : Written / Oral\n",
+     "seconds": 16.21
+    },
+    "actcopy": {
+     "output": "10. Total value of Properties stolen / involved\n11. Inquest report / U.D. : Case No., if any\n12. FIR Contents : (Attach separate sheet, if required)\n13. Action taken : Since the above report reveals commission of offence (s) u/s 341/323/506/34 IPC\nregistered the case and took up the investigation / directed\nto take up the investigation / transferred to P.S. on point of jurisdiction.\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.\n",
+     "seconds": 12.3
+    },
+    "copy": {
+     "output": "W.B.P. Form No. 27\nFIRST INFORMATION REPORT\nFirst Information of a cognizable crime reported under section 154 Cr. P. C. at P. S.\n1. Dist. 24 P.S. (N) Sub-Div. BDN P.S. Lake Town Year 2021 FIR No. 86 Date 03/09/21\n2. (i) Act IPC Sections 341/323/506/34 (ii) Act Sections\n(iii) Act Sections Other Acts & Sections\n3. (a) General Diary Reference : Entry No. Time\n(b) Occurrence of Offence : Day Date 03/09/21 Time\n(c) Information Received Date 03/09/21 Time\n4. Type of Information : Written / Oral\n5. Place of Occurrence : (a) Direction and Distance from P.S.\n(a) Address\n(b) In case outside limit of this Police Station, then the name of P.S.\n6. Complainant / Informant : Bikash Specimen\n(a) Name\n(b) Father's / Husband's Name\n(c) Date / Year of Birth\n(d) Nationality\n(e) Address\n7. Details of Known / Suspected / Unknown / Accused with full particulars\n(Attach separate sheet, if necessary) Omar Example\n8. Reasons for delay in reporting by the Complainant / Informant\n9. Particulars of Properties stolen / involved ; (Attach separate sheet, if required)\n10. Total value of Properties stolen / involved\n11. Inquest report / U.D. : Case No., if any\n12. FIR Contents : (Attach separate sheet, if required)\n13. Action taken : Since the above report reveals commission of offence (s) u/s 341/323/506/34 IPC\nregistered the case and took up the investigation / directed\nto take up the investigation / transferred to P.S. on point of jurisdiction.\nFIR read over to the Complainant / Informant, admitted to be correctly recorded and a copy given free of cost.\nSignature / Thumb Impression of\nComplainant / Informant\nSignature of the Officer-in-Charge, Police Station\nName :\nSPECIMEN FOR SOFTWARE TESTING. Every name and event is made up. Form 2\n",
+     "seconds": 39.84
+    },
+    "exact_top": {
+     "output": "```json\n{\n    \"act\": \"IPC\",\n    \"sections\": \"341/323/506/34\"\n}\n```\n",
+     "seconds": 7.92
+    },
+    "exact_act": {
+     "output": "```json\n{\n    \"act\": \"IPC\",\n    \"sections\": \"341/323/506/34\"\n}\n```\n",
+     "seconds": 8.3
+    }
+   },
+   "wall": 179.6
+  },
+  "case8_order.jpg": {
+   "patram": {
+    "order": {
+     "output": "```json\n{\n  \"station\": \"Lake Town P.S.\",\n  \"case_no\": \"86\",\n  \"year\": \"2021\",\n  \"statutes\": \"341/323/34\",\n  \"bond\": \"7,000/-\",\n  \"sureties\": \"one\",\n  \"conditions\": [\n    \"The accused shall appear before the Investigating Officer once a week.\",\n    \"The accused shall not leave the district without permission of this Court.\",\n    \"The accused shall not contact or threaten any witness.\"\n  ]\n}\n```",
+     "seconds": 17.38
+    },
+    "ordercopy": {
+     "output": "<b>IN THE COURT OF THE JUDICIAL MAGISTRATE, SPECIMEN COURT</b>\n\n<b>Bidhannagar, North 24 Parganas</b>\n\n<b><u>ORDER ON BAIL AND RELEASE</u></b>\n\n<b>Bail Application No. 697/2021</b>\n\n<b>Ref : Lake Town P.S. Case No. 86 of 2021 dated 03/09/21</b>\n\n<b>Under section(s) 341/323/34 of the Indian Penal Code</b>\n\n<b>State of West Bengal versus Omar Example</b>\n\n<b>Order dated 13/10/2021</b>\n\n<b>The accused person, Omar Example, son of Mohan Example, has been produced from custody.</b>\n\n<b>Heard the learned advocate for the accused and the learned Assistant Public Prosecutor. Perused the case diary.</b>\n\n<b>Considering the period of detention and the progress of the investigation, the prayer for bail is allowed.</b>\n\n<b>The accused may be released on bail in connection with the above case, on furnishing a bond of Rs. 7,000/- with one surety of like amount, to the satisfaction of this Court, subject to the following conditions :</b>\n\n<b>1. The accused shall appear before the Investigating Officer once a week.</b>\n<b>2. The accused shall not leave the district without permission of this Court.</b>\n<b>3. The accused shall not contact or threaten any witness.</b>\n\n<b>Issue release order to the Superintendent of the Correctional Home accordingly, if the accused is not wanted in any other case.</b>\n\n<b>Sd/- (Specimen)</b>\n\n<b>Judicial Magistrate</b>\n\n<b>SPECIMEN FOR SOFTWARE TESTING. Every name and event is made up.</b>",
+     "seconds": 50.04
+    }
+   },
+   "qwen": {
+    "order": {
+     "output": "```json\n{\n    \"station\": \"Lake Town P.S.\",\n    \"case_no\": \"86\",\n    \"year\": \"2021\",\n    \"statutes\": \"341/323/34\",\n    \"bond\": \"7000\",\n    \"sureties\": \"1\",\n    \"conditions\": [\n        \"The accused shall appear before the Investigating Officer once a week.\",\n        \"The accused shall not leave the district without permission of this Court.\",\n        \"The accused shall not contact or threaten any witness.\"\n    ]\n}\n```\n",
+     "seconds": 12.38
+    }
+   },
+   "wall": 67.4
+  }
+ }
+}

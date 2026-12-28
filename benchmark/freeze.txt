@@ -1,0 +1,88 @@
+Our log of what was fixed, and when, as SHA-256 hashes of files in our working folder. demo/ is now the top folder. The saved readings of real reports published here had names removed later, so their hashes differ from the ones below.
+87553017910117e4877b6707e7e8bd7e96dbec511d39531e7d02ddd6a93b0eed  gonogo.py
+87491cf8b3c72579e9dbdaa2ed548643cd64d59d8dc6c9ea682d59c85e505a95  pipeline.py
+95c47465281563dcaa3f11e76055c56728f0606a99f411c7874d28a7c75648d0  fuse.py
+2a2bebe55b262af00fffd19ce89569ca01b4cd097df0b10a0f605e2badb17ed8  section_prior.json
+8802c92f683e13254a9c7fcf3de630bdb38ce28205b93888304ed53ad5030d5d  abst.py
+6f1eb05d3ddee48c1bf027d4199a5c15f8ce8b1d628efa0852bd69e9ba3427b2  ds/run.py
+Thu Dec 24 17:55:09 IST 2026
+51951f5a037bf3fa2906803c41c152fed277df6c4d90c14bef6c2cdeeb2705ba  audit_test.json
+5f70f2dfb63f9eaf0b8dd8695d8ce0594aa518958d22e40c2e7df29593ab97fd  final_score.py
+Thu Dec 24 18:05:16 IST 2026
+da76d3d295c838f17f592032e4120e88f73f8b22a20c948fb108cebd66755595  demo/reader.py
+15d2aa8702ad85c977c930d575a1f14949b7804b206f286c639415949d835b86  caseno_score.py
+Thu Dec 24 20:46:54 IST 2026
+6fa571f8a908cd93d890c58a1142f7b18109f8fadeb4585713112dd1a902e576  demo/reader.py
+Thu Dec 24 20:49:06 IST 2026
+fb7e1dcdf2f8b8ae37a141db6ddc5f4ad420d1851aebbbe8924ef2c01aecc326  out_t1q/run/raw_glm.jsonl
+bb3f07762601552d29782941294464f210cb8f5fc47c74c82c41e10cb6748ff5  out_t1q/run/raw_qwen.jsonl
+eeb268f0bca9eef09335481f55d772dd64409fb02c4c622537a06ea2b92459d3  out_t1q/run/raw_tesseract.jsonl
+Thu Dec 24 20:55:30 IST 2026
+24 Dec 2026, before any model read these pages: own test set and its scoring
+1197e391108aee26c03980b67eae13d72dc7f6920e01a6ee16aa6c7656a8fe41  demo/make_own.py
+b1c2aff428d0cfc10a8d7c903d1bd9f19ed10e580e7d65b2457615b51dfcc744  demo/evaluate.py
+996c6056aae67e0003ef256e1da847286195ad52077cb50d050d997548a1b57e  demo/own/cases.json
+ebe38df2bd3f0fdb5b7874e5f9070caa0fcc3f3114bd1a7ad906c5d3d33da61b  demo/own/*.jpg together
+28d7e2c97cf79210635003749730bea5dd4acdc115a8fd50c9346e9239dcc013  out_t1p/run/raw_patram.jsonl
+Thu Dec 24 23:40:05 IST 2026
+8a70dd74c07b7ebcef7301842d52cbb28df8d1ab8fa8bf96e04c2c766d1a47e9  final_result.txt
+33cf579ea033a98b460e57ed5f65bd07ea297ed4d0200e49c8e12bf7f7573053  final_caseno.txt
+25 Dec 2026, before any model read the own pages: evaluate.py default size 8-bit; scoring rules unchanged
+6b1e51dbd0b4139c953f2be2d7cc07291d56167343e5eaf8d0c137063b43eddf  demo/evaluate.py
+Fri Dec 25 01:42:18 IST 2026
+67d591327172203c7b57475da882f572448c1d4ba28d774f15bc159a198cbe70  demo/own/answers.json
+6624bc6ef081d3b7c3cd5e325dc48ab5cd208e02162b00c1b61789218d0b1a3b  ../own_result.txt
+own_exact.py: extra check written after seeing own_result.txt
+491b6bfbbfc1415873bf1a82194a505af75abff4e591f1ec6277764e5ca94580  own_exact.py
+2cf6180d825a9f9ec82b8d437491cc634a2659658fe04ea8b821ff3e249a01c1  own_exact.txt
+Mon Dec 28 10:01:26 IST 2026
+28 Dec: hand set, sub-section and new-law sets, lookalike rule fixed before any model read these pages or the 146 orders
+a4433391de3b918c195c2ba3aeb72fd7ca65a51bc7f25ae34c61e9b56a0058aa  hand/cases.json
+8d75c351a413b948e8d8011aefd451808a0a808fe5a3da1df15978502665ed8c  new/cases.json
+7eba3cc1e651c886b5abdd6e27ab7623e7709a4b32f3f9115713e7fcd1f83f65  newdev/cases.json
+6a78d2ce3066b165a192367be5d157d5ff763e9305a76a6a32b6fc0fb9525475  release.py
+c41debffe23e7202c1ad74aa13fdcdd98bb56167ba5600894dd0289c0592f318  reader.py
+2ffe3e3cf2366f22218678c3da325cd151094c5b046bc8a1120cc795f2857e6b  tasks.py
+f39abbd7ad5b07c7158e5afc817c5a34172a8038bb683ec5ba1b293b58016e99  -
+28d7a27c4f838a9f0a29a3b0eb40e31904ed42f5174b2387680301f4f2417353  -
+7bd08ad2e965c7d96dfce0b90e1f1692c2ab8569e2fdb7f1de414c58b9722741  demo/orders146/cases.json
+e30e2fdc03a8cd79c7bf2d1ba06a4f0284d8db3e5394c76ea4e0f52ef406178e  make_orders146.py
+1192a99dad216c421936f77d6861fcf696c393e468f3eaf05091ae05bfcb6705  -
+Mon Dec 28 10:04:14 IST 2026
+after wording fix, comparison rule unchanged; still before any reading of the 146 orders
+c9a2d44d0d243aa66fa57091270170dc466273a816bdab2e65b71c3f5c0cc3fb  release.py
+8e6348c2f7d6d99f064fe1b70763397ca974ce6a8839b554e8e6cdd8dc2eab4a  reader.py
+e89fbbfd012f9fdf9311a28805a42ababa7ed504473f8d9175621fed029734be  evaluate.py
+09884dc591997b1257bfdb6b743138d11bb5a8a86ae47da08c5994234d972905  ../bench146.py
+Mon Dec 28 11:33:43 IST 2026
+28 Dec: readings of the hand and newdev sets, before scoring
+43affeb80478233862bc6df236f6a1bffd95bdce07cf7bc345ea6e511c138ea1  demo/hand/answers.json
+dd2a1cb2d770be2e971f601fa5e35d770c82b488a795910b74b16de1d749151d  demo/newdev/answers.json
+Mon Dec 28 11:34:43 IST 2026
+after scoring the hand set: crossed-out rule added to reader.py because of page hand10 (0 of 53 development reports carry the mark). First score kept in hand_result.txt, printed with STRUCK=0. The new set and the 146 orders have not been read yet.
+cc7c018aa44b46ea6744841d04775d274644547090d00fc69db03234abaa1176  demo/reader.py
+cedc143c4510559dd767465c4d11f778729d8e6bdab548e5ef9554855b60b281  hand_result.txt
+Mon Dec 28 15:37:47 IST 2026
+28 Dec: readings of the new set and the 146 orders, before scoring. reader.py changed since the last entry only to return its working (trace); decisions are the same
+16d2a481fc4446ee34c609089190997821c67c6506b7c9ae990d35b56439981c  demo/new/answers.json
+2ee62450092e9e3c7c7960877921b090f2cf227e45429560bfe91cdf5dac6050  demo/orders146/answers.json
+41fe85581e8cfdc88d5f7d8220efacb9a5cb8eeb29ff6819118a1fb3ed575669  demo/reader.py
+c9a2d44d0d243aa66fa57091270170dc466273a816bdab2e65b71c3f5c0cc3fb  demo/release.py
+e89fbbfd012f9fdf9311a28805a42ababa7ed504473f8d9175621fed029734be  demo/evaluate.py
+aad6b32147f2ebd8032c4136acbf8ff68aee0d7e630e48a40847a78c1808f9e3  bench146.py
+Mon Dec 28 15:43:59 IST 2026
+after scoring: evaluate.py gained --saved, so a second file of readings (4-bit) can be scored. Scoring rules unchanged, all printed numbers identical
+7c8a033e5cfe405999c94bf8a9b9f9d4c41f895d5cfca52e414af8c2c0252ef9  demo/evaluate.py
+c18a334c29e60e39cfa7ec197488291f829a2dfdac70a1c33eab3ac4b35591f8  new_result.txt
+b20409a112570abb6fb097cdccbd54f903de0034ecddcd32ff136311e5443e82  orders_result.txt
+Mon Dec 28 16:40:35 IST 2026
+after an advocate's feedback: 'case number' renamed 'FIR number' on screen and in the letter; reader.py now sends a number to a person if the order does not label it as the FIR or P.S. case number. Added after all scoring; printed scores compared before and after
+33702043e70d69796ae248d5309ad28a754dd66b76958708a54ef9dce38acd7a  demo/reader.py
+ccac6c8461b1ab462a104ff63046d0d8392d1b2bbe4622a67bae222a0f9b43c1  demo/release.py
+
+2026-12-28 18:17 IST run 3 (4-bit hand set, timing), logged before scoring
+75c31c6b944809b2b1049cf5e4ef0f8b5a57ff3c3ed662a6d041c7688357cc79  demo/hand/answers_4.json
+5e23ba34a43daa75a710642dd50a9be5c74cf3224532499326e6812f93b378dc  timing.json
+33702043e70d69796ae248d5309ad28a754dd66b76958708a54ef9dce38acd7a  demo/reader.py
+ccac6c8461b1ab462a104ff63046d0d8392d1b2bbe4622a67bae222a0f9b43c1  demo/release.py
+7c8a033e5cfe405999c94bf8a9b9f9d4c41f895d5cfca52e414af8c2c0252ef9  demo/evaluate.py

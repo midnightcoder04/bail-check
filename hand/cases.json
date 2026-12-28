@@ -1,0 +1,458 @@
+[
+ {
+  "id": "hand01",
+  "title": "hand01",
+  "about": "Real handwriting, placed on a blank form",
+  "fir": "hand01_fir.jpg",
+  "order": "hand01_order.jpg",
+  "fault": null,
+  "special": null,
+  "truth": {
+   "fir": {
+    "station": "Baguiati",
+    "year": "2019",
+    "case_no": "247",
+    "sections": [
+     "420",
+     "406"
+    ]
+   },
+   "written": {
+    "station": "Baguiati",
+    "year": "2019",
+    "case_no": "247",
+    "sections": [
+     "420",
+     "406"
+    ]
+   },
+   "order": {
+    "station": "Baguiati",
+    "year": "2019",
+    "case_no": "247",
+    "sections": [
+     "420",
+     "406"
+    ],
+    "bond": 6000,
+    "sureties": 2,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "hand02",
+  "title": "hand02",
+  "about": "Real handwriting, placed on a blank form",
+  "fir": "hand02_fir.jpg",
+  "order": "hand02_order.jpg",
+  "fault": "miss",
+  "special": null,
+  "truth": {
+   "fir": {
+    "station": "Lake Town",
+    "year": "2021",
+    "case_no": "86",
+    "sections": [
+     "341",
+     "323",
+     "506",
+     "34"
+    ]
+   },
+   "written": {
+    "station": "Lake Town",
+    "year": "2021",
+    "case_no": "86",
+    "sections": [
+     "341",
+     "323",
+     "506",
+     "34"
+    ]
+   },
+   "order": {
+    "station": "Lake Town",
+    "year": "2021",
+    "case_no": "86",
+    "sections": [
+     "341",
+     "323",
+     "34"
+    ],
+    "bond": 7000,
+    "sureties": 1,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "hand03",
+  "title": "hand03",
+  "about": "Real handwriting, placed on a blank form",
+  "fir": "hand03_fir.jpg",
+  "order": "hand03_order.jpg",
+  "fault": null,
+  "special": null,
+  "truth": {
+   "fir": {
+    "station": "Bidhannagar South",
+    "year": "2018",
+    "case_no": "513",
+    "sections": [
+     "379",
+     "411"
+    ]
+   },
+   "written": {
+    "station": "Bidhannagar South",
+    "year": "2018",
+    "case_no": "513",
+    "sections": [
+     "379",
+     "411"
+    ]
+   },
+   "order": {
+    "station": "Bidhannagar South",
+    "year": "2018",
+    "case_no": "513",
+    "sections": [
+     "379",
+     "411"
+    ],
+    "bond": 8000,
+    "sureties": 2,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "hand04",
+  "title": "hand04",
+  "about": "Real handwriting, placed on a blank form",
+  "fir": "hand04_fir.jpg",
+  "order": "hand04_order.jpg",
+  "fault": "number",
+  "special": "Write this one fast, as if you were in a hurry.",
+  "truth": {
+   "fir": {
+    "station": "Airport",
+    "year": "2022",
+    "case_no": "174",
+    "sections": [
+     "419",
+     "420",
+     "120B"
+    ]
+   },
+   "written": {
+    "station": "Airport",
+    "year": "2022",
+    "case_no": "174",
+    "sections": [
+     "419",
+     "420",
+     "120B"
+    ]
+   },
+   "order": {
+    "station": "Airport",
+    "year": "2022",
+    "case_no": "147",
+    "sections": [
+     "419",
+     "420",
+     "120B"
+    ],
+    "bond": 9000,
+    "sureties": 1,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "hand05",
+  "title": "hand05",
+  "about": "Real handwriting, placed on a blank form",
+  "fir": "hand05_fir.jpg",
+  "order": "hand05_order.jpg",
+  "fault": "miss",
+  "special": null,
+  "truth": {
+   "fir": {
+    "station": "Electronics Complex",
+    "year": "2020",
+    "case_no": "392",
+    "sections": [
+     "380",
+     "457"
+    ]
+   },
+   "written": {
+    "station": "Electronics Complex",
+    "year": "2020",
+    "case_no": "392",
+    "sections": [
+     "380",
+     "457"
+    ]
+   },
+   "order": {
+    "station": "Electronics Complex",
+    "year": "2020",
+    "case_no": "392",
+    "sections": [
+     "380"
+    ],
+    "bond": 10000,
+    "sureties": 2,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "hand06",
+  "title": "hand06",
+  "about": "Real handwriting, placed on a blank form",
+  "fir": "hand06_fir.jpg",
+  "order": "hand06_order.jpg",
+  "fault": "year",
+  "special": "On line 5, start with a wrong number, cross it out, then write the line correctly after it.",
+  "truth": {
+   "fir": {
+    "station": "Rajarhat",
+    "year": "2017",
+    "case_no": "65",
+    "sections": [
+     "279",
+     "338",
+     "427"
+    ]
+   },
+   "written": {
+    "station": "Rajarhat",
+    "year": "2017",
+    "case_no": "65",
+    "sections": [
+     "279",
+     "338",
+     "427"
+    ]
+   },
+   "order": {
+    "station": "Rajarhat",
+    "year": "2016",
+    "case_no": "65",
+    "sections": [
+     "279",
+     "338",
+     "427"
+    ],
+    "bond": 11000,
+    "sureties": 1,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "hand07",
+  "title": "hand07",
+  "about": "Real handwriting, placed on a blank form",
+  "fir": "hand07_fir.jpg",
+  "order": "hand07_order.jpg",
+  "fault": null,
+  "special": null,
+  "truth": {
+   "fir": {
+    "station": "Bidhannagar North",
+    "year": "2023",
+    "case_no": "738",
+    "sections": [
+     "498A",
+     "406"
+    ]
+   },
+   "written": {
+    "station": "Bidhannagar North",
+    "year": "2023",
+    "case_no": "738",
+    "sections": [
+     "498A",
+     "406"
+    ]
+   },
+   "order": {
+    "station": "Bidhannagar North",
+    "year": "2023",
+    "case_no": "738",
+    "sections": [
+     "498A",
+     "406"
+    ],
+    "bond": 12000,
+    "sureties": 2,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "hand08",
+  "title": "hand08",
+  "about": "Real handwriting, placed on a blank form",
+  "fir": "hand08_fir.jpg",
+  "order": "hand08_order.jpg",
+  "fault": "miss",
+  "special": "Write this one fast, as if you were in a hurry.",
+  "truth": {
+   "fir": {
+    "station": "Eco Park",
+    "year": "2019",
+    "case_no": "429",
+    "sections": [
+     "325",
+     "34"
+    ]
+   },
+   "written": {
+    "station": "Eco Park",
+    "year": "2019",
+    "case_no": "429",
+    "sections": [
+     "325",
+     "34"
+    ]
+   },
+   "order": {
+    "station": "Eco Park",
+    "year": "2019",
+    "case_no": "429",
+    "sections": [
+     "325"
+    ],
+    "bond": 13000,
+    "sureties": 1,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "hand09",
+  "title": "hand09",
+  "about": "Real handwriting, placed on a blank form",
+  "fir": "hand09_fir.jpg",
+  "order": "hand09_order.jpg",
+  "fault": null,
+  "special": "This one has no year. That is on purpose.",
+  "truth": {
+   "fir": {
+    "station": "Cyber-Crime",
+    "year": null,
+    "case_no": "158",
+    "sections": [
+     "420",
+     "468"
+    ]
+   },
+   "written": {
+    "station": "Cyber-Crime",
+    "year": "2021",
+    "case_no": "158",
+    "sections": [
+     "420",
+     "468"
+    ]
+   },
+   "order": {
+    "station": "Cyber-Crime",
+    "year": "2021",
+    "case_no": "158",
+    "sections": [
+     "420",
+     "468"
+    ],
+    "bond": 14000,
+    "sureties": 2,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "hand10",
+  "title": "hand10",
+  "about": "Real handwriting, placed on a blank form",
+  "fir": "hand10_fir.jpg",
+  "order": "hand10_order.jpg",
+  "fault": null,
+  "special": "After writing lines 5 and 6, scribble over both until nobody could read them.",
+  "truth": {
+   "fir": {
+    "station": "Baguiati",
+    "year": "2022",
+    "case_no": "903",
+    "sections": null
+   },
+   "written": {
+    "station": "Baguiati",
+    "year": "2022",
+    "case_no": "903",
+    "sections": [
+     "384",
+     "506"
+    ]
+   },
+   "order": {
+    "station": "Baguiati",
+    "year": "2022",
+    "case_no": "903",
+    "sections": [
+     "384",
+     "506"
+    ],
+    "bond": 15000,
+    "sureties": 1,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ }
+]

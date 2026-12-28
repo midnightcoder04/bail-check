@@ -1,0 +1,4531 @@
+[
+{
+"id": "fir00",
+"fault": null,
+"look": "copy",
+"order": "fir00_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2018",
+"case_no": "50",
+"sections": [
+"323",
+"326",
+"307"
+]
+},
+"order": {
+"station": "Airport",
+"year": "2018",
+"case_no": "50",
+"sections": [
+"323",
+"326",
+"307"
+],
+"bond": 10000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir01",
+"fault": null,
+"look": "scan",
+"order": "fir01_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2017",
+"case_no": "22",
+"sections": [
+"498A",
+"406"
+]
+},
+"order": {
+"station": "Airport",
+"year": "2017",
+"case_no": "22",
+"sections": [
+"498A",
+"406"
+],
+"bond": 2000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir02",
+"fault": null,
+"look": "copy",
+"order": "fir02_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2017",
+"case_no": "34",
+"sections": [
+"279",
+"338",
+"427"
+]
+},
+"order": {
+"station": "Airport",
+"year": "2017",
+"case_no": "34",
+"sections": [
+"279",
+"338",
+"427"
+],
+"bond": 20000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir03",
+"fault": null,
+"look": "copy",
+"order": "fir03_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "525",
+"sections": [
+"420",
+"406"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "525",
+"sections": [
+"420",
+"406"
+],
+"bond": 20000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir04",
+"fault": null,
+"look": "copy",
+"order": "fir04_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "527",
+"sections": [
+"420",
+"406",
+"468",
+"471",
+"120B"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "527",
+"sections": [
+"420",
+"406",
+"468",
+"471",
+"120B"
+],
+"bond": 2000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir05",
+"fault": null,
+"look": "scan",
+"order": "fir05_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "127",
+"sections": [
+"498A",
+"506",
+"324",
+"406",
+"3",
+"4"
+]
+},
+"order": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "127",
+"sections": [
+"498A",
+"506",
+"324",
+"406",
+"3",
+"4"
+],
+"bond": 20000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir06",
+"fault": null,
+"look": "photo",
+"order": "fir06_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "109",
+"sections": [
+"279",
+"338",
+"427"
+]
+},
+"order": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "109",
+"sections": [
+"279",
+"338",
+"427"
+],
+"bond": 5000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir07",
+"fault": "miss",
+"look": "scan",
+"order": "fir07_order.jpg",
+"truth": {
+"fir": {
+"station": "Electronics Complex",
+"year": "2021",
+"case_no": "9",
+"sections": [
+"498A",
+"307",
+"325",
+"506"
+]
+},
+"order": {
+"station": "Electronics Complex",
+"year": "2021",
+"case_no": "9",
+"sections": [
+"307",
+"325",
+"506"
+],
+"bond": 5000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir08",
+"fault": null,
+"look": "scan",
+"order": "fir08_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "142",
+"sections": [
+"406",
+"420",
+"506",
+"120B"
+]
+},
+"order": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "142",
+"sections": [
+"406",
+"420",
+"506",
+"120B"
+],
+"bond": 10000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir09",
+"fault": "miss",
+"look": "copy",
+"order": "fir09_order.jpg",
+"truth": {
+"fir": {
+"station": "Cyber-Crime",
+"year": "2020",
+"case_no": "41",
+"sections": [
+"419",
+"420",
+"120B",
+"34"
+]
+},
+"order": {
+"station": "Cyber-Crime",
+"year": "2020",
+"case_no": "41",
+"sections": [
+"419",
+"420",
+"120B"
+],
+"bond": 20000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir10",
+"fault": "number",
+"look": "scan",
+"order": "fir10_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2018",
+"case_no": "46",
+"sections": [
+"420",
+"406"
+]
+},
+"order": {
+"station": "Airport",
+"year": "2018",
+"case_no": "64",
+"sections": [
+"420",
+"406"
+],
+"bond": 2000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir11",
+"fault": "digit",
+"look": "scan",
+"order": "fir11_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "501",
+"sections": [
+"341",
+"325",
+"506",
+"34"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "501",
+"sections": [
+"341",
+"325",
+"506",
+"35"
+],
+"bond": 5000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir12",
+"fault": "miss",
+"look": "photo",
+"order": "fir12_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "134",
+"sections": [
+"498A",
+"406",
+"323",
+"506",
+"34",
+"3",
+"4"
+]
+},
+"order": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "134",
+"sections": [
+"498A",
+"406",
+"323",
+"34",
+"3",
+"4"
+],
+"bond": 2000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir13",
+"fault": "year",
+"look": "scan",
+"order": "fir13_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2018",
+"case_no": "31",
+"sections": [
+"420",
+"406"
+]
+},
+"order": {
+"station": "Airport",
+"year": "2017",
+"case_no": "31",
+"sections": [
+"420",
+"406"
+],
+"bond": 20000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir14",
+"fault": null,
+"look": "scan",
+"order": "fir14_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2017",
+"case_no": "46",
+"sections": [
+"20"
+]
+},
+"order": {
+"station": "Airport",
+"year": "2017",
+"case_no": "46",
+"sections": [
+"20"
+],
+"bond": 10000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir15",
+"fault": "extra",
+"look": "photo",
+"order": "fir15_order.jpg",
+"truth": {
+"fir": {
+"station": "Cyber-Crime",
+"year": "2020",
+"case_no": "44",
+"sections": [
+"406",
+"419",
+"420",
+"120B"
+]
+},
+"order": {
+"station": "Cyber-Crime",
+"year": "2020",
+"case_no": "44",
+"sections": [
+"406",
+"419",
+"420",
+"120B",
+"427"
+],
+"bond": 5000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir16",
+"fault": "station",
+"look": "scan",
+"order": "fir16_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "240",
+"sections": [
+"326"
+]
+},
+"order": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "240",
+"sections": [
+"326"
+],
+"bond": 5000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir17",
+"fault": "suffix",
+"look": "copy",
+"order": "fir17_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "137",
+"sections": [
+"498A",
+"306",
+"34",
+"4"
+]
+},
+"order": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "137",
+"sections": [
+"498",
+"306",
+"34",
+"4"
+],
+"bond": 20000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir18",
+"fault": null,
+"look": "photo",
+"order": "fir18_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "201",
+"sections": [
+"406",
+"420",
+"467",
+"468",
+"471",
+"120B"
+]
+},
+"order": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "201",
+"sections": [
+"406",
+"420",
+"467",
+"468",
+"471",
+"120B"
+],
+"bond": 20000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir19",
+"fault": null,
+"look": "copy",
+"order": "fir19_order.jpg",
+"truth": {
+"fir": {
+"station": "Electronics Complex",
+"year": "2022",
+"case_no": "16",
+"sections": [
+"188",
+"269",
+"270",
+"271",
+"51"
+]
+},
+"order": {
+"station": "Electronics Complex",
+"year": "2022",
+"case_no": "16",
+"sections": [
+"188",
+"269",
+"270",
+"271",
+"51"
+],
+"bond": 10000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir20",
+"fault": null,
+"look": "photo",
+"order": "fir20_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "502",
+"sections": [
+"341",
+"186",
+"506"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "502",
+"sections": [
+"341",
+"186",
+"506"
+],
+"bond": 20000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir21",
+"fault": null,
+"look": "scan",
+"order": "fir21_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "510",
+"sections": [
+"420",
+"406",
+"408",
+"409"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "510",
+"sections": [
+"420",
+"406",
+"408",
+"409"
+],
+"bond": 2000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir22",
+"fault": null,
+"look": "photo",
+"order": "fir22_order.jpg",
+"truth": {
+"fir": {
+"station": "NSCBI Airport",
+"year": "2017",
+"case_no": "12",
+"sections": [
+"465",
+"468",
+"471",
+"12",
+"13",
+"14"
+]
+},
+"order": {
+"station": "NSCBI Airport",
+"year": "2017",
+"case_no": "12",
+"sections": [
+"465",
+"468",
+"471",
+"12",
+"13",
+"14"
+],
+"bond": 5000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir23",
+"fault": null,
+"look": "photo",
+"order": "fir23_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "203",
+"sections": [
+"363",
+"365"
+]
+},
+"order": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "203",
+"sections": [
+"363",
+"365"
+],
+"bond": 20000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir24",
+"fault": null,
+"look": "scan",
+"order": "fir24_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "128",
+"sections": [
+"279",
+"338"
+]
+},
+"order": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "128",
+"sections": [
+"279",
+"338"
+],
+"bond": 10000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir25",
+"fault": null,
+"look": "scan",
+"order": "fir25_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "205",
+"sections": [
+"279",
+"337",
+"338"
+]
+},
+"order": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "205",
+"sections": [
+"279",
+"337",
+"338"
+],
+"bond": 20000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir26",
+"fault": null,
+"look": "photo",
+"order": "fir26_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "115",
+"sections": [
+"379"
+]
+},
+"order": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "115",
+"sections": [
+"379"
+],
+"bond": 5000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir27",
+"fault": null,
+"look": "scan",
+"order": "fir27_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "202",
+"sections": [
+"135"
+]
+},
+"order": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "202",
+"sections": [
+"135"
+],
+"bond": 5000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir28",
+"fault": "digit",
+"look": "copy",
+"order": "fir28_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "138",
+"sections": [
+"392"
+]
+},
+"order": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "138",
+"sections": [
+"492"
+],
+"bond": 20000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir29",
+"fault": null,
+"look": "photo",
+"order": "fir29_order.jpg",
+"truth": {
+"fir": {
+"station": "Cyber-Crime",
+"year": "2021",
+"case_no": "51",
+"sections": [
+"419",
+"420",
+"120B"
+]
+},
+"order": {
+"station": "Cyber-Crime",
+"year": "2021",
+"case_no": "51",
+"sections": [
+"419",
+"420",
+"120B"
+],
+"bond": 2000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir30",
+"fault": null,
+"look": "copy",
+"order": "fir30_order.jpg",
+"truth": {
+"fir": {
+"station": "Cyber-Crime",
+"year": "2020",
+"case_no": "47",
+"sections": [
+"419",
+"420",
+"120B"
+]
+},
+"order": {
+"station": "Cyber-Crime",
+"year": "2020",
+"case_no": "47",
+"sections": [
+"419",
+"420",
+"120B"
+],
+"bond": 5000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir31",
+"fault": "miss",
+"look": "copy",
+"order": "fir31_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2017",
+"case_no": "43",
+"sections": [
+"114",
+"116",
+"341",
+"323",
+"352",
+"386",
+"448",
+"427",
+"379",
+"506",
+"120B"
+]
+},
+"order": {
+"station": "Airport",
+"year": "2017",
+"case_no": "43",
+"sections": [
+"114",
+"341",
+"323",
+"352",
+"386",
+"448",
+"427",
+"379",
+"506",
+"120B"
+],
+"bond": 10000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir32",
+"fault": null,
+"look": "copy",
+"order": "fir32_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "113",
+"sections": [
+"379",
+"427",
+"34"
+]
+},
+"order": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "113",
+"sections": [
+"379",
+"427",
+"34"
+],
+"bond": 2000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir33",
+"fault": "number",
+"look": "copy",
+"order": "fir33_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "504",
+"sections": [
+"420",
+"406",
+"34"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "540",
+"sections": [
+"420",
+"406",
+"34"
+],
+"bond": 10000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir34",
+"fault": null,
+"look": "copy",
+"order": "fir34_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "508",
+"sections": [
+"498A",
+"306"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "508",
+"sections": [
+"498A",
+"306"
+],
+"bond": 2000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir35",
+"fault": null,
+"look": "photo",
+"order": "fir35_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2018",
+"case_no": "47",
+"sections": [
+"451",
+"323",
+"324",
+"327",
+"380",
+"506",
+"120B",
+"34"
+]
+},
+"order": {
+"station": "Airport",
+"year": "2018",
+"case_no": "47",
+"sections": [
+"451",
+"323",
+"324",
+"327",
+"380",
+"506",
+"120B",
+"34"
+],
+"bond": 10000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir36",
+"fault": "digit",
+"look": "scan",
+"order": "fir36_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2018",
+"case_no": "18",
+"sections": [
+"379"
+]
+},
+"order": {
+"station": "Airport",
+"year": "2018",
+"case_no": "18",
+"sections": [
+"319"
+],
+"bond": 2000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir37",
+"fault": null,
+"look": "copy",
+"order": "fir37_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2017",
+"case_no": "20",
+"sections": [
+"14"
+]
+},
+"order": {
+"station": "Airport",
+"year": "2017",
+"case_no": "20",
+"sections": [
+"14"
+],
+"bond": 2000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir38",
+"fault": "digit",
+"look": "photo",
+"order": "fir38_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "105",
+"sections": [
+"135"
+]
+},
+"order": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "105",
+"sections": [
+"132"
+],
+"bond": 20000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir39",
+"fault": null,
+"look": "scan",
+"order": "fir39_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "532",
+"sections": [
+"147",
+"323",
+"427",
+"504",
+"506",
+"34"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "532",
+"sections": [
+"147",
+"323",
+"427",
+"504",
+"506",
+"34"
+],
+"bond": 5000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir40",
+"fault": "year",
+"look": "scan",
+"order": "fir40_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "520",
+"sections": [
+"498A",
+"406",
+"34"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2017",
+"case_no": "520",
+"sections": [
+"498A",
+"406",
+"34"
+],
+"bond": 2000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir41",
+"fault": null,
+"look": "copy",
+"order": "fir41_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "230",
+"sections": [
+"279",
+"338"
+]
+},
+"order": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "230",
+"sections": [
+"279",
+"338"
+],
+"bond": 10000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir42",
+"fault": null,
+"look": "copy",
+"order": "fir42_order.jpg",
+"truth": {
+"fir": {
+"station": "Electronics Complex",
+"year": "2021",
+"case_no": "8",
+"sections": [
+"341",
+"325",
+"307",
+"506",
+"34",
+"25",
+"27"
+]
+},
+"order": {
+"station": "Electronics Complex",
+"year": "2021",
+"case_no": "8",
+"sections": [
+"341",
+"325",
+"307",
+"506",
+"34",
+"25",
+"27"
+],
+"bond": 10000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir43",
+"fault": "extra",
+"look": "photo",
+"order": "fir43_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "512",
+"sections": [
+"498A",
+"323",
+"506",
+"34"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "512",
+"sections": [
+"498A",
+"323",
+"506",
+"34",
+"427"
+],
+"bond": 20000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir44",
+"fault": "station",
+"look": "photo",
+"order": "fir44_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "515",
+"sections": [
+"498A",
+"406",
+"34"
+]
+},
+"order": {
+"station": "Eco Park",
+"year": "2018",
+"case_no": "515",
+"sections": [
+"498A",
+"406",
+"34"
+],
+"bond": 20000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir45",
+"fault": "suffix",
+"look": "photo",
+"order": "fir45_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "117",
+"sections": [
+"498A",
+"323",
+"506",
+"34"
+]
+},
+"order": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "117",
+"sections": [
+"498",
+"323",
+"506",
+"34"
+],
+"bond": 10000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir46",
+"fault": "miss",
+"look": "scan",
+"order": "fir46_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "518",
+"sections": [
+"341",
+"506",
+"323",
+"325",
+"379",
+"307",
+"34"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "518",
+"sections": [
+"341",
+"323",
+"325",
+"379",
+"307",
+"34"
+],
+"bond": 2000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir47",
+"fault": "miss",
+"look": "photo",
+"order": "fir47_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "237",
+"sections": [
+"498A",
+"406",
+"4"
+]
+},
+"order": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "237",
+"sections": [
+"406",
+"4"
+],
+"bond": 20000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir48",
+"fault": "number",
+"look": "scan",
+"order": "fir48_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "536",
+"sections": [
+"21",
+"29"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "356",
+"sections": [
+"21",
+"29"
+],
+"bond": 2000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir49",
+"fault": "digit",
+"look": "photo",
+"order": "fir49_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "207",
+"sections": [
+"279",
+"304"
+]
+},
+"order": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "207",
+"sections": [
+"279",
+"301"
+],
+"bond": 5000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir50",
+"fault": null,
+"look": "copy",
+"order": "fir50_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "239",
+"sections": [
+"363",
+"365"
+]
+},
+"order": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "239",
+"sections": [
+"363",
+"365"
+],
+"bond": 2000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir51",
+"fault": null,
+"look": "copy",
+"order": "fir51_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "104",
+"sections": [
+"381"
+]
+},
+"order": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "104",
+"sections": [
+"381"
+],
+"bond": 5000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir52",
+"fault": null,
+"look": "scan",
+"order": "fir52_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "245",
+"sections": [
+"186",
+"332",
+"353",
+"506"
+]
+},
+"order": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "245",
+"sections": [
+"186",
+"332",
+"353",
+"506"
+],
+"bond": 2000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir53",
+"fault": "digit",
+"look": "scan",
+"order": "fir53_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2018",
+"case_no": "44",
+"sections": [
+"379"
+]
+},
+"order": {
+"station": "Airport",
+"year": "2018",
+"case_no": "44",
+"sections": [
+"479"
+],
+"bond": 5000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir54",
+"fault": "year",
+"look": "photo",
+"order": "fir54_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "141",
+"sections": [
+"325",
+"364",
+"365",
+"382",
+"506"
+]
+},
+"order": {
+"station": "Bidhannagar South",
+"year": "2016",
+"case_no": "141",
+"sections": [
+"325",
+"364",
+"365",
+"382",
+"506"
+],
+"bond": 20000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir55",
+"fault": null,
+"look": "scan",
+"order": "fir55_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "101",
+"sections": [
+"406",
+"420",
+"467",
+"34"
+]
+},
+"order": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "101",
+"sections": [
+"406",
+"420",
+"467",
+"34"
+],
+"bond": 2000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir56",
+"fault": null,
+"look": "photo",
+"order": "fir56_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "218",
+"sections": [
+"381",
+"120B"
+]
+},
+"order": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "218",
+"sections": [
+"381",
+"120B"
+],
+"bond": 2000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir57",
+"fault": "extra",
+"look": "copy",
+"order": "fir57_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "500",
+"sections": [
+"420",
+"406",
+"506"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "500",
+"sections": [
+"420",
+"406",
+"506",
+"427"
+],
+"bond": 2000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir58",
+"fault": null,
+"look": "scan",
+"order": "fir58_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "540",
+"sections": [
+"135"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "540",
+"sections": [
+"135"
+],
+"bond": 10000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir59",
+"fault": null,
+"look": "scan",
+"order": "fir59_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "221",
+"sections": [
+"285",
+"286",
+"188",
+"24"
+]
+},
+"order": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "221",
+"sections": [
+"285",
+"286",
+"188",
+"24"
+],
+"bond": 20000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir60",
+"fault": null,
+"look": "photo",
+"order": "fir60_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2017",
+"case_no": "37",
+"sections": [
+"341",
+"325",
+"34"
+]
+},
+"order": {
+"station": "Airport",
+"year": "2017",
+"case_no": "37",
+"sections": [
+"341",
+"325",
+"34"
+],
+"bond": 5000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir61",
+"fault": "station",
+"look": "scan",
+"order": "fir61_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "506",
+"sections": [
+"342",
+"34"
+]
+},
+"order": {
+"station": "Lake Town",
+"year": "2019",
+"case_no": "506",
+"sections": [
+"342",
+"34"
+],
+"bond": 5000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir62",
+"fault": null,
+"look": "photo",
+"order": "fir62_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "507",
+"sections": [
+"302",
+"201"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "507",
+"sections": [
+"302",
+"201"
+],
+"bond": 10000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir63",
+"fault": "digit",
+"look": "copy",
+"order": "fir63_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "542",
+"sections": [
+"304"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "542",
+"sections": [
+"306"
+],
+"bond": 10000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir64",
+"fault": "miss",
+"look": "scan",
+"order": "fir64_order.jpg",
+"truth": {
+"fir": {
+"station": "Electronics Complex",
+"year": "2022",
+"case_no": "10",
+"sections": [
+"341",
+"279",
+"338",
+"195A",
+"506"
+]
+},
+"order": {
+"station": "Electronics Complex",
+"year": "2022",
+"case_no": "10",
+"sections": [
+"341",
+"338",
+"195A",
+"506"
+],
+"bond": 5000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir65",
+"fault": "miss",
+"look": "copy",
+"order": "fir65_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "509",
+"sections": [
+"363",
+"365",
+"34"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "509",
+"sections": [
+"363",
+"365"
+],
+"bond": 10000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir66",
+"fault": null,
+"look": "scan",
+"order": "fir66_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2018",
+"case_no": "45",
+"sections": [
+"498A",
+"324",
+"307",
+"3",
+"4"
+]
+},
+"order": {
+"station": "Airport",
+"year": "2018",
+"case_no": "45",
+"sections": [
+"498A",
+"324",
+"307",
+"3",
+"4"
+],
+"bond": 2000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir67",
+"fault": null,
+"look": "scan",
+"order": "fir67_order.jpg",
+"truth": {
+"fir": {
+"station": "Cyber-Crime",
+"year": "2021",
+"case_no": "64",
+"sections": [
+"419",
+"420",
+"120B"
+]
+},
+"order": {
+"station": "Cyber-Crime",
+"year": "2021",
+"case_no": "64",
+"sections": [
+"419",
+"420",
+"120B"
+],
+"bond": 2000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir68",
+"fault": "number",
+"look": "scan",
+"order": "fir68_order.jpg",
+"truth": {
+"fir": {
+"station": "Cyber-Crime",
+"year": "2020",
+"case_no": "40",
+"sections": [
+"468",
+"469",
+"471",
+"419",
+"420",
+"120B",
+"34",
+"102",
+"103"
+]
+},
+"order": {
+"station": "Cyber-Crime",
+"year": "2020",
+"case_no": "407",
+"sections": [
+"468",
+"469",
+"471",
+"419",
+"420",
+"120B",
+"34",
+"102",
+"103"
+],
+"bond": 5000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir69",
+"fault": null,
+"look": "scan",
+"order": "fir69_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2017",
+"case_no": "520",
+"sections": [
+"279",
+"338",
+"427"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2017",
+"case_no": "520",
+"sections": [
+"279",
+"338",
+"427"
+],
+"bond": 10000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir70",
+"fault": "digit",
+"look": "copy",
+"order": "fir70_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2018",
+"case_no": "9",
+"sections": [
+"420",
+"406",
+"120B"
+]
+},
+"order": {
+"station": "Airport",
+"year": "2018",
+"case_no": "9",
+"sections": [
+"420",
+"476",
+"120B"
+],
+"bond": 5000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir71",
+"fault": null,
+"look": "photo",
+"order": "fir71_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "100",
+"sections": [
+"419",
+"420",
+"467",
+"468",
+"471",
+"120B"
+]
+},
+"order": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "100",
+"sections": [
+"419",
+"420",
+"467",
+"468",
+"471",
+"120B"
+],
+"bond": 10000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir72",
+"fault": "miss",
+"look": "photo",
+"order": "fir72_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "243",
+"sections": [
+"166",
+"325",
+"506",
+"34",
+"23"
+]
+},
+"order": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "243",
+"sections": [
+"166",
+"325",
+"506",
+"23"
+],
+"bond": 5000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir73",
+"fault": null,
+"look": "photo",
+"order": "fir73_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "210",
+"sections": [
+"323",
+"325",
+"34"
+]
+},
+"order": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "210",
+"sections": [
+"323",
+"325",
+"34"
+],
+"bond": 20000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir74",
+"fault": "year",
+"look": "copy",
+"order": "fir74_order.jpg",
+"truth": {
+"fir": {
+"station": "Cyber-Crime",
+"year": "2021",
+"case_no": "54",
+"sections": [
+"419",
+"420",
+"120B"
+]
+},
+"order": {
+"station": "Cyber-Crime",
+"year": "2020",
+"case_no": "54",
+"sections": [
+"419",
+"420",
+"120B"
+],
+"bond": 10000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir75",
+"fault": null,
+"look": "scan",
+"order": "fir75_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2018",
+"case_no": "43",
+"sections": [
+"279",
+"338",
+"427"
+]
+},
+"order": {
+"station": "Airport",
+"year": "2018",
+"case_no": "43",
+"sections": [
+"279",
+"338",
+"427"
+],
+"bond": 20000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir76",
+"fault": "extra",
+"look": "scan",
+"order": "fir76_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2018",
+"case_no": "41",
+"sections": [
+"279",
+"338",
+"427"
+]
+},
+"order": {
+"station": "Airport",
+"year": "2018",
+"case_no": "41",
+"sections": [
+"279",
+"338",
+"427",
+"34"
+],
+"bond": 10000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir77",
+"fault": null,
+"look": "photo",
+"order": "fir77_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2017",
+"case_no": "16",
+"sections": [
+"135"
+]
+},
+"order": {
+"station": "Airport",
+"year": "2017",
+"case_no": "16",
+"sections": [
+"135"
+],
+"bond": 2000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir78",
+"fault": "station",
+"look": "photo",
+"order": "fir78_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "246",
+"sections": [
+"420",
+"465",
+"467",
+"468",
+"471",
+"120B"
+]
+},
+"order": {
+"station": "Electronics Complex",
+"year": "2017",
+"case_no": "246",
+"sections": [
+"420",
+"465",
+"467",
+"468",
+"471",
+"120B"
+],
+"bond": 2000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir79",
+"fault": "suffix",
+"look": "photo",
+"order": "fir79_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2018",
+"case_no": "33",
+"sections": [
+"420",
+"468",
+"471",
+"120B"
+]
+},
+"order": {
+"station": "Airport",
+"year": "2018",
+"case_no": "33",
+"sections": [
+"420",
+"468",
+"471",
+"120"
+],
+"bond": 20000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir80",
+"fault": null,
+"look": "photo",
+"order": "fir80_order.jpg",
+"truth": {
+"fir": {
+"station": "Cyber-Crime",
+"year": "2021",
+"case_no": "58",
+"sections": [
+"420",
+"384",
+"506",
+"120B"
+]
+},
+"order": {
+"station": "Cyber-Crime",
+"year": "2021",
+"case_no": "58",
+"sections": [
+"420",
+"384",
+"506",
+"120B"
+],
+"bond": 20000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir81",
+"fault": "miss",
+"look": "copy",
+"order": "fir81_order.jpg",
+"truth": {
+"fir": {
+"station": "Electronics Complex",
+"year": "2022",
+"case_no": "13",
+"sections": [
+"188",
+"269",
+"270",
+"271",
+"51"
+]
+},
+"order": {
+"station": "Electronics Complex",
+"year": "2022",
+"case_no": "13",
+"sections": [
+"269",
+"270",
+"271",
+"51"
+],
+"bond": 10000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir82",
+"fault": null,
+"look": "copy",
+"order": "fir82_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2018",
+"case_no": "40",
+"sections": [
+"342",
+"374",
+"506"
+]
+},
+"order": {
+"station": "Airport",
+"year": "2018",
+"case_no": "40",
+"sections": [
+"342",
+"374",
+"506"
+],
+"bond": 10000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir83",
+"fault": null,
+"look": "copy",
+"order": "fir83_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2018",
+"case_no": "17",
+"sections": [
+"420",
+"406",
+"34"
+]
+},
+"order": {
+"station": "Airport",
+"year": "2018",
+"case_no": "17",
+"sections": [
+"420",
+"406",
+"34"
+],
+"bond": 10000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir84",
+"fault": "miss",
+"look": "scan",
+"order": "fir84_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "504",
+"sections": [
+"341",
+"325",
+"506",
+"34"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "504",
+"sections": [
+"341",
+"506",
+"34"
+],
+"bond": 2000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir85",
+"fault": null,
+"look": "copy",
+"order": "fir85_order.jpg",
+"truth": {
+"fir": {
+"station": "Cyber-Crime",
+"year": "2021",
+"case_no": "57",
+"sections": [
+"419",
+"420",
+"120B"
+]
+},
+"order": {
+"station": "Cyber-Crime",
+"year": "2021",
+"case_no": "57",
+"sections": [
+"419",
+"420",
+"120B"
+],
+"bond": 20000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir86",
+"fault": null,
+"look": "scan",
+"order": "fir86_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "226",
+"sections": [
+"143",
+"145",
+"283"
+]
+},
+"order": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "226",
+"sections": [
+"143",
+"145",
+"283"
+],
+"bond": 5000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir87",
+"fault": "number",
+"look": "scan",
+"order": "fir87_order.jpg",
+"truth": {
+"fir": {
+"station": "Electronics Complex",
+"year": "2022",
+"case_no": "12",
+"sections": [
+"188",
+"269",
+"270",
+"271",
+"51"
+]
+},
+"order": {
+"station": "Electronics Complex",
+"year": "2022",
+"case_no": "21",
+"sections": [
+"188",
+"269",
+"270",
+"271",
+"51"
+],
+"bond": 2000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir88",
+"fault": null,
+"look": "scan",
+"order": "fir88_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "544",
+"sections": [
+"420",
+"406"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "544",
+"sections": [
+"420",
+"406"
+],
+"bond": 10000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir89",
+"fault": "digit",
+"look": "photo",
+"order": "fir89_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "231",
+"sections": [
+"420",
+"406"
+]
+},
+"order": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "231",
+"sections": [
+"423",
+"406"
+],
+"bond": 2000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir90",
+"fault": null,
+"look": "photo",
+"order": "fir90_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "106",
+"sections": [
+"279",
+"338",
+"427"
+]
+},
+"order": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "106",
+"sections": [
+"279",
+"338",
+"427"
+],
+"bond": 20000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir91",
+"fault": null,
+"look": "copy",
+"order": "fir91_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2018",
+"case_no": "23",
+"sections": [
+"279",
+"337",
+"338",
+"427"
+]
+},
+"order": {
+"station": "Airport",
+"year": "2018",
+"case_no": "23",
+"sections": [
+"279",
+"337",
+"338",
+"427"
+],
+"bond": 5000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir92",
+"fault": "miss",
+"look": "copy",
+"order": "fir92_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "119",
+"sections": [
+"504",
+"406",
+"379",
+"408",
+"384",
+"385",
+"386",
+"387",
+"506",
+"120B",
+"34"
+]
+},
+"order": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "119",
+"sections": [
+"504",
+"406",
+"379",
+"408",
+"384",
+"385",
+"387",
+"506",
+"120B",
+"34"
+],
+"bond": 20000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir93",
+"fault": null,
+"look": "photo",
+"order": "fir93_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "511",
+"sections": [
+"420",
+"406",
+"384",
+"408",
+"409",
+"120B"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "511",
+"sections": [
+"420",
+"406",
+"384",
+"408",
+"409",
+"120B"
+],
+"bond": 20000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir94",
+"fault": "year",
+"look": "scan",
+"order": "fir94_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2018",
+"case_no": "32",
+"sections": [
+"323",
+"324",
+"325",
+"319",
+"441",
+"379",
+"506"
+]
+},
+"order": {
+"station": "Airport",
+"year": "2017",
+"case_no": "32",
+"sections": [
+"323",
+"324",
+"325",
+"319",
+"441",
+"379",
+"506"
+],
+"bond": 10000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir95",
+"fault": "extra",
+"look": "scan",
+"order": "fir95_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "111",
+"sections": [
+"279",
+"338"
+]
+},
+"order": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "111",
+"sections": [
+"279",
+"338",
+"120B"
+],
+"bond": 10000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir96",
+"fault": null,
+"look": "scan",
+"order": "fir96_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "534",
+"sections": [
+"341",
+"323",
+"506"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "534",
+"sections": [
+"341",
+"323",
+"506"
+],
+"bond": 2000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir97",
+"fault": null,
+"look": "photo",
+"order": "fir97_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "543",
+"sections": [
+"420",
+"406"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "543",
+"sections": [
+"420",
+"406"
+],
+"bond": 2000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir98",
+"fault": "station",
+"look": "photo",
+"order": "fir98_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2018",
+"case_no": "36",
+"sections": [
+"341",
+"324",
+"307",
+"120B",
+"34"
+]
+},
+"order": {
+"station": "Bidhannagar South",
+"year": "2018",
+"case_no": "36",
+"sections": [
+"341",
+"324",
+"307",
+"120B",
+"34"
+],
+"bond": 20000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir99",
+"fault": null,
+"look": "copy",
+"order": "fir99_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "242",
+"sections": [
+"143",
+"186",
+"188",
+"323",
+"325",
+"353",
+"307",
+"427",
+"506",
+"120B",
+"3",
+"8",
+"9"
+]
+},
+"order": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "242",
+"sections": [
+"143",
+"186",
+"188",
+"323",
+"325",
+"353",
+"307",
+"427",
+"506",
+"120B",
+"3",
+"8",
+"9"
+],
+"bond": 20000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir100",
+"fault": "suffix",
+"look": "photo",
+"order": "fir100_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "510",
+"sections": [
+"420",
+"406",
+"120B"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "510",
+"sections": [
+"420",
+"406",
+"120"
+],
+"bond": 10000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir101",
+"fault": "miss",
+"look": "scan",
+"order": "fir101_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "219",
+"sections": [
+"341",
+"323",
+"325"
+]
+},
+"order": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "219",
+"sections": [
+"341",
+"325"
+],
+"bond": 5000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir102",
+"fault": "miss",
+"look": "scan",
+"order": "fir102_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "519",
+"sections": [
+"420",
+"406",
+"467",
+"468",
+"471",
+"120B"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "519",
+"sections": [
+"420",
+"467",
+"468",
+"471",
+"120B"
+],
+"bond": 20000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir103",
+"fault": null,
+"look": "copy",
+"order": "fir103_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2018",
+"case_no": "21",
+"sections": [
+"341",
+"323",
+"325",
+"506",
+"34"
+]
+},
+"order": {
+"station": "Airport",
+"year": "2018",
+"case_no": "21",
+"sections": [
+"341",
+"323",
+"325",
+"506",
+"34"
+],
+"bond": 5000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir104",
+"fault": "number",
+"look": "photo",
+"order": "fir104_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "501",
+"sections": [
+"420",
+"406"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "510",
+"sections": [
+"420",
+"406"
+],
+"bond": 20000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir105",
+"fault": null,
+"look": "copy",
+"order": "fir105_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2018",
+"case_no": "42",
+"sections": [
+"399",
+"402"
+]
+},
+"order": {
+"station": "Airport",
+"year": "2018",
+"case_no": "42",
+"sections": [
+"399",
+"402"
+],
+"bond": 5000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir106",
+"fault": "digit",
+"look": "photo",
+"order": "fir106_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "131",
+"sections": [
+"399",
+"402"
+]
+},
+"order": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "131",
+"sections": [
+"399",
+"492"
+],
+"bond": 2000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir107",
+"fault": "miss",
+"look": "copy",
+"order": "fir107_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "517",
+"sections": [
+"341",
+"506",
+"34"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "517",
+"sections": [
+"341",
+"506"
+],
+"bond": 2000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir108",
+"fault": "year",
+"look": "scan",
+"order": "fir108_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "530",
+"sections": [
+"279",
+"338",
+"427",
+"186",
+"353",
+"332",
+"333",
+"325",
+"307",
+"34"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2017",
+"case_no": "530",
+"sections": [
+"279",
+"338",
+"427",
+"186",
+"353",
+"332",
+"333",
+"325",
+"307",
+"34"
+],
+"bond": 20000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir109",
+"fault": "extra",
+"look": "copy",
+"order": "fir109_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "215",
+"sections": [
+"381"
+]
+},
+"order": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "215",
+"sections": [
+"381",
+"427"
+],
+"bond": 20000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir110",
+"fault": "station",
+"look": "copy",
+"order": "fir110_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2018",
+"case_no": "48",
+"sections": [
+"135"
+]
+},
+"order": {
+"station": "Cyber-Crime",
+"year": "2018",
+"case_no": "48",
+"sections": [
+"135"
+],
+"bond": 10000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir111",
+"fault": "digit",
+"look": "scan",
+"order": "fir111_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "533",
+"sections": [
+"448",
+"323",
+"325",
+"506",
+"34"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "533",
+"sections": [
+"448",
+"323",
+"325",
+"502",
+"34"
+],
+"bond": 10000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir112",
+"fault": "miss",
+"look": "scan",
+"order": "fir112_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "212",
+"sections": [
+"279",
+"337",
+"338"
+]
+},
+"order": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "212",
+"sections": [
+"337",
+"338"
+],
+"bond": 5000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir113",
+"fault": "miss",
+"look": "scan",
+"order": "fir113_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "537",
+"sections": [
+"341",
+"325",
+"379",
+"506",
+"34"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "537",
+"sections": [
+"325",
+"379",
+"506",
+"34"
+],
+"bond": 10000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir114",
+"fault": null,
+"look": "scan",
+"order": "fir114_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "505",
+"sections": [
+"341",
+"323",
+"427",
+"506",
+"34"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "505",
+"sections": [
+"341",
+"323",
+"427",
+"506",
+"34"
+],
+"bond": 5000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir115",
+"fault": "number",
+"look": "photo",
+"order": "fir115_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "522",
+"sections": [
+"341",
+"323",
+"325",
+"506",
+"34"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "252",
+"sections": [
+"341",
+"323",
+"325",
+"506",
+"34"
+],
+"bond": 10000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir116",
+"fault": "digit",
+"look": "copy",
+"order": "fir116_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "521",
+"sections": [
+"135"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "521",
+"sections": [
+"195"
+],
+"bond": 2000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir117",
+"fault": null,
+"look": "photo",
+"order": "fir117_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2017",
+"case_no": "48",
+"sections": [
+"279",
+"338"
+]
+},
+"order": {
+"station": "Airport",
+"year": "2017",
+"case_no": "48",
+"sections": [
+"279",
+"338"
+],
+"bond": 10000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir118",
+"fault": "digit",
+"look": "scan",
+"order": "fir118_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "506",
+"sections": [
+"188"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "506",
+"sections": [
+"118"
+],
+"bond": 10000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir119",
+"fault": "year",
+"look": "photo",
+"order": "fir119_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "233",
+"sections": [
+"135"
+]
+},
+"order": {
+"station": "Bidhannagar North",
+"year": "2016",
+"case_no": "233",
+"sections": [
+"135"
+],
+"bond": 5000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir120",
+"fault": "extra",
+"look": "photo",
+"order": "fir120_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "549",
+"sections": [
+"341",
+"325",
+"506",
+"34"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "549",
+"sections": [
+"341",
+"325",
+"506",
+"34",
+"120B"
+],
+"bond": 2000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir121",
+"fault": "station",
+"look": "photo",
+"order": "fir121_order.jpg",
+"truth": {
+"fir": {
+"station": "Electronics Complex",
+"year": "2022",
+"case_no": "11",
+"sections": [
+"188",
+"269",
+"270",
+"271",
+"51"
+]
+},
+"order": {
+"station": "Eco Park",
+"year": "2022",
+"case_no": "11",
+"sections": [
+"188",
+"269",
+"270",
+"271",
+"51"
+],
+"bond": 2000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir122",
+"fault": null,
+"look": "photo",
+"order": "fir122_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "509",
+"sections": [
+"341",
+"323",
+"325",
+"506",
+"379",
+"34"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "509",
+"sections": [
+"341",
+"323",
+"325",
+"506",
+"379",
+"34"
+],
+"bond": 10000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir123",
+"fault": "digit",
+"look": "photo",
+"order": "fir123_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2018",
+"case_no": "22",
+"sections": [
+"341",
+"323",
+"325",
+"506",
+"34"
+]
+},
+"order": {
+"station": "Airport",
+"year": "2018",
+"case_no": "22",
+"sections": [
+"361",
+"323",
+"325",
+"506",
+"34"
+],
+"bond": 2000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir124",
+"fault": null,
+"look": "scan",
+"order": "fir124_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "516",
+"sections": [
+"341",
+"323",
+"34"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "516",
+"sections": [
+"341",
+"323",
+"34"
+],
+"bond": 2000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir125",
+"fault": "miss",
+"look": "photo",
+"order": "fir125_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "521",
+"sections": [
+"341",
+"323",
+"325",
+"506",
+"34"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "521",
+"sections": [
+"341",
+"323",
+"506",
+"34"
+],
+"bond": 20000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir126",
+"fault": "miss",
+"look": "scan",
+"order": "fir126_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "146",
+"sections": [
+"341",
+"323",
+"427",
+"506",
+"34"
+]
+},
+"order": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "146",
+"sections": [
+"341",
+"427",
+"506",
+"34"
+],
+"bond": 10000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir127",
+"fault": "number",
+"look": "copy",
+"order": "fir127_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "139",
+"sections": [
+"419",
+"468",
+"471"
+]
+},
+"order": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "193",
+"sections": [
+"419",
+"468",
+"471"
+],
+"bond": 20000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir128",
+"fault": null,
+"look": "scan",
+"order": "fir128_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2017",
+"case_no": "25",
+"sections": [
+"341",
+"323",
+"279",
+"338",
+"186",
+"333",
+"506"
+]
+},
+"order": {
+"station": "Airport",
+"year": "2017",
+"case_no": "25",
+"sections": [
+"341",
+"323",
+"279",
+"338",
+"186",
+"333",
+"506"
+],
+"bond": 5000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir129",
+"fault": null,
+"look": "scan",
+"order": "fir129_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "130",
+"sections": [
+"380"
+]
+},
+"order": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "130",
+"sections": [
+"380"
+],
+"bond": 2000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir130",
+"fault": "digit",
+"look": "copy",
+"order": "fir130_order.jpg",
+"truth": {
+"fir": {
+"station": "Cyber-Crime",
+"year": "2020",
+"case_no": "45",
+"sections": [
+"419",
+"420",
+"120B"
+]
+},
+"order": {
+"station": "Cyber-Crime",
+"year": "2020",
+"case_no": "45",
+"sections": [
+"219",
+"420",
+"120B"
+],
+"bond": 5000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir131",
+"fault": null,
+"look": "scan",
+"order": "fir131_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "514",
+"sections": [
+"135"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "514",
+"sections": [
+"135"
+],
+"bond": 10000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir132",
+"fault": null,
+"look": "photo",
+"order": "fir132_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "512",
+"sections": [
+"379"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "512",
+"sections": [
+"379"
+],
+"bond": 10000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir133",
+"fault": "miss",
+"look": "scan",
+"order": "fir133_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2018",
+"case_no": "52",
+"sections": [
+"323",
+"498A",
+"406",
+"120B"
+]
+},
+"order": {
+"station": "Airport",
+"year": "2018",
+"case_no": "52",
+"sections": [
+"323",
+"498A",
+"120B"
+],
+"bond": 20000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir134",
+"fault": null,
+"look": "copy",
+"order": "fir134_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "122",
+"sections": [
+"431",
+"379",
+"34"
+]
+},
+"order": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "122",
+"sections": [
+"431",
+"379",
+"34"
+],
+"bond": 20000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir135",
+"fault": null,
+"look": "scan",
+"order": "fir135_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "523",
+"sections": [
+"498A"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2019",
+"case_no": "523",
+"sections": [
+"498A"
+],
+"bond": 5000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir136",
+"fault": null,
+"look": "photo",
+"order": "fir136_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "538",
+"sections": [
+"420",
+"120B",
+"506"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "538",
+"sections": [
+"420",
+"120B",
+"506"
+],
+"bond": 10000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir137",
+"fault": null,
+"look": "photo",
+"order": "fir137_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2017",
+"case_no": "53",
+"sections": [
+"420",
+"406",
+"120B"
+]
+},
+"order": {
+"station": "Airport",
+"year": "2017",
+"case_no": "53",
+"sections": [
+"420",
+"406",
+"120B"
+],
+"bond": 5000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir138",
+"fault": null,
+"look": "copy",
+"order": "fir138_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "135",
+"sections": [
+"419",
+"420",
+"120B",
+"34"
+]
+},
+"order": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "135",
+"sections": [
+"419",
+"420",
+"120B",
+"34"
+],
+"bond": 10000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir139",
+"fault": null,
+"look": "scan",
+"order": "fir139_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "539",
+"sections": [
+"135"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "539",
+"sections": [
+"135"
+],
+"bond": 5000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir140",
+"fault": "year",
+"look": "scan",
+"order": "fir140_order.jpg",
+"truth": {
+"fir": {
+"station": "Baguiati",
+"year": "2018",
+"case_no": "519",
+"sections": [
+"379",
+"323",
+"427",
+"448",
+"506"
+]
+},
+"order": {
+"station": "Baguiati",
+"year": "2017",
+"case_no": "519",
+"sections": [
+"379",
+"323",
+"427",
+"448",
+"506"
+],
+"bond": 10000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir141",
+"fault": "extra",
+"look": "scan",
+"order": "fir141_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "144",
+"sections": [
+"279",
+"338"
+]
+},
+"order": {
+"station": "Bidhannagar South",
+"year": "2017",
+"case_no": "144",
+"sections": [
+"279",
+"338",
+"120B"
+],
+"bond": 2000,
+"sureties": 1
+}
+}
+},
+{
+"id": "fir142",
+"fault": null,
+"look": "copy",
+"order": "fir142_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2017",
+"case_no": "11",
+"sections": [
+"420",
+"406",
+"323",
+"379",
+"506",
+"34"
+]
+},
+"order": {
+"station": "Airport",
+"year": "2017",
+"case_no": "11",
+"sections": [
+"420",
+"406",
+"323",
+"379",
+"506",
+"34"
+],
+"bond": 10000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir143",
+"fault": "station",
+"look": "scan",
+"order": "fir143_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2017",
+"case_no": "28",
+"sections": [
+"279",
+"338"
+]
+},
+"order": {
+"station": "Lake Town",
+"year": "2017",
+"case_no": "28",
+"sections": [
+"279",
+"338"
+],
+"bond": 2000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir144",
+"fault": "digit",
+"look": "photo",
+"order": "fir144_order.jpg",
+"truth": {
+"fir": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "214",
+"sections": [
+"406",
+"420",
+"506"
+]
+},
+"order": {
+"station": "Bidhannagar North",
+"year": "2017",
+"case_no": "214",
+"sections": [
+"408",
+"420",
+"506"
+],
+"bond": 20000,
+"sureties": 2
+}
+}
+},
+{
+"id": "fir145",
+"fault": "miss",
+"look": "photo",
+"order": "fir145_order.jpg",
+"truth": {
+"fir": {
+"station": "Airport",
+"year": "2017",
+"case_no": "38",
+"sections": [
+"341",
+"326",
+"307"
+]
+},
+"order": {
+"station": "Airport",
+"year": "2017",
+"case_no": "38",
+"sections": [
+"341",
+"326"
+],
+"bond": 2000,
+"sureties": 2
+}
+}
+}
+]

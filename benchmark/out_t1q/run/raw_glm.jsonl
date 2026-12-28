@@ -1,0 +1,876 @@
+{"id": "fir00", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 50\n2. (i) Act Sections 323/326/307\nGeneral Diary\n", "seconds": 13.19, "error": null}
+{"id": "fir00", "task": "actcopy", "output": "13. offence (s) u/s 323/326/307 registered", "seconds": 3.46, "error": null}
+{"id": "fir00", "task": "action", "output": "{\"statutes\": \"323/326/3071PC\"}", "seconds": 1.32, "error": null}
+{"id": "fir00", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 5018\n", "seconds": 15.9, "error": null}
+{"id": "fir00", "task": "topz", "output": "{\"statutes\": \"323/326/307\"}", "seconds": 1.66, "error": null}
+{"id": "fir00", "task": "actz", "output": "{\"statutes\": \"323/326/3071PC\"}", "seconds": 1.78, "error": null}
+{"id": "fir01", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 22\n", "seconds": 12.51, "error": null}
+{"id": "fir01", "task": "actcopy", "output": "13. offence (s) u/s 498A/406A registered", "seconds": 3.56, "error": null}
+{"id": "fir01", "task": "action", "output": "{\"statutes\": \"498(A) / 406\"}", "seconds": 1.21, "error": null}
+{"id": "fir01", "task": "copy", "output": "1. P.S. -- Year 2012\nFIR No. 82117\n13. offence (s) u/s 498A registered", "seconds": 17.26, "error": null}
+{"id": "fir01", "task": "topz", "output": "{\"statutes\": \"498(A)/406\"}", "seconds": 1.59, "error": null}
+{"id": "fir01", "task": "actz", "output": "{\"statutes\": \"498(A)/406\"}", "seconds": 1.67, "error": null}
+{"id": "fir02", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 84\n2. (i) Act Sections 279/338/427\nGeneral Diary\n", "seconds": 5.11, "error": null}
+{"id": "fir02", "task": "actcopy", "output": "13. offence (s) u/s 279/338/427 registered", "seconds": 4.16, "error": null}
+{"id": "fir02", "task": "action", "output": "{\"statutes\": \"279/338/427 Q9C\"}", "seconds": 1.33, "error": null}
+{"id": "fir02", "task": "copy", "output": "1. P.S. Airport Year 2017\nFIR No. 84\n2. (i) Act Sections 229/338/427\nGeneral Diary\n13. offence (s) u/s 279/338/427 registered", "seconds": 11.67, "error": null}
+{"id": "fir02", "task": "topz", "output": "{\"statutes\": \"x & All - 41/03/2017\"}", "seconds": 1.8, "error": null}
+{"id": "fir02", "task": "actz", "output": "{\"statutes\": \"279/338/427 P.P.C.\"}", "seconds": 1.8, "error": null}
+{"id": "fir03", "task": "topcopy", "output": "2. (i) Act Sections 20/406\nGeneral Diary\n", "seconds": 5.65, "error": null}
+{"id": "fir03", "task": "actcopy", "output": "13. offence (s) u/s 420/406 registered", "seconds": 3.58, "error": null}
+{"id": "fir03", "task": "action", "output": "{\"statutes\": \"u/s - 420/406 P.P.C\"}", "seconds": 1.36, "error": null}
+{"id": "fir03", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 525\n2. (i) Act Sections 420/406B\nGeneral Diary\n13. offence (s) u/s 420/406B registered", "seconds": 15.93, "error": null}
+{"id": "fir03", "task": "topz", "output": "{\"statutes\": \"4.20/406 Z.P.C.\"}", "seconds": 1.71, "error": null}
+{"id": "fir03", "task": "actz", "output": "{\"statutes\": \"420/406 2.P.C\"}", "seconds": 1.78, "error": null}
+{"id": "fir04", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 527\n2. (i) Act Sections 920/68/91/120B\nGeneral Diary\n", "seconds": 7.13, "error": null}
+{"id": "fir04", "task": "actcopy", "output": "13. offence (s) u/s 420/407/468/471/120B registered", "seconds": 3.92, "error": null}
+{"id": "fir04", "task": "action", "output": "{\"statutes\": \"420/407/468/471/120 B IPC\"}", "seconds": 1.54, "error": null}
+{"id": "fir04", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 527\n", "seconds": 16.91, "error": null}
+{"id": "fir04", "task": "topz", "output": "{\"statutes\": \"420/456/468/471/1203\"}", "seconds": 1.94, "error": null}
+{"id": "fir04", "task": "actz", "output": "{\"statutes\": \"420/408/468/471/120 B PC\"}", "seconds": 2.01, "error": null}
+{"id": "fir05", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 127\n", "seconds": 8.6, "error": null}
+{"id": "fir05", "task": "actcopy", "output": "13. offence (s) u/s 498A/506/324/406 registered", "seconds": 4.11, "error": null}
+{"id": "fir05", "task": "action", "output": "{\"statutes\": \"498A/506/324/406 and 3/4.D.8\"}", "seconds": 1.64, "error": null}
+{"id": "fir05", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 187\n", "seconds": 18.49, "error": null}
+{"id": "fir05", "task": "topz", "output": "{\"statutes\": \"498(0)/506/324/406\"}", "seconds": 1.93, "error": null}
+{"id": "fir05", "task": "actz", "output": "{\"statutes\": \"498A/506/324/406 and 3/4.0.8\"}", "seconds": 2.24, "error": null}
+{"id": "fir06", "task": "topcopy", "output": "1. P.S. Dist. NO.134 P.O. Bus-Divn. BDN P.S. South Year 2017\nFIR No. 109\n2. (i) Act Sections 911G/229/338\nGeneral Diary\n", "seconds": 7.2, "error": null}
+{"id": "fir06", "task": "actcopy", "output": "13. offence (s) u/s 279/338/427 registered", "seconds": 3.84, "error": null}
+{"id": "fir06", "task": "action", "output": "{\"statutes\": \"279/338/427 9.Pc\"}", "seconds": 1.39, "error": null}
+{"id": "fir06", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 109\n2. (i) Act Sections 229/338/162\nGeneral Diary\n13. offence (s) u/s 279/338/427 registered", "seconds": 17.17, "error": null}
+{"id": "fir06", "task": "topz", "output": "{\"statutes\": \"279/338/927\"}", "seconds": 1.74, "error": null}
+{"id": "fir06", "task": "actz", "output": "{\"statutes\": \"279/338/427 9.Pc\"}", "seconds": 1.95, "error": null}
+{"id": "fir07", "task": "topcopy", "output": "1. P.S. -- Year 2021\nFIR No. 9\n2. (i) Act Sections 498A/307/325/506\nGeneral Diary\n", "seconds": 7.6, "error": null}
+{"id": "fir07", "task": "actcopy", "output": "13. offence (s) u/s 498A/307/325/506 registered", "seconds": 4.49, "error": null}
+{"id": "fir07", "task": "action", "output": "{\"statutes\": \"498A/307/325/506 I.P.C.\"}", "seconds": 1.53, "error": null}
+{"id": "fir07", "task": "copy", "output": "1. P.S. -- Year 2021\nFIR No. 9\n2. (i) Act Sections 498A/307/325/506\nGeneral Diary\n13. offence (s) u/s 498A/807/325/506 registered", "seconds": 17.97, "error": null}
+{"id": "fir07", "task": "topz", "output": "{\"statutes\": \"498A/307/325/506\"}", "seconds": 1.88, "error": null}
+{"id": "fir07", "task": "actz", "output": "{\"statutes\": \"498A/907/325/506 I.P.C.\"}", "seconds": 2.03, "error": null}
+{"id": "fir08", "task": "topcopy", "output": "1. P.S. 1. Dist (N) 24 PPS : Sub-Divn Pdn Pc Ps South Year 2017\nFIR No. 142\n2. (i) Act Sections 406/420/120B\nGeneral Diary\n", "seconds": 7.67, "error": null}
+{"id": "fir08", "task": "actcopy", "output": "13. offence (s) u/s 406/420/506/120B registered", "seconds": 4.25, "error": null}
+{"id": "fir08", "task": "action", "output": "{\"statutes\": \"406/420/506/120B\"}", "seconds": 1.45, "error": null}
+{"id": "fir08", "task": "copy", "output": "1. P.S. 1. Dist (N) 24 PSC - Sub-Divn. Pdn. Rs. Ps. South. Year 2014\nFIR No. 142\n2. (i) Act Sections 406/420/506/420B\nGeneral Diary\n", "seconds": 19.11, "error": null}
+{"id": "fir08", "task": "topz", "output": "{\"statutes\": \"406/420\"}", "seconds": 1.67, "error": null}
+{"id": "fir08", "task": "actz", "output": "{\"statutes\": \"406/420/506/180B\"}", "seconds": 1.94, "error": null}
+{"id": "fir09", "task": "topcopy", "output": "FIR No. 41\n2. (i) Act Sections 419/420/120B/34B\nGeneral Diary\n", "seconds": 6.94, "error": null}
+{"id": "fir09", "task": "actcopy", "output": "13. offence (s) u/s 417/428/120B/34/39E registered", "seconds": 4.05, "error": null}
+{"id": "fir09", "task": "action", "output": "{\"statutes\": \"417/428/1208/3439e\"}", "seconds": 1.45, "error": null}
+{"id": "fir09", "task": "copy", "output": "1. P.S. -- Year 2020\nFIR No. 41\n", "seconds": 15.18, "error": null}
+{"id": "fir09", "task": "topz", "output": "{\"statutes\": \"419/420/12CB/34 P\"}", "seconds": 1.87, "error": null}
+{"id": "fir09", "task": "actz", "output": "{\"statutes\": \"419/428/120 B/34 2Pc\"}", "seconds": 2.02, "error": null}
+{"id": "fir10", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 46\n", "seconds": 6.23, "error": null}
+{"id": "fir10", "task": "actcopy", "output": "13. offence (s) u/s 420/406 registered", "seconds": 3.14, "error": null}
+{"id": "fir10", "task": "action", "output": "{\"statutes\": \"420/406 IPC\"}", "seconds": 1.25, "error": null}
+{"id": "fir10", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 46\n13. offence (s) u/s 420/406 registered", "seconds": 15.57, "error": null}
+{"id": "fir10", "task": "topz", "output": "{\"statutes\": \"426/406\"}", "seconds": 1.66, "error": null}
+{"id": "fir10", "task": "actz", "output": "{\"statutes\": \"420/406 IPC\"}", "seconds": 1.81, "error": null}
+{"id": "fir100", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 510\n", "seconds": 5.75, "error": null}
+{"id": "fir100", "task": "actcopy", "output": "13. offence (s) u/s 420/406/190 registered", "seconds": 3.96, "error": null}
+{"id": "fir100", "task": "action", "output": "{\"statutes\": \"420/406/19010\"}", "seconds": 1.41, "error": null}
+{"id": "fir100", "task": "copy", "output": "13. offence (s) u/s 420/46/12/18 registered", "seconds": 13.14, "error": null}
+{"id": "fir100", "task": "topz", "output": "{\"statutes\": \"\"}", "seconds": 1.53, "error": null}
+{"id": "fir100", "task": "actz", "output": "{\"statutes\": \"420/406/12010\"}", "seconds": 1.96, "error": null}
+{"id": "fir101", "task": "topcopy", "output": "1. P.S. 1. District: Sub-Divn. B.D. DC. P.S. South Year 2017\nFIR No. 219\n2. (i) Act Sections 341\nGeneral Diary\n", "seconds": 6.81, "error": null}
+{"id": "fir101", "task": "actcopy", "output": "13. offence (s) u/s 341/323/325 registered", "seconds": 3.84, "error": null}
+{"id": "fir101", "task": "action", "output": "{\"statutes\": \"341/323/325 - IPC\"}", "seconds": 1.43, "error": null}
+{"id": "fir101", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 219\n2. (i) Act Sections 190/341/320/325\nGeneral Diary\n", "seconds": 17.14, "error": null}
+{"id": "fir101", "task": "topz", "output": "{\"statutes\": \"341/323/525-1PC\"}", "seconds": 1.81, "error": null}
+{"id": "fir101", "task": "actz", "output": "{\"statutes\": \"341/323/325 - 1PC\"}", "seconds": 1.9, "error": null}
+{"id": "fir102", "task": "topcopy", "output": "1. P.S. -- Year 2019\nFIR No. 519\n", "seconds": 5.8, "error": null}
+{"id": "fir102", "task": "actcopy", "output": "13. offence (s) u/s 120/906/467/468/471 registered", "seconds": 4.39, "error": null}
+{"id": "fir102", "task": "action", "output": "{\"statutes\": \"120/906/467/468/471/12081K\"}", "seconds": 1.7, "error": null}
+{"id": "fir102", "task": "copy", "output": "FIR No. 5\n2. (i) Act Sections 420/486/449/468/471\nGeneral Diary\n13. offence (s) u/s 420/406/467/468/471 registered", "seconds": 17.23, "error": null}
+{"id": "fir102", "task": "topz", "output": "{\"statutes\": \"\"}", "seconds": 1.51, "error": null}
+{"id": "fir102", "task": "actz", "output": "{\"statutes\": \"120/406/467/468/771/12081K\"}", "seconds": 2.26, "error": null}
+{"id": "fir103", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 21\n2. (i) Act Sections 341/323/325/506/34\nGeneral Diary\n", "seconds": 6.07, "error": null}
+{"id": "fir103", "task": "actcopy", "output": "13. offence (s) u/s 341/323/325/506/349 registered", "seconds": 3.51, "error": null}
+{"id": "fir103", "task": "action", "output": "{\"statutes\": \"341/323/325/506/349.P.G\"}", "seconds": 1.57, "error": null}
+{"id": "fir103", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 21\n2. (i) Act Sections 341/323/325/506/34\nGeneral Diary\n13. offence (s) u/s 341/323/325/506/34 registered", "seconds": 20.21, "error": null}
+{"id": "fir103", "task": "topz", "output": "{\"statutes\": \"341/323/325/506/34\"}", "seconds": 1.91, "error": null}
+{"id": "fir103", "task": "actz", "output": "{\"statutes\": \"341/323/325/506/349.P.G\"}", "seconds": 2.03, "error": null}
+{"id": "fir104", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 501\n2. (i) Act Sections 420/406\nGeneral Diary\n", "seconds": 6.87, "error": null}
+{"id": "fir104", "task": "actcopy", "output": "13. offence (s) u/s 420/406 registered", "seconds": 4.13, "error": null}
+{"id": "fir104", "task": "action", "output": "{\"statutes\": \"420/4061pc\"}", "seconds": 1.28, "error": null}
+{"id": "fir104", "task": "copy", "output": "FIR No. 501\n", "seconds": 9.95, "error": null}
+{"id": "fir104", "task": "topz", "output": "{\"statutes\": \"420/406\"}", "seconds": 1.73, "error": null}
+{"id": "fir104", "task": "actz", "output": "{\"statutes\": \"420/4061PC\"}", "seconds": 1.85, "error": null}
+{"id": "fir105", "task": "topcopy", "output": "2. (i) Act Sections 399/402\nGeneral Diary\n", "seconds": 6.07, "error": null}
+{"id": "fir105", "task": "actcopy", "output": "13. offence (s) u/s 399/402 registered", "seconds": 3.18, "error": null}
+{"id": "fir105", "task": "action", "output": "{\"statutes\": \"399|402 IDC\"}", "seconds": 1.25, "error": null}
+{"id": "fir105", "task": "copy", "output": "1. P.S. 1. Date: N. 2018, Airport Year 2018\nFIR No. 42\n13. offence (s) u/s 39/140 registered", "seconds": 18.5, "error": null}
+{"id": "fir105", "task": "topz", "output": "{\"statutes\": \"399/402\"}", "seconds": 1.64, "error": null}
+{"id": "fir105", "task": "actz", "output": "{\"statutes\": \"399/402 IPC\"}", "seconds": 1.77, "error": null}
+{"id": "fir106", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 131\n", "seconds": 7.7, "error": null}
+{"id": "fir106", "task": "actcopy", "output": "13. offence (s) u/s 399/402 registered", "seconds": 3.55, "error": null}
+{"id": "fir106", "task": "action", "output": "{\"statutes\": \"399/402 IPC\"}", "seconds": 1.29, "error": null}
+{"id": "fir106", "task": "copy", "output": "", "seconds": 2.37, "error": null}
+{"id": "fir106", "task": "topz", "output": "{\"statutes\": \"399/402 IPC\"}", "seconds": 1.77, "error": null}
+{"id": "fir106", "task": "actz", "output": "{\"statutes\": \"399/402 IPC\"}", "seconds": 1.83, "error": null}
+{"id": "fir107", "task": "topcopy", "output": "1. P.S. -- Year 2019\nFIR No. 517\n2. (i) Act Sections 341/506/34\nGeneral Diary\n", "seconds": 5.89, "error": null}
+{"id": "fir107", "task": "actcopy", "output": "13. offence (s) u/s 341/506/342 registered", "seconds": 3.85, "error": null}
+{"id": "fir107", "task": "action", "output": "{\"statutes\": \"341/506/342.PE\"}", "seconds": 1.35, "error": null}
+{"id": "fir107", "task": "copy", "output": "1. P.S. -- Year 2019\nFIR No. 517\n2. (i) Act Sections 34/506/39\nGeneral Diary\n13. offence (s) u/s 244/506/39 registered", "seconds": 15.3, "error": null}
+{"id": "fir107", "task": "topz", "output": "{\"statutes\": \"341/506/34\"}", "seconds": 1.75, "error": null}
+{"id": "fir107", "task": "actz", "output": "{\"statutes\": \"341/506/347.PE\"}", "seconds": 1.87, "error": null}
+{"id": "fir108", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 530\n", "seconds": 7.56, "error": null}
+{"id": "fir108", "task": "actcopy", "output": "13. offence (s) u/s 279/338/427/186/353/332/233/325/347/34 registered", "seconds": 4.54, "error": null}
+{"id": "fir108", "task": "action", "output": "{\"statutes\": \"279/338/427/186/353/332\"}", "seconds": 1.66, "error": null}
+{"id": "fir108", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 530\n13. offence (s) u/s 79/38/27/84/52/32/25/14I registered", "seconds": 20.58, "error": null}
+{"id": "fir108", "task": "topz", "output": "{\"statutes\": \"333/325/307/34 IPC\"}", "seconds": 1.96, "error": null}
+{"id": "fir108", "task": "actz", "output": "{\"statutes\": \"279/338/427/186/353/332\"}", "seconds": 2.17, "error": null}
+{"id": "fir109", "task": "topcopy", "output": "1. P.S. -- Year 2014\nFIR No. 215\n2. (i) Act Sections 381\nGeneral Diary\n", "seconds": 5.07, "error": null}
+{"id": "fir109", "task": "actcopy", "output": "13. offence (s) u/s 381 registered", "seconds": 3.24, "error": null}
+{"id": "fir109", "task": "action", "output": "{\"statutes\": \"381\"}", "seconds": 1.11, "error": null}
+{"id": "fir109", "task": "copy", "output": "FIR No. 215\n2. (i) Act Sections 381\nGeneral Diary\n13. offence (s) u/s 381 registered", "seconds": 16.85, "error": null}
+{"id": "fir109", "task": "topz", "output": "{\"statutes\": \"381\"}", "seconds": 1.56, "error": null}
+{"id": "fir109", "task": "actz", "output": "{\"statutes\": \"381 1.P.E\"}", "seconds": 1.72, "error": null}
+{"id": "fir11", "task": "topcopy", "output": "", "seconds": 5.6, "error": null}
+{"id": "fir11", "task": "actcopy", "output": "13. offence (s) u/s 341/325/506/34 registered", "seconds": 4.21, "error": null}
+{"id": "fir11", "task": "action", "output": "{\"statutes\": \"341/325/506/34 I.P.E.\"}", "seconds": 1.46, "error": null}
+{"id": "fir11", "task": "copy", "output": "FIR No. 501\n2. (i) Act Sections 99/10/314\nGeneral Diary\n", "seconds": 16.9, "error": null}
+{"id": "fir11", "task": "topz", "output": "{\"statutes\": \"506/84\"}", "seconds": 1.63, "error": null}
+{"id": "fir11", "task": "actz", "output": "{\"statutes\": \"341/325/506/34 E.P.E\"}", "seconds": 1.98, "error": null}
+{"id": "fir110", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 48\n2. (i) Act Sections 135/200\nGeneral Diary\n", "seconds": 6.79, "error": null}
+{"id": "fir110", "task": "actcopy", "output": "13. offence (s) u/s 135 registered", "seconds": 3.69, "error": null}
+{"id": "fir110", "task": "action", "output": "{\"statutes\": \"135$\\tx{1}$$\\tx{2}$of x Act 2003 x of 2004\"}", "seconds": 1.91, "error": null}
+{"id": "fir110", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 4818\n13. offence (s) u/s 135 registered", "seconds": 20.31, "error": null}
+{"id": "fir110", "task": "topz", "output": "{\"statutes\": \"x x & x\"}", "seconds": 1.71, "error": null}
+{"id": "fir110", "task": "actz", "output": "{\"statutes\": \"135(1)(a) of x Act\"}", "seconds": 1.96, "error": null}
+{"id": "fir111", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 583\n", "seconds": 6.94, "error": null}
+{"id": "fir111", "task": "actcopy", "output": "13. offence (s) u/s 448/323/325/506/34 registered", "seconds": 3.84, "error": null}
+{"id": "fir111", "task": "action", "output": "{\"statutes\": \"448/323/325/506/34 DPc\"}", "seconds": 1.62, "error": null}
+{"id": "fir111", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 533\n2. (i) Act Sections 21/323/325/506/34\nGeneral Diary\n", "seconds": 18.27, "error": null}
+{"id": "fir111", "task": "topz", "output": "{\"statutes\": \"505/34\"}", "seconds": 1.68, "error": null}
+{"id": "fir111", "task": "actz", "output": "{\"statutes\": \"448/323/325/506/34200\"}", "seconds": 2.09, "error": null}
+{"id": "fir112", "task": "topcopy", "output": "FIR No. 212\n", "seconds": 5.24, "error": null}
+{"id": "fir112", "task": "actcopy", "output": "13. offence (s) u/s 279/337/338 registered", "seconds": 3.96, "error": null}
+{"id": "fir112", "task": "action", "output": "{\"statutes\": \"279/337/332/PE\"}", "seconds": 1.41, "error": null}
+{"id": "fir112", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 212\n2. (i) Act Sections 279/337/398\nGeneral Diary\n13. offence (s) u/s 279/337/398 registered", "seconds": 16.82, "error": null}
+{"id": "fir112", "task": "topz", "output": "{\"statutes\": \"279/337/338\"}", "seconds": 1.83, "error": null}
+{"id": "fir112", "task": "actz", "output": "{\"statutes\": \"279/337/338/PC\"}", "seconds": 1.97, "error": null}
+{"id": "fir113", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 537\n2. (i) Act Sections 341/325/379/506\nGeneral Diary\n", "seconds": 7.32, "error": null}
+{"id": "fir113", "task": "actcopy", "output": "13. offence (s) u/s 341/325/379/506/84 registered", "seconds": 3.75, "error": null}
+{"id": "fir113", "task": "action", "output": "{\"statutes\": \"341/325/379/506/841PC\"}", "seconds": 1.52, "error": null}
+{"id": "fir113", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 537\n2. (i) Act Sections 341/325/379/506/84\nGeneral Diary\n13. offence (s) u/s 341/325/379/506/84 registered", "seconds": 19.46, "error": null}
+{"id": "fir113", "task": "topz", "output": "{\"statutes\": \"1PC\"}", "seconds": 1.54, "error": null}
+{"id": "fir113", "task": "actz", "output": "{\"statutes\": \"341/325/379/506/841PC\"}", "seconds": 2.05, "error": null}
+{"id": "fir114", "task": "topcopy", "output": "FIR No. 505\n2. (i) Act Sections 76C/41/323/427/506/39\nGeneral Diary\n", "seconds": 7.8, "error": null}
+{"id": "fir114", "task": "actcopy", "output": "13. offence (s) u/s 391/323/927/506 registered", "seconds": 4.3, "error": null}
+{"id": "fir114", "task": "action", "output": "{\"statutes\": \"391/323/927/506/391PC\"}", "seconds": 1.61, "error": null}
+{"id": "fir114", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 505\n13. offence (s) u/s 391/323/927/506 registered", "seconds": 16.54, "error": null}
+{"id": "fir114", "task": "topz", "output": "{\"statutes\": \"3.41/323/427/506/39\"}", "seconds": 2.02, "error": null}
+{"id": "fir114", "task": "actz", "output": "{\"statutes\": \"341/323/927/506/3910C\"}", "seconds": 2.16, "error": null}
+{"id": "fir115", "task": "topcopy", "output": "", "seconds": 4.95, "error": null}
+{"id": "fir115", "task": "actcopy", "output": "", "seconds": 3.23, "error": null}
+{"id": "fir115", "task": "action", "output": "{\"statutes\": \"\"}", "seconds": 1.02, "error": null}
+{"id": "fir115", "task": "copy", "output": "1. P.S. -- Year 2019\nFIR No. 52191\n", "seconds": 15.2, "error": null}
+{"id": "fir115", "task": "topz", "output": "{\"statutes\": \"IPC\"}", "seconds": 1.54, "error": null}
+{"id": "fir115", "task": "actz", "output": "{\"statutes\": \"\"}", "seconds": 1.54, "error": null}
+{"id": "fir116", "task": "topcopy", "output": "FIR No. 52111\n2. (i) Act Sections 135\nGeneral Diary\n", "seconds": 7.93, "error": null}
+{"id": "fir116", "task": "actcopy", "output": "13. offence (s) u/s 135 registered", "seconds": 3.96, "error": null}
+{"id": "fir116", "task": "action", "output": "{\"statutes\": \"135(C)(a)(b) of E. atl. 2003\"}", "seconds": 1.57, "error": null}
+{"id": "fir116", "task": "copy", "output": "FIR No. 521\n2. (i) Act Sections 135\nGeneral Diary\n13. offence (s) u/s 135 registered", "seconds": 14.83, "error": null}
+{"id": "fir116", "task": "topz", "output": "{\"statutes\": \"135(1)(a)(b) or E.ael-2003\"}", "seconds": 2.02, "error": null}
+{"id": "fir116", "task": "actz", "output": "{\"statutes\": \"135(1)(a)(b) of E.ay-2003\"}", "seconds": 2.15, "error": null}
+{"id": "fir117", "task": "topcopy", "output": "FIR No. 48\n", "seconds": 5.88, "error": null}
+{"id": "fir117", "task": "actcopy", "output": "13. offence (s) u/s 279/338 registered", "seconds": 3.08, "error": null}
+{"id": "fir117", "task": "action", "output": "{\"statutes\": \"279/338\"}", "seconds": 1.19, "error": null}
+{"id": "fir117", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 48\n13. offence (s) u/s 279/338 registered", "seconds": 13.88, "error": null}
+{"id": "fir117", "task": "topz", "output": "{\"statutes\": \"9.P.C\"}", "seconds": 1.55, "error": null}
+{"id": "fir117", "task": "actz", "output": "{\"statutes\": \"279/338\"}", "seconds": 1.72, "error": null}
+{"id": "fir118", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 506\n2. (i) Act Sections 188\nGeneral Diary\n", "seconds": 6.92, "error": null}
+{"id": "fir118", "task": "actcopy", "output": "13. offence (s) u/s 188 registered", "seconds": 3.07, "error": null}
+{"id": "fir118", "task": "action", "output": "{\"statutes\": \"188 IPC\"}", "seconds": 1.21, "error": null}
+{"id": "fir118", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 506\n2. (i) Act Sections 188\nGeneral Diary\n13. offence (s) u/s 188I registered", "seconds": 16.45, "error": null}
+{"id": "fir118", "task": "topz", "output": "{\"statutes\": \"188\"}", "seconds": 1.61, "error": null}
+{"id": "fir118", "task": "actz", "output": "{\"statutes\": \"188 IPC\"}", "seconds": 1.76, "error": null}
+{"id": "fir119", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 23317\n", "seconds": 6.09, "error": null}
+{"id": "fir119", "task": "actcopy", "output": "13. offence (s) u/s 135 registered", "seconds": 3.64, "error": null}
+{"id": "fir119", "task": "action", "output": "{\"statutes\": \"135(1)(2) x Act\"}", "seconds": 1.3, "error": null}
+{"id": "fir119", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 233\n13. offence (s) u/s 135 registered", "seconds": 16.4, "error": null}
+{"id": "fir119", "task": "topz", "output": "{\"statutes\": \"135(1)(5)\"}", "seconds": 1.64, "error": null}
+{"id": "fir119", "task": "actz", "output": "{\"statutes\": \"135(1)(2) x Act\"}", "seconds": 1.82, "error": null}
+{"id": "fir12", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 134\n2. (i) Act Sections 498A/406/323/506/34\nGeneral Diary\n", "seconds": 9.48, "error": null}
+{"id": "fir12", "task": "actcopy", "output": "13. offence (s) u/s 498A/406/323/506/34 registered", "seconds": 4.8, "error": null}
+{"id": "fir12", "task": "action", "output": "{\"statutes\": \"498A/406/323/506/34\"}", "seconds": 1.51, "error": null}
+{"id": "fir12", "task": "copy", "output": "FIR No. 134\n13. offence (s) u/s 498A/406/323/506/34 registered", "seconds": 22.88, "error": null}
+{"id": "fir12", "task": "topz", "output": "{\"statutes\": \"498A/406/323/506/34IPC\"}", "seconds": 2.01, "error": null}
+{"id": "fir12", "task": "actz", "output": "{\"statutes\": \"498A/406/323/506/34\"}", "seconds": 2.08, "error": null}
+{"id": "fir120", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 549\n2. (i) Act Sections 19C/341/328/506\nGeneral Diary\n", "seconds": 7.06, "error": null}
+{"id": "fir120", "task": "actcopy", "output": "13. offence (s) u/s 341/325/506 registered", "seconds": 4.14, "error": null}
+{"id": "fir120", "task": "action", "output": "{\"statutes\": \"341/325/506/341pc\"}", "seconds": 1.55, "error": null}
+{"id": "fir120", "task": "copy", "output": "FIR No. 549\n2. (i) Act Sections 341/325/506/34\nGeneral Diary\n", "seconds": 17.48, "error": null}
+{"id": "fir120", "task": "topz", "output": "{\"statutes\": \"341/325/506/341pc\"}", "seconds": 1.97, "error": null}
+{"id": "fir120", "task": "actz", "output": "{\"statutes\": \"341/325/506/3419c\"}", "seconds": 2.08, "error": null}
+{"id": "fir121", "task": "topcopy", "output": "1. P.S. -- Year 2022\nFIR No. 11\n2. (i) Act Sections 188/269/270/271\nGeneral Diary\n", "seconds": 6.84, "error": null}
+{"id": "fir121", "task": "actcopy", "output": "13. offence (s) u/s 188/269/270/271 registered", "seconds": 3.87, "error": null}
+{"id": "fir121", "task": "action", "output": "{\"statutes\": \"188/267/270/2711.P.C.\"}", "seconds": 1.48, "error": null}
+{"id": "fir121", "task": "copy", "output": "1. P.S. -- Year 2022\nFIR No. 11\n13. offence (s) u/s 188/262/270/271 registered", "seconds": 22.83, "error": null}
+{"id": "fir121", "task": "topz", "output": "{\"statutes\": \"51 x x\"}", "seconds": 1.63, "error": null}
+{"id": "fir121", "task": "actz", "output": "{\"statutes\": \"188/269/270/2711.P.C.\"}", "seconds": 1.97, "error": null}
+{"id": "fir122", "task": "topcopy", "output": "1. P.S. -- Year 2019\nFIR No. 509\n", "seconds": 6.0, "error": null}
+{"id": "fir122", "task": "actcopy", "output": "13. offence (s) u/s 341/323/325/506/379 registered", "seconds": 4.34, "error": null}
+{"id": "fir122", "task": "action", "output": "{\"statutes\": \"341/323/325/506/379/341R\"}", "seconds": 1.69, "error": null}
+{"id": "fir122", "task": "copy", "output": "1. P.S. -- Year 2019\nFIR No. 509\n2. (i) Act Sections 341/323/325/506/379/394\nGeneral Diary\n13. offence (s) u/s 341/323/325/506/379/394 registered", "seconds": 18.24, "error": null}
+{"id": "fir122", "task": "topz", "output": "{\"statutes\": \"341/323/325/506/379/34\"}", "seconds": 2.03, "error": null}
+{"id": "fir122", "task": "actz", "output": "{\"statutes\": \"341/323/325/506/379/341R\"}", "seconds": 2.22, "error": null}
+{"id": "fir123", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 22\n", "seconds": 7.49, "error": null}
+{"id": "fir123", "task": "actcopy", "output": "13. offence (s) u/s 341/323/325/506/391 registered", "seconds": 3.49, "error": null}
+{"id": "fir123", "task": "action", "output": "{\"statutes\": \"341/323/325/506/391.c\"}", "seconds": 1.53, "error": null}
+{"id": "fir123", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 28\n13. offence (s) u/s 341/323/325/366/39 registered", "seconds": 21.3, "error": null}
+{"id": "fir123", "task": "topz", "output": "{\"statutes\": \"3A1/323/325/306/34\"}", "seconds": 1.92, "error": null}
+{"id": "fir123", "task": "actz", "output": "{\"statutes\": \"341/323/325/506/391.c\"}", "seconds": 2.12, "error": null}
+{"id": "fir124", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 516\n", "seconds": 6.21, "error": null}
+{"id": "fir124", "task": "actcopy", "output": "13. offence (s) u/s 341/323/34 registered", "seconds": 3.68, "error": null}
+{"id": "fir124", "task": "action", "output": "{\"statutes\": \"341/323/34\"}", "seconds": 1.3, "error": null}
+{"id": "fir124", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 514\n", "seconds": 15.23, "error": null}
+{"id": "fir124", "task": "topz", "output": "{\"statutes\": \"341/929/34\"}", "seconds": 1.78, "error": null}
+{"id": "fir124", "task": "actz", "output": "{\"statutes\": \"341/323/34\"}", "seconds": 1.86, "error": null}
+{"id": "fir125", "task": "topcopy", "output": "FIR No. 52111\n2. (i) Act Sections 341/325/506/323/334\nGeneral Diary\n", "seconds": 5.23, "error": null}
+{"id": "fir125", "task": "actcopy", "output": "13. offence (s) u/s 341/323/325/500/342 registered", "seconds": 3.66, "error": null}
+{"id": "fir125", "task": "action", "output": "{\"statutes\": \"341/323/325/500/342\"}", "seconds": 1.54, "error": null}
+{"id": "fir125", "task": "copy", "output": "1. P.S. -- Year 2019\nFIR No. 52111\n", "seconds": 37.59, "error": null}
+{"id": "fir125", "task": "topz", "output": "{\"statutes\": \"341/325/506/393/34\"}", "seconds": 1.98, "error": null}
+{"id": "fir125", "task": "actz", "output": "{\"statutes\": \"341/323/325/500/342\"}", "seconds": 2.0, "error": null}
+{"id": "fir126", "task": "topcopy", "output": "1. P.S. 1. Dist (N) 24 Pgs. Sub-Divn. Bdn. Pc. P.s. South Year 2017\nFIR No. 146\n2. (i) Act Sections 341/323/427/506/34\nGeneral Diary\n", "seconds": 8.3, "error": null}
+{"id": "fir126", "task": "actcopy", "output": "13. offence (s) u/s 341/323/427/506/34 registered", "seconds": 4.08, "error": null}
+{"id": "fir126", "task": "action", "output": "{\"statutes\": \"341/323/427/506/34 IPC\"}", "seconds": 1.67, "error": null}
+{"id": "fir126", "task": "copy", "output": "2. (i) Act Sections 341/323/417/506/34\nGeneral Diary\n", "seconds": 17.51, "error": null}
+{"id": "fir126", "task": "topz", "output": "{\"statutes\": \"341/323/427/506/34\"}", "seconds": 1.99, "error": null}
+{"id": "fir126", "task": "actz", "output": "{\"statutes\": \"341/323/427/506/34 IPC\"}", "seconds": 2.12, "error": null}
+{"id": "fir127", "task": "topcopy", "output": "", "seconds": 6.08, "error": null}
+{"id": "fir127", "task": "actcopy", "output": "13. offence (s) u/s 419/468/471 registered", "seconds": 3.91, "error": null}
+{"id": "fir127", "task": "action", "output": "{\"statutes\": \"419/468/471 IPC\"}", "seconds": 1.35, "error": null}
+{"id": "fir127", "task": "copy", "output": "13. offence (s) u/s 419/468/471 registered", "seconds": 15.43, "error": null}
+{"id": "fir127", "task": "topz", "output": "{\"statutes\": \"419/468/671\"}", "seconds": 1.77, "error": null}
+{"id": "fir127", "task": "actz", "output": "{\"statutes\": \"419/468/471 IOC\"}", "seconds": 1.9, "error": null}
+{"id": "fir128", "task": "topcopy", "output": "2. (i) Act Sections 338/186/333/506\nGeneral Diary\n", "seconds": 5.23, "error": null}
+{"id": "fir128", "task": "actcopy", "output": "13. offence (s) u/s 341/323/279/338/186/333/506 registered", "seconds": 4.08, "error": null}
+{"id": "fir128", "task": "action", "output": "{\"statutes\": \"341/323/279/338/186/333/\"}", "seconds": 1.6, "error": null}
+{"id": "fir128", "task": "copy", "output": "1. P.S. Airport Year 2017\nFIR No. 25\n2. (i) Act Sections 341/333/379/338/186/506\nGeneral Diary\n13. offence (s) u/s 341/333/379/338/186/506 registered", "seconds": 14.37, "error": null}
+{"id": "fir128", "task": "topz", "output": "{\"statutes\": \"341/323/279\"}", "seconds": 1.81, "error": null}
+{"id": "fir128", "task": "actz", "output": "{\"statutes\": \"341/323/279/338/186/333/\"}", "seconds": 2.24, "error": null}
+{"id": "fir129", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 130\n2. (i) Act Sections 380\nGeneral Diary\n", "seconds": 6.78, "error": null}
+{"id": "fir129", "task": "actcopy", "output": "13. offence (s) u/s 380 registered", "seconds": 3.94, "error": null}
+{"id": "fir129", "task": "action", "output": "{\"statutes\": \"380 TPC\"}", "seconds": 1.19, "error": null}
+{"id": "fir129", "task": "copy", "output": "FIR No. 130\n13. offence (s) u/s 380 registered", "seconds": 17.92, "error": null}
+{"id": "fir129", "task": "topz", "output": "{\"statutes\": \"380 IPC\"}", "seconds": 1.61, "error": null}
+{"id": "fir129", "task": "actz", "output": "{\"statutes\": \"380 TPC\"}", "seconds": 1.7, "error": null}
+{"id": "fir13", "task": "topcopy", "output": "", "seconds": 4.54, "error": null}
+{"id": "fir13", "task": "actcopy", "output": "", "seconds": 2.84, "error": null}
+{"id": "fir13", "task": "action", "output": "{\"statutes\": \"10. x x of x x / x ;\\n11. x x/U.D. : x No., if any ;\\n12. FIR x : (x x x, if x)\"}", "seconds": 2.22, "error": null}
+{"id": "fir13", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 31\n2. (i) Act Sections 206\nGeneral Diary\n13. offence (s) u/s 420/406 registered", "seconds": 15.63, "error": null}
+{"id": "fir13", "task": "topz", "output": "{\"statutes\": \"420/406\"}", "seconds": 1.64, "error": null}
+{"id": "fir13", "task": "actz", "output": "{\"statutes\": \"10. x x of x x / x ;\\n11. x x/U.D. : x No., if any ;\\n12. FIR x : (x x x, if x)\"}", "seconds": 2.67, "error": null}
+{"id": "fir130", "task": "topcopy", "output": "1. P.S. -- Year 2020\nFIR No. 45\n", "seconds": 7.7, "error": null}
+{"id": "fir130", "task": "actcopy", "output": "13. offence (s) u/s 419/420/120B registered", "seconds": 3.37, "error": null}
+{"id": "fir130", "task": "action", "output": "{\"statutes\": \"419/420/120B TPC\"}", "seconds": 1.43, "error": null}
+{"id": "fir130", "task": "copy", "output": "1. P.S. -- Year 2020\nFIR No. 45\n13. offence (s) u/s 419/420/120B registered", "seconds": 16.6, "error": null}
+{"id": "fir130", "task": "topz", "output": "{\"statutes\": \"419/420/120B 1PC\"}", "seconds": 1.9, "error": null}
+{"id": "fir130", "task": "actz", "output": "{\"statutes\": \"419/420/120B IPC\"}", "seconds": 1.96, "error": null}
+{"id": "fir131", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 514\n2. (i) Act Sections 135\nGeneral Diary\n", "seconds": 7.55, "error": null}
+{"id": "fir131", "task": "actcopy", "output": "13. offence (s) u/s 135 registered", "seconds": 3.34, "error": null}
+{"id": "fir131", "task": "action", "output": "{\"statutes\": \"135(1)(a) of x Act 2003\"}", "seconds": 1.43, "error": null}
+{"id": "fir131", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 514\n13. offence (s) u/s 135 registered", "seconds": 16.55, "error": null}
+{"id": "fir131", "task": "topz", "output": "{\"statutes\": \"x x & x\"}", "seconds": 1.63, "error": null}
+{"id": "fir131", "task": "actz", "output": "{\"statutes\": \"135(a) of x Act 2003\"}", "seconds": 1.9, "error": null}
+{"id": "fir132", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 512\n2. (i) Act Sections 379\nGeneral Diary\n", "seconds": 7.06, "error": null}
+{"id": "fir132", "task": "actcopy", "output": "13. offence (s) u/s 379I registered", "seconds": 3.04, "error": null}
+{"id": "fir132", "task": "action", "output": "{\"statutes\": \"379 I.B.C\"}", "seconds": 1.24, "error": null}
+{"id": "fir132", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 512\n2. (i) Act Sections 379\nGeneral Diary\n13. offence (s) u/s 379 registered", "seconds": 17.17, "error": null}
+{"id": "fir132", "task": "topz", "output": "{\"statutes\": \"379\"}", "seconds": 1.63, "error": null}
+{"id": "fir132", "task": "actz", "output": "{\"statutes\": \"379 I.B.C\"}", "seconds": 1.78, "error": null}
+{"id": "fir133", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 52\n2. (i) Act Sections 323/498A/405/120B\nGeneral Diary\n", "seconds": 6.65, "error": null}
+{"id": "fir133", "task": "actcopy", "output": "13. offence (s) u/s 323/498A/406/120 registered", "seconds": 3.83, "error": null}
+{"id": "fir133", "task": "action", "output": "{\"statutes\": \"323/4984/406/120816\"}", "seconds": 1.57, "error": null}
+{"id": "fir133", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 52\n2. (i) Act Sections 323/498A/406/120B\nGeneral Diary\n13. offence (s) u/s 323/498A/406/120 registered", "seconds": 18.18, "error": null}
+{"id": "fir133", "task": "topz", "output": "{\"statutes\": \"323/498A/406/120B\"}", "seconds": 1.94, "error": null}
+{"id": "fir133", "task": "actz", "output": "{\"statutes\": \"323/4984/406/120816\"}", "seconds": 2.01, "error": null}
+{"id": "fir134", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 122\n", "seconds": 6.6, "error": null}
+{"id": "fir134", "task": "actcopy", "output": "13. offence (s) u/s 431/379/34 registered", "seconds": 3.56, "error": null}
+{"id": "fir134", "task": "action", "output": "{\"statutes\": \"431/379/34 IAE\"}", "seconds": 1.35, "error": null}
+{"id": "fir134", "task": "copy", "output": "FIR No. 182\n", "seconds": 15.3, "error": null}
+{"id": "fir134", "task": "topz", "output": "{\"statutes\": \"43113791\"}", "seconds": 1.72, "error": null}
+{"id": "fir134", "task": "actz", "output": "{\"statutes\": \"431/379/34 IPE\"}", "seconds": 1.93, "error": null}
+{"id": "fir135", "task": "topcopy", "output": "2. (i) Act Sections 498A\nGeneral Diary\n", "seconds": 5.14, "error": null}
+{"id": "fir135", "task": "actcopy", "output": "13. offence (s) u/s 498 registered", "seconds": 3.89, "error": null}
+{"id": "fir135", "task": "action", "output": "{\"statutes\": \"498A IPC\"}", "seconds": 1.18, "error": null}
+{"id": "fir135", "task": "copy", "output": "1. P.S. -- Year 2019\nFIR No. 523\n2. (i) Act Sections 498A\nGeneral Diary\n13. offence (s) u/s 498 registered", "seconds": 17.5, "error": null}
+{"id": "fir135", "task": "topz", "output": "{\"statutes\": \"498A\"}", "seconds": 1.61, "error": null}
+{"id": "fir135", "task": "actz", "output": "{\"statutes\": \"498A IPC\"}", "seconds": 1.71, "error": null}
+{"id": "fir136", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 538\n", "seconds": 6.03, "error": null}
+{"id": "fir136", "task": "actcopy", "output": "13. offence (s) u/s 420/120B/506 registered", "seconds": 3.54, "error": null}
+{"id": "fir136", "task": "action", "output": "{\"statutes\": \"420/120B/506\"}", "seconds": 1.37, "error": null}
+{"id": "fir136", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 538\n13. offence (s) u/s 420/120B/506 registered", "seconds": 15.33, "error": null}
+{"id": "fir136", "task": "topz", "output": "{\"statutes\": \"420/1203/556\"}", "seconds": 1.83, "error": null}
+{"id": "fir136", "task": "actz", "output": "{\"statutes\": \"420/120B/506\"}", "seconds": 1.92, "error": null}
+{"id": "fir137", "task": "topcopy", "output": "1. P.S. B.D.S. P.S. Airport Year 2017\nFIR No. 53\n", "seconds": 4.86, "error": null}
+{"id": "fir137", "task": "actcopy", "output": "13. offence (s) u/s 420/406/120B registered", "seconds": 3.7, "error": null}
+{"id": "fir137", "task": "action", "output": "{\"statutes\": \"420/406/120B PPC\"}", "seconds": 1.36, "error": null}
+{"id": "fir137", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 53\n13. offence (s) u/s 420/406/120B registered", "seconds": 18.95, "error": null}
+{"id": "fir137", "task": "topz", "output": "{\"statutes\": \"420/406/1206\"}", "seconds": 1.79, "error": null}
+{"id": "fir137", "task": "actz", "output": "{\"statutes\": \"420/406/120B IPC\"}", "seconds": 1.88, "error": null}
+{"id": "fir138", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 135\n2. (i) Act Sections 419/420/120B/34\nGeneral Diary\n", "seconds": 8.17, "error": null}
+{"id": "fir138", "task": "actcopy", "output": "13. offence (s) u/s 919/420/120 registered", "seconds": 4.22, "error": null}
+{"id": "fir138", "task": "action", "output": "{\"statutes\": \"919/420/120134\"}", "seconds": 1.48, "error": null}
+{"id": "fir138", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 135\n2. (i) Act Sections 919/820/208/39\nGeneral Diary\n13. offence (s) u/s 919/820/208/39 registered", "seconds": 16.37, "error": null}
+{"id": "fir138", "task": "topz", "output": "{\"statutes\": \"419/420/1208/34\"}", "seconds": 1.95, "error": null}
+{"id": "fir138", "task": "actz", "output": "{\"statutes\": \"419/420/1201334\"}", "seconds": 2.05, "error": null}
+{"id": "fir139", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 539\n2. (i) Act Sections 135\nGeneral Diary\n", "seconds": 7.81, "error": null}
+{"id": "fir139", "task": "actcopy", "output": "13. offence (s) u/s 135 registered", "seconds": 4.06, "error": null}
+{"id": "fir139", "task": "action", "output": "{\"statutes\": \"135(1)(a) x Act 2003, x on 2007.\"}", "seconds": 1.65, "error": null}
+{"id": "fir139", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 539\n13. offence (s) u/s 135 registered", "seconds": 19.49, "error": null}
+{"id": "fir139", "task": "topz", "output": "{\"statutes\": \"x x & x\"}", "seconds": 1.65, "error": null}
+{"id": "fir139", "task": "actz", "output": "{\"statutes\": \"135(1)(a) x Act 2003, x on 2007.\"}", "seconds": 2.19, "error": null}
+{"id": "fir14", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 46\n", "seconds": 6.92, "error": null}
+{"id": "fir14", "task": "actcopy", "output": "13. offence (s) u/s 20B registered", "seconds": 3.45, "error": null}
+{"id": "fir14", "task": "action", "output": "{\"statutes\": \"20(b)(ii)(c) x x\"}", "seconds": 1.46, "error": null}
+{"id": "fir14", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 46\n13. offence (s) u/s 20B registered", "seconds": 17.19, "error": null}
+{"id": "fir14", "task": "topz", "output": "{\"statutes\": \"x\"}", "seconds": 1.56, "error": null}
+{"id": "fir14", "task": "actz", "output": "{\"statutes\": \"20(b)(ii)(c) x Act\"}", "seconds": 1.87, "error": null}
+{"id": "fir140", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 519\n2. (i) Act Sections 372/323/427/448/505\nGeneral Diary\n", "seconds": 6.43, "error": null}
+{"id": "fir140", "task": "actcopy", "output": "13. offence (s) u/s 379/323/427/448/506 registered", "seconds": 3.49, "error": null}
+{"id": "fir140", "task": "action", "output": "{\"statutes\": \"379/323/427/448/506\"}", "seconds": 1.52, "error": null}
+{"id": "fir140", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 519\n2. (i) Act Sections 372/323/427/448/503\nGeneral Diary\n13. offence (s) u/s 379/329/427/448/506 registered", "seconds": 17.08, "error": null}
+{"id": "fir140", "task": "topz", "output": "{\"statutes\": \"372/323/427/448/505\"}", "seconds": 2.0, "error": null}
+{"id": "fir140", "task": "actz", "output": "{\"statutes\": \"379/323/427/448/506\"}", "seconds": 2.08, "error": null}
+{"id": "fir141", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 144\n2. (i) Act Sections 279/338\nGeneral Diary\n", "seconds": 7.47, "error": null}
+{"id": "fir141", "task": "actcopy", "output": "13. offence (s) u/s 279/338 registered", "seconds": 3.4, "error": null}
+{"id": "fir141", "task": "action", "output": "{\"statutes\": \"279/338 IPE\"}", "seconds": 1.28, "error": null}
+{"id": "fir141", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 144\n2. (i) Act Sections 279/338\nGeneral Diary\n13. offence (s) u/s 279/338 registered", "seconds": 18.89, "error": null}
+{"id": "fir141", "task": "topz", "output": "{\"statutes\": \"279/338\"}", "seconds": 1.65, "error": null}
+{"id": "fir141", "task": "actz", "output": "{\"statutes\": \"279/338 IPE\"}", "seconds": 1.8, "error": null}
+{"id": "fir142", "task": "topcopy", "output": "1. P.S. -- Year 2013\nFIR No. 11\n2. (i) Act Sections 420/406/323/379/506/39I\nGeneral Diary\n", "seconds": 7.16, "error": null}
+{"id": "fir142", "task": "actcopy", "output": "13. offence (s) u/s 420/406/323/379/506/39I registered", "seconds": 3.57, "error": null}
+{"id": "fir142", "task": "action", "output": "{\"statutes\": \"420/406/323/379/506/39 IOB\"}", "seconds": 1.63, "error": null}
+{"id": "fir142", "task": "copy", "output": "1. P.S. -- Year 2013\nFIR No. 11\n2. (i) Act Sections 200/400/323/373/506/39\nGeneral Diary\n13. offence (s) u/s 420/408/323/373/506/39I registered", "seconds": 15.43, "error": null}
+{"id": "fir142", "task": "topz", "output": "{\"statutes\": \"20/406/323/379/506/39 I.oe\"}", "seconds": 2.09, "error": null}
+{"id": "fir142", "task": "actz", "output": "{\"statutes\": \"420/406/323/379/506/34 I.B.E.\"}", "seconds": 2.22, "error": null}
+{"id": "fir143", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 28\n", "seconds": 5.82, "error": null}
+{"id": "fir143", "task": "actcopy", "output": "13. offence (s) u/s 279/338 registered", "seconds": 3.65, "error": null}
+{"id": "fir143", "task": "action", "output": "{\"statutes\": \"279/338 IPC\"}", "seconds": 1.26, "error": null}
+{"id": "fir143", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 28\n13. offence (s) u/s 279/338 registered", "seconds": 14.67, "error": null}
+{"id": "fir143", "task": "topz", "output": "{\"statutes\": \"279/338\"}", "seconds": 1.66, "error": null}
+{"id": "fir143", "task": "actz", "output": "{\"statutes\": \"279/338 TPC\"}", "seconds": 1.78, "error": null}
+{"id": "fir144", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 214\n2. (i) Act Sections 406/420/506\nGeneral Diary\n", "seconds": 5.8, "error": null}
+{"id": "fir144", "task": "actcopy", "output": "13. offence (s) u/s 406/420/506 registered", "seconds": 3.54, "error": null}
+{"id": "fir144", "task": "action", "output": "{\"statutes\": \"406/420/506\"}", "seconds": 1.35, "error": null}
+{"id": "fir144", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 814\n2. (i) Act Sections 906/420/509\nGeneral Diary\n13. offence (s) u/s 906/420/506 registered", "seconds": 16.49, "error": null}
+{"id": "fir144", "task": "topz", "output": "{\"statutes\": \"406/420/506\"}", "seconds": 1.8, "error": null}
+{"id": "fir144", "task": "actz", "output": "{\"statutes\": \"406/420/506\"}", "seconds": 1.88, "error": null}
+{"id": "fir145", "task": "topcopy", "output": "1. P.S. -- Year 2017\n", "seconds": 6.49, "error": null}
+{"id": "fir145", "task": "actcopy", "output": "13. offence (s) u/s 314/325/307 registered", "seconds": 3.56, "error": null}
+{"id": "fir145", "task": "action", "output": "{\"statutes\": \"3141/325/3077P.C\"}", "seconds": 1.38, "error": null}
+{"id": "fir145", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 26\n", "seconds": 15.23, "error": null}
+{"id": "fir145", "task": "topz", "output": "{\"statutes\": \"5.0.8\"}", "seconds": 1.6, "error": null}
+{"id": "fir145", "task": "actz", "output": "{\"statutes\": \"341/326/3077P.C\"}", "seconds": 1.89, "error": null}
+{"id": "fir15", "task": "topcopy", "output": "1. P.S. 1. Dist. 24 Pgs(N) Sub-Divn. B.DN PC P.S. Cyber Colne Year 2020\nFIR No. 44\n2. (i) Act Sections 406/419/420/120B\nGeneral Diary\n", "seconds": 7.78, "error": null}
+{"id": "fir15", "task": "actcopy", "output": "13. offence (s) u/s 406/419/420/120B registered", "seconds": 3.65, "error": null}
+{"id": "fir15", "task": "action", "output": "{\"statutes\": \"406/419/420/120B IPC\"}", "seconds": 1.47, "error": null}
+{"id": "fir15", "task": "copy", "output": "1. P.S. 1. Dist. 24 Pgs(N) Sub-Divn. B.D.N PC. P.S. Cyber Crime Year 2020\nFIR No. 44\n2. (i) Act Sections 406/419/420\nGeneral Diary\n13. offence (s) u/s 406/419/420/120B registered", "seconds": 17.26, "error": null}
+{"id": "fir15", "task": "topz", "output": "{\"statutes\": \"406/419/420/1203\"}", "seconds": 1.83, "error": null}
+{"id": "fir15", "task": "actz", "output": "{\"statutes\": \"406/419/420/120B 1PC\"}", "seconds": 1.97, "error": null}
+{"id": "fir16", "task": "topcopy", "output": "1. P.S. DON (N) Year 2017\nFIR No. 240\n2. (i) Act Sections 326\nGeneral Diary\n", "seconds": 6.83, "error": null}
+{"id": "fir16", "task": "actcopy", "output": "13. offence (s) u/s 326 registered", "seconds": 3.67, "error": null}
+{"id": "fir16", "task": "action", "output": "{\"statutes\": \"326/I.P.C\"}", "seconds": 1.22, "error": null}
+{"id": "fir16", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 240\n2. (i) Act Sections 326\nGeneral Diary\n13. offence (s) u/s 326/17 registered", "seconds": 19.32, "error": null}
+{"id": "fir16", "task": "topz", "output": "{\"statutes\": \"326\"}", "seconds": 1.6, "error": null}
+{"id": "fir16", "task": "actz", "output": "{\"statutes\": \"326/I.P.C\"}", "seconds": 1.79, "error": null}
+{"id": "fir17", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 137\n2. (i) Act Sections 498/306/34\nGeneral Diary\n", "seconds": 7.85, "error": null}
+{"id": "fir17", "task": "actcopy", "output": "13. offence (s) u/s 498A/306/34 registered", "seconds": 3.72, "error": null}
+{"id": "fir17", "task": "action", "output": "{\"statutes\": \"498A/306/34 CPC8.4DP Act\"}", "seconds": 1.51, "error": null}
+{"id": "fir17", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 137\n2. (i) Act Sections 498/306/34/49\nGeneral Diary\n13. offence (s) u/s 498/306/34 registered", "seconds": 19.67, "error": null}
+{"id": "fir17", "task": "topz", "output": "{\"statutes\": \"498A/306/34 and\"}", "seconds": 1.75, "error": null}
+{"id": "fir17", "task": "actz", "output": "{\"statutes\": \"498A/306/34 CPC&4DP Act\"}", "seconds": 1.96, "error": null}
+{"id": "fir18", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 201\n2. (i) Act Sections 98/406/420/467/468/471/208\nGeneral Diary\n", "seconds": 7.58, "error": null}
+{"id": "fir18", "task": "actcopy", "output": "13. offence (s) u/s 406/420/467/468/471/120 registered", "seconds": 3.68, "error": null}
+{"id": "fir18", "task": "action", "output": "{\"statutes\": \"406/420/467/468/471/12089PK\"}", "seconds": 1.7, "error": null}
+{"id": "fir18", "task": "copy", "output": "2. (i) Act Sections 98E/406/420/67/468/471/120B\nGeneral Diary\n13. offence (s) u/s 406/420/467/468/471/120B/98E registered", "seconds": 20.84, "error": null}
+{"id": "fir18", "task": "topz", "output": "{\"statutes\": \"406/420/667/468/471/1208\"}", "seconds": 2.12, "error": null}
+{"id": "fir18", "task": "actz", "output": "{\"statutes\": \"406/420/467/468/471/12089K\"}", "seconds": 2.25, "error": null}
+{"id": "fir19", "task": "topcopy", "output": "1. P.S. -- Year 2022\nFIR No. 16\n", "seconds": 6.15, "error": null}
+{"id": "fir19", "task": "actcopy", "output": "13. offence (s) u/s 188/249/270 registered", "seconds": 4.14, "error": null}
+{"id": "fir19", "task": "action", "output": "{\"statutes\": \"188/249/270\"}", "seconds": 1.29, "error": null}
+{"id": "fir19", "task": "copy", "output": "1. P.S. -- Year 2002\nFIR No. 1922\n2. (i) Act Sections 23/15\nGeneral Diary\n", "seconds": 9.47, "error": null}
+{"id": "fir19", "task": "topz", "output": "{\"statutes\": \"51 x x Act\"}", "seconds": 1.64, "error": null}
+{"id": "fir19", "task": "actz", "output": "{\"statutes\": \"188/249/270/071 Q02\"}", "seconds": 1.99, "error": null}
+{"id": "fir20", "task": "topcopy", "output": "FIR No. 502\n", "seconds": 6.39, "error": null}
+{"id": "fir20", "task": "actcopy", "output": "13. offence (s) u/s 341 registered", "seconds": 4.12, "error": null}
+{"id": "fir20", "task": "action", "output": "{\"statutes\": \"3411861506 IPE\"}", "seconds": 1.39, "error": null}
+{"id": "fir20", "task": "copy", "output": "", "seconds": 14.4, "error": null}
+{"id": "fir20", "task": "topz", "output": "{\"statutes\": \"95\"}", "seconds": 1.59, "error": null}
+{"id": "fir20", "task": "actz", "output": "{\"statutes\": \"3411861506 IPE\"}", "seconds": 1.93, "error": null}
+{"id": "fir21", "task": "topcopy", "output": "1. P.S. -- Year 2019\nFIR No. 510\n2. (i) Act Sections 420/406/408/409\nGeneral Diary\n", "seconds": 6.06, "error": null}
+{"id": "fir21", "task": "actcopy", "output": "13. offence (s) u/s 420/406/408/409 registered", "seconds": 3.69, "error": null}
+{"id": "fir21", "task": "action", "output": "{\"statutes\": \"420/406/408/409 IPC\"}", "seconds": 1.49, "error": null}
+{"id": "fir21", "task": "copy", "output": "1. P.S. -- Year 2019\nFIR No. 510\n", "seconds": 16.31, "error": null}
+{"id": "fir21", "task": "topz", "output": "{\"statutes\": \"420/406/408/409\"}", "seconds": 1.85, "error": null}
+{"id": "fir21", "task": "actz", "output": "{\"statutes\": \"420/406/408/409 IPC\"}", "seconds": 2.0, "error": null}
+{"id": "fir22", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 12\n2. (i) Act Sections 465/468/47\nGeneral Diary\n", "seconds": 7.99, "error": null}
+{"id": "fir22", "task": "actcopy", "output": "13. offence (s) u/s 465/468/471/13/14F registered", "seconds": 4.54, "error": null}
+{"id": "fir22", "task": "action", "output": "{\"statutes\": \"13/14 F.Act Q.12 P.P.Act\"}", "seconds": 1.45, "error": null}
+{"id": "fir22", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 12\n2. (i) Act Sections 465/363/97\nGeneral Diary\n13. offence (s) u/s 465/468/471 registered", "seconds": 19.5, "error": null}
+{"id": "fir22", "task": "topz", "output": "{\"statutes\": \"465/963/477\"}", "seconds": 1.79, "error": null}
+{"id": "fir22", "task": "actz", "output": "{\"statutes\": \"13/14 F.Act & 12.P.P.Act\"}", "seconds": 2.01, "error": null}
+{"id": "fir23", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 203\n2. (i) Act Sections 99/363/365\nGeneral Diary\n", "seconds": 7.88, "error": null}
+{"id": "fir23", "task": "actcopy", "output": "13. offence (s) u/s 363/365 registered", "seconds": 4.22, "error": null}
+{"id": "fir23", "task": "action", "output": "{\"statutes\": \"363/365\"}", "seconds": 1.22, "error": null}
+{"id": "fir23", "task": "copy", "output": "FIR No. 203\n2. (i) Act Sections 363/365\nGeneral Diary\n13. offence (s) u/s 363/365/910 registered", "seconds": 18.21, "error": null}
+{"id": "fir23", "task": "topz", "output": "{\"statutes\": \"363/365\"}", "seconds": 1.64, "error": null}
+{"id": "fir23", "task": "actz", "output": "{\"statutes\": \"363/365\"}", "seconds": 1.7, "error": null}
+{"id": "fir24", "task": "topcopy", "output": "1. P.S. 1. Dist. No. 24/71 Sub-Divn. Bdn. Pc. P.S. South Year 2017\nFIR No. 128\n2. (i) Act Sections 279/338\nGeneral Diary\n", "seconds": 7.53, "error": null}
+{"id": "fir24", "task": "actcopy", "output": "13. offence (s) u/s 279/338 registered", "seconds": 3.72, "error": null}
+{"id": "fir24", "task": "action", "output": "{\"statutes\": \"279/338 IPC\"}", "seconds": 1.31, "error": null}
+{"id": "fir24", "task": "copy", "output": "1. P.S. 1. District: 26/07/17 2. Sub-Div. Gdn. P.C. P.S. South Year 2017\nFIR No. 128\n13. offence (s) u/s 279/338 registered", "seconds": 17.56, "error": null}
+{"id": "fir24", "task": "topz", "output": "{\"statutes\": \"279/338\"}", "seconds": 1.68, "error": null}
+{"id": "fir24", "task": "actz", "output": "{\"statutes\": \"279/338 IPC\"}", "seconds": 1.83, "error": null}
+{"id": "fir25", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 205\n", "seconds": 7.09, "error": null}
+{"id": "fir25", "task": "actcopy", "output": "13. offence (s) u/s 279/338/337 registered", "seconds": 3.06, "error": null}
+{"id": "fir25", "task": "action", "output": "{\"statutes\": \"279/338/337 IPC\"}", "seconds": 1.38, "error": null}
+{"id": "fir25", "task": "copy", "output": "FIR No. 205\n2. (i) Act Sections 279/33/133\nGeneral Diary\n13. offence (s) u/s 279/338/337 registered", "seconds": 16.56, "error": null}
+{"id": "fir25", "task": "topz", "output": "{\"statutes\": \"279/337/338 IPC\"}", "seconds": 1.77, "error": null}
+{"id": "fir25", "task": "actz", "output": "{\"statutes\": \"279/338/337 IPC\"}", "seconds": 1.86, "error": null}
+{"id": "fir26", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 1880\n", "seconds": 6.47, "error": null}
+{"id": "fir26", "task": "actcopy", "output": "13. offence (s) u/s 379 registered", "seconds": 2.99, "error": null}
+{"id": "fir26", "task": "action", "output": "{\"statutes\": \"379 1PE\"}", "seconds": 1.22, "error": null}
+{"id": "fir26", "task": "copy", "output": "FIR No. 1880\n13. offence (s) u/s 379 registered", "seconds": 17.58, "error": null}
+{"id": "fir26", "task": "topz", "output": "{\"statutes\": \"379 IPE\"}", "seconds": 1.66, "error": null}
+{"id": "fir26", "task": "actz", "output": "{\"statutes\": \"379 1PE\"}", "seconds": 1.77, "error": null}
+{"id": "fir27", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 202\n2. (i) Act Sections 135\nGeneral Diary\n", "seconds": 6.8, "error": null}
+{"id": "fir27", "task": "actcopy", "output": "13. offence (s) u/s 135 registered", "seconds": 3.89, "error": null}
+{"id": "fir27", "task": "action", "output": "{\"statutes\": \"135(1)(5) x pet.\"}", "seconds": 1.32, "error": null}
+{"id": "fir27", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 202\n2. (i) Act Sections 135\nGeneral Diary\n13. offence (s) u/s 135 registered", "seconds": 22.79, "error": null}
+{"id": "fir27", "task": "topz", "output": "{\"statutes\": \"135(1)(8)\"}", "seconds": 1.63, "error": null}
+{"id": "fir27", "task": "actz", "output": "{\"statutes\": \"135(1)(5) x Act\"}", "seconds": 1.8, "error": null}
+{"id": "fir28", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 138\n2. (i) Act Sections 392\nGeneral Diary\n", "seconds": 6.94, "error": null}
+{"id": "fir28", "task": "actcopy", "output": "", "seconds": 3.63, "error": null}
+{"id": "fir28", "task": "action", "output": "{\"statutes\": \"392 I.P.C\"}", "seconds": 1.22, "error": null}
+{"id": "fir28", "task": "copy", "output": "FIR No. 138\n13. offence (s) u/s 392 registered", "seconds": 20.17, "error": null}
+{"id": "fir28", "task": "topz", "output": "{\"statutes\": \"392\"}", "seconds": 1.63, "error": null}
+{"id": "fir28", "task": "actz", "output": "{\"statutes\": \"392 IPC\"}", "seconds": 1.81, "error": null}
+{"id": "fir29", "task": "topcopy", "output": "FIR No. 51\n2. (i) Act Sections 419/420/120B\nGeneral Diary\n", "seconds": 7.13, "error": null}
+{"id": "fir29", "task": "actcopy", "output": "13. offence (s) u/s 420/120B registered", "seconds": 3.86, "error": null}
+{"id": "fir29", "task": "action", "output": "{\"statutes\": \"A19/420/1208 IPC\"}", "seconds": 1.36, "error": null}
+{"id": "fir29", "task": "copy", "output": "1. P.S. -- Year 1977\nFIR No. 51\n2. (i) Act Sections 420/120B\nGeneral Diary\n", "seconds": 17.48, "error": null}
+{"id": "fir29", "task": "topz", "output": "{\"statutes\": \"419/420/1208\"}", "seconds": 1.76, "error": null}
+{"id": "fir29", "task": "actz", "output": "{\"statutes\": \"A19/420/1208 IPC\"}", "seconds": 1.91, "error": null}
+{"id": "fir30", "task": "topcopy", "output": "1. P.S. 3043 1. Dist. 24 Bengaluru P.S. ADN Cyber Crime Year 2020\nFIR No. 47\n2. (i) Act Sections 419/420\nGeneral Diary\n", "seconds": 6.49, "error": null}
+{"id": "fir30", "task": "actcopy", "output": "", "seconds": 2.71, "error": null}
+{"id": "fir30", "task": "action", "output": "{\"statutes\": \"13. x x: x the x x x x of x (s) u/s...\"}", "seconds": 1.56, "error": null}
+{"id": "fir30", "task": "copy", "output": "2. (i) Act Sections 419/420/104\nGeneral Diary\n", "seconds": 13.86, "error": null}
+{"id": "fir30", "task": "topz", "output": "{\"statutes\": \"419/420/2020\"}", "seconds": 1.81, "error": null}
+{"id": "fir30", "task": "actz", "output": "{\"statutes\": \"13. x x: x the x x x x of x (s) u/s...\"}", "seconds": 2.14, "error": null}
+{"id": "fir31", "task": "topcopy", "output": "2. (i) Act Sections 41/116/391/328/352/386/448/427/379/506\nGeneral Diary\n", "seconds": 5.04, "error": null}
+{"id": "fir31", "task": "actcopy", "output": "13. offence (s) u/s 114/116/341/323/352/386/448/427/379/506 registered", "seconds": 3.96, "error": null}
+{"id": "fir31", "task": "action", "output": "{\"statutes\": \"114/116/341/323/352/386/448/427/379/506 and 120B IPE\"}", "seconds": 2.15, "error": null}
+{"id": "fir31", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 43\n13. offence (s) u/s 114/116/341/323/352/386/448/427/379/506 registered", "seconds": 16.09, "error": null}
+{"id": "fir31", "task": "topz", "output": "{\"statutes\": \"506 and 120B IPE\"}", "seconds": 1.71, "error": null}
+{"id": "fir31", "task": "actz", "output": "{\"statutes\": \"114/116/341/323/352/386/448\"}", "seconds": 2.15, "error": null}
+{"id": "fir32", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 113\n2. (i) Act Sections 379/427/34\nGeneral Diary\n", "seconds": 6.34, "error": null}
+{"id": "fir32", "task": "actcopy", "output": "13. offence (s) u/s 379/427/34 registered", "seconds": 3.47, "error": null}
+{"id": "fir32", "task": "action", "output": "{\"statutes\": \"379/427/34\"}", "seconds": 1.31, "error": null}
+{"id": "fir32", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 113\n2. (i) Act Sections 375/423/34\nGeneral Diary\n13. offence (s) u/s 379/427/34 registered", "seconds": 16.49, "error": null}
+{"id": "fir32", "task": "topz", "output": "{\"statutes\": \"x x & x\"}", "seconds": 1.68, "error": null}
+{"id": "fir32", "task": "actz", "output": "{\"statutes\": \"379/427/34\"}", "seconds": 1.88, "error": null}
+{"id": "fir33", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 504\n2. (i) Act Sections 18C/420/906/39\nGeneral Diary\n", "seconds": 6.51, "error": null}
+{"id": "fir33", "task": "actcopy", "output": "13. offence (s) u/s 920/906/34/18C registered", "seconds": 3.56, "error": null}
+{"id": "fir33", "task": "action", "output": "{\"statutes\": \"920/906/34 18C\"}", "seconds": 1.37, "error": null}
+{"id": "fir33", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 504\n2. (i) Act Sections 420/906/89\nGeneral Diary\n13. offence (s) u/s 920/906/89/18C registered", "seconds": 18.97, "error": null}
+{"id": "fir33", "task": "topz", "output": "{\"statutes\": \"420/906/39\"}", "seconds": 1.73, "error": null}
+{"id": "fir33", "task": "actz", "output": "{\"statutes\": \"920/906/34 18C\"}", "seconds": 1.91, "error": null}
+{"id": "fir34", "task": "topcopy", "output": "1. P.S. -- Year 2019\nFIR No. 508\n2. (i) Act Sections 498A/306/19C\nGeneral Diary\n", "seconds": 6.38, "error": null}
+{"id": "fir34", "task": "actcopy", "output": "13. offence (s) u/s 498A/306E registered", "seconds": 4.72, "error": null}
+{"id": "fir34", "task": "action", "output": "{\"statutes\": \"498A/306E.PC\"}", "seconds": 1.35, "error": null}
+{"id": "fir34", "task": "copy", "output": "FIR No. 508\n2. (i) Act Sections 98A/306/19C\nGeneral Diary\n13. offence (s) u/s 98A/306/19C registered", "seconds": 16.71, "error": null}
+{"id": "fir34", "task": "topz", "output": "{\"statutes\": \"498A/306 19C\"}", "seconds": 1.83, "error": null}
+{"id": "fir34", "task": "actz", "output": "{\"statutes\": \"498A/306T.9C\"}", "seconds": 1.93, "error": null}
+{"id": "fir35", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 47\n2. (i) Act Sections 451/323/324/327/380/506/120B/341\nGeneral Diary\n", "seconds": 6.81, "error": null}
+{"id": "fir35", "task": "actcopy", "output": "13. offence (s) u/s 451/323/324/327/380/506/120B/341 registered", "seconds": 3.72, "error": null}
+{"id": "fir35", "task": "action", "output": "{\"statutes\": \"451/323/324/327/380/506/1208/341PC\"}", "seconds": 1.82, "error": null}
+{"id": "fir35", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 4718\n13. offence (s) u/s 451/323/324/327/380/506/120B/341 registered", "seconds": 19.21, "error": null}
+{"id": "fir35", "task": "topz", "output": "{\"statutes\": \"451/323/324/327/380/506/1208/341BC\"}", "seconds": 2.27, "error": null}
+{"id": "fir35", "task": "actz", "output": "{\"statutes\": \"451/323/324/327/380/506/1208/341PC\"}", "seconds": 2.33, "error": null}
+{"id": "fir36", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 18\n2. (i) Act Sections 379\nGeneral Diary\n", "seconds": 7.48, "error": null}
+{"id": "fir36", "task": "actcopy", "output": "13. offence (s) u/s 379 registered", "seconds": 4.38, "error": null}
+{"id": "fir36", "task": "action", "output": "{\"statutes\": \"379\"}", "seconds": 1.16, "error": null}
+{"id": "fir36", "task": "copy", "output": "FIR No. 15\n13. offence (s) u/s 879/13 registered", "seconds": 19.04, "error": null}
+{"id": "fir36", "task": "topz", "output": "{\"statutes\": \"379\"}", "seconds": 1.59, "error": null}
+{"id": "fir36", "task": "actz", "output": "{\"statutes\": \"379\"}", "seconds": 1.73, "error": null}
+{"id": "fir37", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 20\n2. (i) Act Sections 14\nGeneral Diary\n", "seconds": 5.55, "error": null}
+{"id": "fir37", "task": "actcopy", "output": "13. offence (s) u/s 14 registered", "seconds": 3.11, "error": null}
+{"id": "fir37", "task": "action", "output": "{\"statutes\": \"14 x Act\"}", "seconds": 1.14, "error": null}
+{"id": "fir37", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 20\n2. (i) Act Sections 14\nGeneral Diary\n", "seconds": 12.8, "error": null}
+{"id": "fir37", "task": "topz", "output": "{\"statutes\": \"14 of x Act\"}", "seconds": 1.62, "error": null}
+{"id": "fir37", "task": "actz", "output": "{\"statutes\": \"14 x Act\"}", "seconds": 1.68, "error": null}
+{"id": "fir38", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 105\n2. (i) Act Sections 135/018E\nGeneral Diary\n", "seconds": 8.0, "error": null}
+{"id": "fir38", "task": "actcopy", "output": "13. offence (s) u/s 135 registered", "seconds": 4.45, "error": null}
+{"id": "fir38", "task": "action", "output": "{\"statutes\": \"135(1)(a) at x\"}", "seconds": 1.33, "error": null}
+{"id": "fir38", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 105\n2. (i) Act Sections 135\nGeneral Diary\n", "seconds": 18.36, "error": null}
+{"id": "fir38", "task": "topz", "output": "{\"statutes\": \"13501@E.Ac 2003\"}", "seconds": 1.88, "error": null}
+{"id": "fir38", "task": "actz", "output": "{\"statutes\": \"135(1)(a) at x\"}", "seconds": 1.9, "error": null}
+{"id": "fir39", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 532\n", "seconds": 7.18, "error": null}
+{"id": "fir39", "task": "actcopy", "output": "13. offence (s) u/s 147/923/427/504/506/344 registered", "seconds": 4.74, "error": null}
+{"id": "fir39", "task": "action", "output": "{\"statutes\": \"147/923/427/504/506/344\"}", "seconds": 1.64, "error": null}
+{"id": "fir39", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 532\n2. (i) Act Sections 14/22/27/15/58/34\nGeneral Diary\n13. offence (s) u/s 147/123/427/504/506/310/015 registered", "seconds": 17.88, "error": null}
+{"id": "fir39", "task": "topz", "output": "{\"statutes\": \"147/320/427/504/506/34\"}", "seconds": 1.99, "error": null}
+{"id": "fir39", "task": "actz", "output": "{\"statutes\": \"147/923/427/504/506/344\"}", "seconds": 2.09, "error": null}
+{"id": "fir40", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 520\n2. (i) Act Sections 498A/406/34\nGeneral Diary\n", "seconds": 6.99, "error": null}
+{"id": "fir40", "task": "actcopy", "output": "13. offence (s) u/s 498A/406/34 registered", "seconds": 3.78, "error": null}
+{"id": "fir40", "task": "action", "output": "{\"statutes\": \"498A/406/34\"}", "seconds": 1.36, "error": null}
+{"id": "fir40", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 520\n2. (i) Act Sections 498A/405/34\nGeneral Diary\n", "seconds": 20.33, "error": null}
+{"id": "fir40", "task": "topz", "output": "{\"statutes\": \"498A/406/34\"}", "seconds": 1.86, "error": null}
+{"id": "fir40", "task": "actz", "output": "{\"statutes\": \"498A/406/34\"}", "seconds": 1.9, "error": null}
+{"id": "fir41", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 2\n", "seconds": 7.88, "error": null}
+{"id": "fir41", "task": "actcopy", "output": "", "seconds": 4.04, "error": null}
+{"id": "fir41", "task": "action", "output": "{\"statutes\": \"279/328 IPE\"}", "seconds": 1.25, "error": null}
+{"id": "fir41", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 2\n2. (i) Act Sections 279/338\nGeneral Diary\n13. offence (s) u/s 279/328/180 registered", "seconds": 16.82, "error": null}
+{"id": "fir41", "task": "topz", "output": "{\"statutes\": \"279/338\"}", "seconds": 1.67, "error": null}
+{"id": "fir41", "task": "actz", "output": "{\"statutes\": \"279/328 IPE\"}", "seconds": 1.78, "error": null}
+{"id": "fir42", "task": "topcopy", "output": "1. P.S. -- Year 2021\nFIR No. 8\n2. (i) Act Sections 341/325/307/506/34\nGeneral Diary\n", "seconds": 8.34, "error": null}
+{"id": "fir42", "task": "actcopy", "output": "13. offence (s) u/s 341/325/307/506/34/25/27 registered", "seconds": 4.21, "error": null}
+{"id": "fir42", "task": "action", "output": "{\"statutes\": \"3A1/325/307/506/34 IPC\"}", "seconds": 1.61, "error": null}
+{"id": "fir42", "task": "copy", "output": "1. P.S. -- Year 2021\nFIR No. 8\n2. (i) Act Sections 341/325/322/506/34\nGeneral Diary\n", "seconds": 37.96, "error": null}
+{"id": "fir42", "task": "topz", "output": "{\"statutes\": \"341/325/307/506/34\"}", "seconds": 1.98, "error": null}
+{"id": "fir42", "task": "actz", "output": "{\"statutes\": \"3A11/325/307/506/34 1PC\"}", "seconds": 2.17, "error": null}
+{"id": "fir43", "task": "topcopy", "output": "FIR No. 512\n2. (i) Act Sections 498A/821/10/506/34\nGeneral Diary\n", "seconds": 6.52, "error": null}
+{"id": "fir43", "task": "actcopy", "output": "13. offence (s) u/s 498A/323/506/34 registered", "seconds": 3.66, "error": null}
+{"id": "fir43", "task": "action", "output": "{\"statutes\": \"498A/323/506/34 I.P.C.\"}", "seconds": 1.45, "error": null}
+{"id": "fir43", "task": "copy", "output": "1. P.S. -- Year 2019\nFIR No. 512\n2. (i) Act Sections 128A/820/157/34\nGeneral Diary\n13. offence (s) u/s 198A/323/506/34 registered", "seconds": 18.49, "error": null}
+{"id": "fir43", "task": "topz", "output": "{\"statutes\": \"498A/8218/506/34\"}", "seconds": 1.89, "error": null}
+{"id": "fir43", "task": "actz", "output": "{\"statutes\": \"498A/323/506/34 I.P.C.\"}", "seconds": 2.0, "error": null}
+{"id": "fir44", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 515\n", "seconds": 5.85, "error": null}
+{"id": "fir44", "task": "actcopy", "output": "13. offence (s) u/s 498/406/34 registered", "seconds": 3.67, "error": null}
+{"id": "fir44", "task": "action", "output": "{\"statutes\": \"498-A/406/34\"}", "seconds": 1.35, "error": null}
+{"id": "fir44", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 515\n", "seconds": 17.7, "error": null}
+{"id": "fir44", "task": "topz", "output": "{\"statutes\": \"\"}", "seconds": 1.53, "error": null}
+{"id": "fir44", "task": "actz", "output": "{\"statutes\": \"498-A/406/34\"}", "seconds": 1.99, "error": null}
+{"id": "fir45", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 117\n2. (i) Act Sections 498/323/505/34\nGeneral Diary\n", "seconds": 7.04, "error": null}
+{"id": "fir45", "task": "actcopy", "output": "13. offence (s) u/s 498A/323/506/34 registered", "seconds": 3.77, "error": null}
+{"id": "fir45", "task": "action", "output": "{\"statutes\": \"498A/323/506/34\"}", "seconds": 1.4, "error": null}
+{"id": "fir45", "task": "copy", "output": "", "seconds": 17.88, "error": null}
+{"id": "fir45", "task": "topz", "output": "{\"statutes\": \"4980/323/505/34\"}", "seconds": 1.91, "error": null}
+{"id": "fir45", "task": "actz", "output": "{\"statutes\": \"498A/323/506/34 IPC\"}", "seconds": 1.95, "error": null}
+{"id": "fir46", "task": "topcopy", "output": "2. (i) Act Sections 341/501/323/325/379/307/34\nGeneral Diary\n", "seconds": 5.73, "error": null}
+{"id": "fir46", "task": "actcopy", "output": "13. offence (s) u/s 341/506/323/325/379/307/134 registered", "seconds": 4.4, "error": null}
+{"id": "fir46", "task": "action", "output": "{\"statutes\": \"341/506/323/325/379/307\"}", "seconds": 1.61, "error": null}
+{"id": "fir46", "task": "copy", "output": "1. P.S. -- Year 2019\nFIR No. 518\n13. offence (s) u/s 341/506/323/325/379/307 registered", "seconds": 19.72, "error": null}
+{"id": "fir46", "task": "topz", "output": "{\"statutes\": \"341/501/323/325\"}", "seconds": 1.9, "error": null}
+{"id": "fir46", "task": "actz", "output": "{\"statutes\": \"341/506/323/325/379/307\"}", "seconds": 2.17, "error": null}
+{"id": "fir47", "task": "topcopy", "output": "2. (i) Act Sections 408A/406\nGeneral Diary\n", "seconds": 5.14, "error": null}
+{"id": "fir47", "task": "actcopy", "output": "13. offence (s) u/s 498/906 registered", "seconds": 3.4, "error": null}
+{"id": "fir47", "task": "action", "output": "{\"statutes\": \"4981/406 1.P.E and Y. D.P. Det.\"}", "seconds": 1.49, "error": null}
+{"id": "fir47", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 237\n2. (i) Act Sections 198A/406\nGeneral Diary\n13. offence (s) u/s 498A/406 registered", "seconds": 19.69, "error": null}
+{"id": "fir47", "task": "topz", "output": "{\"statutes\": \"408A/406\"}", "seconds": 1.68, "error": null}
+{"id": "fir47", "task": "actz", "output": "{\"statutes\": \"4981/406 1.P.E and Y. D.P. Det.\"}", "seconds": 2.02, "error": null}
+{"id": "fir48", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 536\n2. (i) Act Sections 21C/129\nGeneral Diary\n", "seconds": 7.39, "error": null}
+{"id": "fir48", "task": "actcopy", "output": "13. offence (s) u/s 29 registered", "seconds": 8.45, "error": null}
+{"id": "fir48", "task": "action", "output": "x", "seconds": 3.55, "error": null}
+{"id": "fir48", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 536\n13. offence (s) u/s 21/12/18/29 registered", "seconds": 38.01, "error": null}
+{"id": "fir48", "task": "topz", "output": "{\"statutes\": \"x x & x\"}", "seconds": 1.71, "error": null}
+{"id": "fir48", "task": "actz", "output": "{\"statutes\": \"13. x x: x the x x x x of x (s) u/s ...\"}", "seconds": 2.15, "error": null}
+{"id": "fir49", "task": "topcopy", "output": "1. P.S. -- Year 2077\nFIR No. 207\n2. (i) Act Sections 279/304\nGeneral Diary\n", "seconds": 7.87, "error": null}
+{"id": "fir49", "task": "actcopy", "output": "13. offence (s) u/s 279/304 registered", "seconds": 4.02, "error": null}
+{"id": "fir49", "task": "action", "output": "{\"statutes\": \"279/304\"}", "seconds": 1.21, "error": null}
+{"id": "fir49", "task": "copy", "output": "FIR No. 207\n13. offence (s) u/s 279/304 registered", "seconds": 19.61, "error": null}
+{"id": "fir49", "task": "topz", "output": "{\"statutes\": \"279/304\"}", "seconds": 1.69, "error": null}
+{"id": "fir49", "task": "actz", "output": "{\"statutes\": \"279/304\"}", "seconds": 1.73, "error": null}
+{"id": "fir50", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 239\n2. (i) Act Sections 369I\nGeneral Diary\n", "seconds": 7.53, "error": null}
+{"id": "fir50", "task": "actcopy", "output": "13. offence (s) u/s 368/365 registered", "seconds": 3.47, "error": null}
+{"id": "fir50", "task": "action", "output": "{\"statutes\": \"368/365 I.P.E.\"}", "seconds": 1.33, "error": null}
+{"id": "fir50", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 239\n2. (i) Act Sections 263/32\nGeneral Diary\n13. offence (s) u/s 262/365 registered", "seconds": 19.29, "error": null}
+{"id": "fir50", "task": "topz", "output": "{\"statutes\": \"266/26514\"}", "seconds": 1.83, "error": null}
+{"id": "fir50", "task": "actz", "output": "{\"statutes\": \"363/365 I.P.E.\"}", "seconds": 1.87, "error": null}
+{"id": "fir51", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 104\n2. (i) Act Sections 381\nGeneral Diary\n", "seconds": 6.28, "error": null}
+{"id": "fir51", "task": "actcopy", "output": "13. offence (s) u/s 381 registered", "seconds": 3.65, "error": null}
+{"id": "fir51", "task": "action", "output": "{\"statutes\": \"381\"}", "seconds": 1.1, "error": null}
+{"id": "fir51", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 104\n2. (i) Act Sections 81\nGeneral Diary\n13. offence (s) u/s 381 registered", "seconds": 17.9, "error": null}
+{"id": "fir51", "task": "topz", "output": "{\"statutes\": \"381\"}", "seconds": 1.57, "error": null}
+{"id": "fir51", "task": "actz", "output": "{\"statutes\": \"381 9.P.E\"}", "seconds": 1.75, "error": null}
+{"id": "fir52", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 245\n2. (i) Act Sections 186/332/353/506\nGeneral Diary\n", "seconds": 7.44, "error": null}
+{"id": "fir52", "task": "actcopy", "output": "13. offence (s) u/s 126/332/353/506 registered", "seconds": 4.24, "error": null}
+{"id": "fir52", "task": "action", "output": "{\"statutes\": \"126/332/353/506 LPC\"}", "seconds": 1.51, "error": null}
+{"id": "fir52", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 245\n2. (i) Act Sections 196/186/332/352/506\nGeneral Diary\n", "seconds": 20.76, "error": null}
+{"id": "fir52", "task": "topz", "output": "{\"statutes\": \"186/932/353/506\"}", "seconds": 1.92, "error": null}
+{"id": "fir52", "task": "actz", "output": "{\"statutes\": \"126/332/353/506 LPC\"}", "seconds": 2.11, "error": null}
+{"id": "fir53", "task": "topcopy", "output": "1. P.S. -- Year 2078\nFIR No. 44\n2. (i) Act Sections 379\nGeneral Diary\n", "seconds": 6.68, "error": null}
+{"id": "fir53", "task": "actcopy", "output": "13. offence (s) u/s 379 registered", "seconds": 2.94, "error": null}
+{"id": "fir53", "task": "action", "output": "{\"statutes\": \"379\"}", "seconds": 1.11, "error": null}
+{"id": "fir53", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 41\n2. (i) Act Sections 379\nGeneral Diary\n13. offence (s) u/s 379 registered", "seconds": 16.15, "error": null}
+{"id": "fir53", "task": "topz", "output": "{\"statutes\": \"379\"}", "seconds": 1.55, "error": null}
+{"id": "fir53", "task": "actz", "output": "{\"statutes\": \"372\"}", "seconds": 1.63, "error": null}
+{"id": "fir54", "task": "topcopy", "output": "1. P.S. 1. Dist. (No. 491) Sub-Divn. Bdm. PC. P.S. South Year 2017\nFIR No. 141\n2. (i) Act Sections 325/364/365/382/506\nGeneral Diary\n", "seconds": 7.79, "error": null}
+{"id": "fir54", "task": "actcopy", "output": "13. offence (s) u/s 325/364/365/382/506 registered", "seconds": 4.17, "error": null}
+{"id": "fir54", "task": "action", "output": "{\"statutes\": \"325/364/365/382/506\"}", "seconds": 1.54, "error": null}
+{"id": "fir54", "task": "copy", "output": "1. P.S. 1. Date (02/24/17) Sub-Div. Bdn P.C. Ps. South. Year 2017\nFIR No. 1441\n2. (i) Act Sections 325/364/365/382/506\nGeneral Diary\n13. offence (s) u/s 325/364/365/382/506 registered", "seconds": 18.29, "error": null}
+{"id": "fir54", "task": "topz", "output": "{\"statutes\": \"325/364/365/382/506\"}", "seconds": 2.0, "error": null}
+{"id": "fir54", "task": "actz", "output": "{\"statutes\": \"325/364/365/382/506\"}", "seconds": 2.12, "error": null}
+{"id": "fir55", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 101\n2. (i) Act Sections 406/420/467/34\nGeneral Diary\n", "seconds": 7.97, "error": null}
+{"id": "fir55", "task": "actcopy", "output": "13. offence (s) u/s 406 registered", "seconds": 2.76, "error": null}
+{"id": "fir55", "task": "action", "output": "{\"statutes\": \"406/\"}", "seconds": 1.14, "error": null}
+{"id": "fir55", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 101\n13. offence (s) u/s 406 registered", "seconds": 16.23, "error": null}
+{"id": "fir55", "task": "topz", "output": "{\"statutes\": \"406/420/467 x II/34 IPC\"}", "seconds": 1.92, "error": null}
+{"id": "fir55", "task": "actz", "output": "{\"statutes\": \"\"}", "seconds": 1.54, "error": null}
+{"id": "fir56", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 218\n2. (i) Act Sections 102\nGeneral Diary\n", "seconds": 6.6, "error": null}
+{"id": "fir56", "task": "actcopy", "output": "13. offence (s) u/s 281/120B registered", "seconds": 3.43, "error": null}
+{"id": "fir56", "task": "action", "output": "{\"statutes\": \"281/120B-1PC\"}", "seconds": 1.33, "error": null}
+{"id": "fir56", "task": "copy", "output": "13. offence (s) u/s 381/120B registered", "seconds": 18.53, "error": null}
+{"id": "fir56", "task": "topz", "output": "{\"statutes\": \"381/203\"}", "seconds": 1.74, "error": null}
+{"id": "fir56", "task": "actz", "output": "{\"statutes\": \"381/120B-1Pc\"}", "seconds": 1.96, "error": null}
+{"id": "fir57", "task": "topcopy", "output": "1. P.S. -- Year 2019\nFIR No. 500\n", "seconds": 5.98, "error": null}
+{"id": "fir57", "task": "actcopy", "output": "", "seconds": 4.13, "error": null}
+{"id": "fir57", "task": "action", "output": "{\"statutes\": \"420/406/506 I.P.C.\"}", "seconds": 1.39, "error": null}
+{"id": "fir57", "task": "copy", "output": "FIR No. 500\n13. offence (s) u/s 420/400/506 registered", "seconds": 17.16, "error": null}
+{"id": "fir57", "task": "topz", "output": "{\"statutes\": \"420/406\"}", "seconds": 1.64, "error": null}
+{"id": "fir57", "task": "actz", "output": "{\"statutes\": \"420|406|506 I.P.C.\"}", "seconds": 1.87, "error": null}
+{"id": "fir58", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 540\n2. (i) Act Sections 135\nGeneral Diary\n", "seconds": 8.13, "error": null}
+{"id": "fir58", "task": "actcopy", "output": "13. offence (s) u/s 135 registered", "seconds": 4.09, "error": null}
+{"id": "fir58", "task": "action", "output": "{\"statutes\": \"135(1)(e) x Act\"}", "seconds": 1.34, "error": null}
+{"id": "fir58", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 340\n13. offence (s) u/s 135 registered", "seconds": 17.53, "error": null}
+{"id": "fir58", "task": "topz", "output": "{\"statutes\": \"135(1)(2) x Act 2003\"}", "seconds": 1.93, "error": null}
+{"id": "fir58", "task": "actz", "output": "{\"statutes\": \"135(1)(e) x Act\"}", "seconds": 1.95, "error": null}
+{"id": "fir59", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 221\n2. (i) Act Sections 285/286/189\nGeneral Diary\n", "seconds": 7.53, "error": null}
+{"id": "fir59", "task": "actcopy", "output": "13. offence (s) u/s 285/286/188/24 registered", "seconds": 3.54, "error": null}
+{"id": "fir59", "task": "action", "output": "{\"statutes\": \"285/286/188 I.P.C. one\"}", "seconds": 1.55, "error": null}
+{"id": "fir59", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 221\n2. (i) Act Sections 285/286/182/183\nGeneral Diary\n13. offence (s) u/s 285/286/188/24 registered", "seconds": 19.58, "error": null}
+{"id": "fir59", "task": "topz", "output": "{\"statutes\": \"24 WB x x Act\"}", "seconds": 1.68, "error": null}
+{"id": "fir59", "task": "actz", "output": "{\"statutes\": \"285/286/788 I.P.C. and 24 W.B x x\"}", "seconds": 2.12, "error": null}
+{"id": "fir60", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 37144\n2. (i) Act Sections 341/325/34\nGeneral Diary\n", "seconds": 5.16, "error": null}
+{"id": "fir60", "task": "actcopy", "output": "13. offence (s) u/s 341/325/39 registered", "seconds": 3.56, "error": null}
+{"id": "fir60", "task": "action", "output": "{\"statutes\": \"341/325/39\"}", "seconds": 1.32, "error": null}
+{"id": "fir60", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 37114\n2. (i) Act Sections 341/325/39\nGeneral Diary\n13. offence (s) u/s 341/325/39 registered", "seconds": 17.81, "error": null}
+{"id": "fir60", "task": "topz", "output": "{\"statutes\": \"341/325/39\"}", "seconds": 1.78, "error": null}
+{"id": "fir60", "task": "actz", "output": "{\"statutes\": \"341/325/39\"}", "seconds": 1.88, "error": null}
+{"id": "fir61", "task": "topcopy", "output": "", "seconds": 6.43, "error": null}
+{"id": "fir61", "task": "actcopy", "output": "13. offence (s) u/s 342/34 registered", "seconds": 3.97, "error": null}
+{"id": "fir61", "task": "action", "output": "{\"statutes\": \"342/34.9.PC\"}", "seconds": 1.28, "error": null}
+{"id": "fir61", "task": "copy", "output": "1. P.S. -- Year 2019\nFIR No. 506\n2. (i) Act Sections 342/34\nGeneral Diary\n13. offence (s) u/s 342/34 registered", "seconds": 16.44, "error": null}
+{"id": "fir61", "task": "topz", "output": "{\"statutes\": \"342/34\"}", "seconds": 1.61, "error": null}
+{"id": "fir61", "task": "actz", "output": "{\"statutes\": \"342/34.9.0C\"}", "seconds": 1.81, "error": null}
+{"id": "fir62", "task": "topcopy", "output": "1. P.S. -- Year 2019\nFIR No. 507\n", "seconds": 5.27, "error": null}
+{"id": "fir62", "task": "actcopy", "output": "13. offence (s) u/s 302/201/19C registered", "seconds": 4.64, "error": null}
+{"id": "fir62", "task": "action", "output": "{\"statutes\": \"302/201\"}", "seconds": 1.26, "error": null}
+{"id": "fir62", "task": "copy", "output": "1. P.S. -- Year 2019\nFIR No. 507\n13. offence (s) u/s 302/11/12/19 registered", "seconds": 15.76, "error": null}
+{"id": "fir62", "task": "topz", "output": "{\"statutes\": \"302/201/195\"}", "seconds": 1.81, "error": null}
+{"id": "fir62", "task": "actz", "output": "{\"statutes\": \"302/201 2 Pc\"}", "seconds": 1.89, "error": null}
+{"id": "fir63", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 542\n", "seconds": 6.8, "error": null}
+{"id": "fir63", "task": "actcopy", "output": "13. offence (s) u/s 309 registered", "seconds": 3.67, "error": null}
+{"id": "fir63", "task": "action", "output": "{\"statutes\": \"309 IPC\"}", "seconds": 1.17, "error": null}
+{"id": "fir63", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 34218\n", "seconds": 16.34, "error": null}
+{"id": "fir63", "task": "topz", "output": "{\"statutes\": \"304 IPC\"}", "seconds": 1.61, "error": null}
+{"id": "fir63", "task": "actz", "output": "{\"statutes\": \"309 IPC\"}", "seconds": 1.71, "error": null}
+{"id": "fir64", "task": "topcopy", "output": "1. P.S. -- Year 2022\nFIR No. 10\n2. (i) Act Sections 338/195A/506\nGeneral Diary\n", "seconds": 6.44, "error": null}
+{"id": "fir64", "task": "actcopy", "output": "13. offence (s) u/s 341/279/338/195A/506I registered", "seconds": 4.0, "error": null}
+{"id": "fir64", "task": "action", "output": "{\"statutes\": \"341/279/338/195A/506\"}", "seconds": 1.62, "error": null}
+{"id": "fir64", "task": "copy", "output": "1. P.S. -- Year 2022\nFIR No. 22\n13. offence (s) u/s 341/279/338/195A/506 registered", "seconds": 17.29, "error": null}
+{"id": "fir64", "task": "topz", "output": "{\"statutes\": \"241/279/338/1954/506\"}", "seconds": 2.01, "error": null}
+{"id": "fir64", "task": "actz", "output": "{\"statutes\": \"341/279/338/195A/506\"}", "seconds": 2.19, "error": null}
+{"id": "fir65", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 509\n2. (i) Act Sections 363/365/34\nGeneral Diary\n", "seconds": 6.4, "error": null}
+{"id": "fir65", "task": "actcopy", "output": "13. offence (s) u/s 363/601 registered", "seconds": 3.65, "error": null}
+{"id": "fir65", "task": "action", "output": "{\"statutes\": \"363/601.84 IPC\"}", "seconds": 1.35, "error": null}
+{"id": "fir65", "task": "copy", "output": "FIR No. 509\n2. (i) Act Sections 363/365/34\nGeneral Diary\n", "seconds": 16.23, "error": null}
+{"id": "fir65", "task": "topz", "output": "{\"statutes\": \"363/365/34\"}", "seconds": 1.72, "error": null}
+{"id": "fir65", "task": "actz", "output": "{\"statutes\": \"363/365/84\"}", "seconds": 1.8, "error": null}
+{"id": "fir66", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 45\n2. (i) Act Sections 498A/324/307\nGeneral Diary\n", "seconds": 6.82, "error": null}
+{"id": "fir66", "task": "actcopy", "output": "13. offence (s) u/s 498A/324/307 registered", "seconds": 3.41, "error": null}
+{"id": "fir66", "task": "action", "output": "{\"statutes\": \"498A/324/307 IPE and 3/4 D.P. ACL\"}", "seconds": 1.64, "error": null}
+{"id": "fir66", "task": "copy", "output": "1. P.S. -- Year 2018\n2. (i) Act Sections 498A/324/307\nGeneral Diary\n13. offence (s) u/s 498A/324/307 registered", "seconds": 19.21, "error": null}
+{"id": "fir66", "task": "topz", "output": "{\"statutes\": \"498A/324/307 IPE\"}", "seconds": 1.86, "error": null}
+{"id": "fir66", "task": "actz", "output": "{\"statutes\": \"498A/324/307 IPe and 3/4 D.P. Acl\"}", "seconds": 2.19, "error": null}
+{"id": "fir67", "task": "topcopy", "output": "1. P.S. -- Year 2021\nFIR No. 64\n2. (i) Act Sections 419/420/120B\nGeneral Diary\n", "seconds": 7.03, "error": null}
+{"id": "fir67", "task": "actcopy", "output": "", "seconds": 3.72, "error": null}
+{"id": "fir67", "task": "action", "output": "{\"statutes\": \"13. x x: x the x x x x of x (s) u/s\"}", "seconds": 1.59, "error": null}
+{"id": "fir67", "task": "copy", "output": "1. P.S. -- Year 2021\nFIR No. 64\n2. (i) Act Sections 419/14/201/126B\nGeneral Diary\n", "seconds": 15.86, "error": null}
+{"id": "fir67", "task": "topz", "output": "{\"statutes\": \"120B·2PC\"}", "seconds": 1.65, "error": null}
+{"id": "fir67", "task": "actz", "output": "{\"statutes\": \"13. x x: x the x x x x of x (s) u/s...\"}", "seconds": 2.08, "error": null}
+{"id": "fir68", "task": "topcopy", "output": "1. P.S. 1. Dist. Divn. Bidhannagar P.S. Year 2020\nFIR No. 10\n2. (i) Act Sections 169/163/11/10/420/12/34/102\nGeneral Diary\n", "seconds": 7.9, "error": null}
+{"id": "fir68", "task": "actcopy", "output": "13. offence (s) u/s 468/469/471/419/420/120B registered", "seconds": 3.22, "error": null}
+{"id": "fir68", "task": "action", "output": "{\"statutes\": \"468/469/471/419/420/120B/\"}", "seconds": 1.67, "error": null}
+{"id": "fir68", "task": "copy", "output": "1. P.S. -- Year 2020\nFIR No. 10\n2. (i) Act Sections 168/434/11/19/20/29\nGeneral Diary\n13. offence (s) u/s 468/469/471/419/420 registered", "seconds": 16.62, "error": null}
+{"id": "fir68", "task": "topz", "output": "{\"statutes\": \"102\"}", "seconds": 1.61, "error": null}
+{"id": "fir68", "task": "actz", "output": "{\"statutes\": \"468/469/471/419/420/120B\"}", "seconds": 2.2, "error": null}
+{"id": "fir69", "task": "topcopy", "output": "FIR No. 520\n2. (i) Act Sections 879/358\nGeneral Diary\n", "seconds": 6.27, "error": null}
+{"id": "fir69", "task": "actcopy", "output": "13. offence (s) u/s 279/338/427 registered", "seconds": 4.5, "error": null}
+{"id": "fir69", "task": "action", "output": "{\"statutes\": \"279|338|427 D.P.C.\"}", "seconds": 1.38, "error": null}
+{"id": "fir69", "task": "copy", "output": "FIR No. 520\n2. (i) Act Sections 299/200/201\nGeneral Diary\n13. offence (s) u/s 279/338/427 registered", "seconds": 16.42, "error": null}
+{"id": "fir69", "task": "topz", "output": "{\"statutes\": \"27\"}", "seconds": 1.59, "error": null}
+{"id": "fir69", "task": "actz", "output": "{\"statutes\": \"279|338|427 IDP.c\"}", "seconds": 1.88, "error": null}
+{"id": "fir70", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 9\n2. (i) Act Sections 420/408\nGeneral Diary\n", "seconds": 7.0, "error": null}
+{"id": "fir70", "task": "actcopy", "output": "13. offence (s) u/s 420/406/120B registered", "seconds": 3.76, "error": null}
+{"id": "fir70", "task": "action", "output": "{\"statutes\": \"420/406/120B I.P.C.\"}", "seconds": 1.46, "error": null}
+{"id": "fir70", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 9\n2. (i) Act Sections 120/400\nGeneral Diary\n", "seconds": 18.09, "error": null}
+{"id": "fir70", "task": "topz", "output": "{\"statutes\": \"420/406\"}", "seconds": 1.7, "error": null}
+{"id": "fir70", "task": "actz", "output": "{\"statutes\": \"420|406|120B I.P.C.\"}", "seconds": 2.0, "error": null}
+{"id": "fir71", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 100\n", "seconds": 6.1, "error": null}
+{"id": "fir71", "task": "actcopy", "output": "13. offence (s) u/s 919/420/467/468/471/120B registered", "seconds": 4.45, "error": null}
+{"id": "fir71", "task": "action", "output": "{\"statutes\": \"919/420/467/468/471/120B\"}", "seconds": 1.68, "error": null}
+{"id": "fir71", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 100\n13. offence (s) u/s 419/420/467/468/471/120B registered", "seconds": 22.54, "error": null}
+{"id": "fir71", "task": "topz", "output": "{\"statutes\": \"419/420/467/469/471/1243\"}", "seconds": 2.11, "error": null}
+{"id": "fir71", "task": "actz", "output": "{\"statutes\": \"419/420/467/468/471/120B\"}", "seconds": 2.19, "error": null}
+{"id": "fir72", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 243\n2. (i) Act Sections 19C/16/12/25\nGeneral Diary\n", "seconds": 7.1, "error": null}
+{"id": "fir72", "task": "actcopy", "output": "", "seconds": 4.44, "error": null}
+{"id": "fir72", "task": "action", "output": "{\"statutes\": \"166/325/506/34 Loe and 28 x x x and x Act, 2000\"}", "seconds": 1.89, "error": null}
+{"id": "fir72", "task": "copy", "output": "FIR No. 243\n2. (i) Act Sections 185/16/11/25\nGeneral Diary\n13. offence (s) u/s 166/325/506/34/185 registered", "seconds": 18.03, "error": null}
+{"id": "fir72", "task": "topz", "output": "{\"statutes\": \"164/325/506/34\"}", "seconds": 1.88, "error": null}
+{"id": "fir72", "task": "actz", "output": "{\"statutes\": \"166/325/506/34 LRs and 28 x x x and x Act; 2000\"}", "seconds": 2.45, "error": null}
+{"id": "fir73", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 210\n", "seconds": 7.45, "error": null}
+{"id": "fir73", "task": "actcopy", "output": "13. offence (s) u/s 325/841 registered", "seconds": 3.48, "error": null}
+{"id": "fir73", "task": "action", "output": "{\"statutes\": \"325/325/8419c\"}", "seconds": 1.37, "error": null}
+{"id": "fir73", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 210\n2. (i) Act Sections 323/325\nGeneral Diary\n13. offence (s) u/s 328/325/941 registered", "seconds": 16.77, "error": null}
+{"id": "fir73", "task": "topz", "output": "{\"statutes\": \"323/325/34\"}", "seconds": 1.72, "error": null}
+{"id": "fir73", "task": "actz", "output": "{\"statutes\": \"325/325/841pc\"}", "seconds": 1.84, "error": null}
+{"id": "fir74", "task": "topcopy", "output": "1. P.S. 334 1. Dist. No. 24 Dys. Sub-Divn. P.S. Cyber Space Year 2021\nFIR No. 54\n2. (i) Act Sections 419\nGeneral Diary\n", "seconds": 6.5, "error": null}
+{"id": "fir74", "task": "actcopy", "output": "", "seconds": 4.75, "error": null}
+{"id": "fir74", "task": "action", "output": "{\"statutes\": \"419/1420/110B10C\"}", "seconds": 1.51, "error": null}
+{"id": "fir74", "task": "copy", "output": "1. P.S. Dist. No. 24 P.O. Sub-Div. Bindhmanagar P.S. Cyber Space Year 2021\nFIR No. 54\n", "seconds": 18.03, "error": null}
+{"id": "fir74", "task": "topz", "output": "{\"statutes\": \"IPC\"}", "seconds": 1.6, "error": null}
+{"id": "fir74", "task": "actz", "output": "{\"statutes\": \"41914201120B10C\"}", "seconds": 2.04, "error": null}
+{"id": "fir75", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 43\n2. (i) Act Sections 19/79/338/427\nGeneral Diary\n", "seconds": 5.71, "error": null}
+{"id": "fir75", "task": "actcopy", "output": "", "seconds": 3.44, "error": null}
+{"id": "fir75", "task": "action", "output": "{\"statutes\": \"279/335/427 IPC\"}", "seconds": 1.35, "error": null}
+{"id": "fir75", "task": "copy", "output": "1. P.S. -- Year 2018\n2. (i) Act Sections 279/338/447\nGeneral Diary\n", "seconds": 15.25, "error": null}
+{"id": "fir75", "task": "topz", "output": "{\"statutes\": \"279/338/427\"}", "seconds": 1.8, "error": null}
+{"id": "fir75", "task": "actz", "output": "{\"statutes\": \"279/335/427 IPC\"}", "seconds": 1.89, "error": null}
+{"id": "fir76", "task": "topcopy", "output": "2. (i) Act Sections 279/338/427\nGeneral Diary\n", "seconds": 5.41, "error": null}
+{"id": "fir76", "task": "actcopy", "output": "13. offence (s) u/s 279/338/427/14C registered", "seconds": 3.44, "error": null}
+{"id": "fir76", "task": "action", "output": "{\"statutes\": \"279/338/427 IPC\"}", "seconds": 1.39, "error": null}
+{"id": "fir76", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 41\n2. (i) Act Sections 279/338/127\nGeneral Diary\n", "seconds": 15.88, "error": null}
+{"id": "fir76", "task": "topz", "output": "{\"statutes\": \"279/338/427\"}", "seconds": 1.81, "error": null}
+{"id": "fir76", "task": "actz", "output": "{\"statutes\": \"279/338/427 IPC\"}", "seconds": 1.95, "error": null}
+{"id": "fir77", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 16\n", "seconds": 6.63, "error": null}
+{"id": "fir77", "task": "actcopy", "output": "13. offence (s) u/s 135 registered", "seconds": 3.8, "error": null}
+{"id": "fir77", "task": "action", "output": "{\"statutes\": \"135(1)(a)(b)(c)x Act 2003\"}", "seconds": 1.56, "error": null}
+{"id": "fir77", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 16\n13. offence (s) u/s 135 registered", "seconds": 17.7, "error": null}
+{"id": "fir77", "task": "topz", "output": "{\"statutes\": \"135(1)(c)(6)\"}", "seconds": 1.7, "error": null}
+{"id": "fir77", "task": "actz", "output": "{\"statutes\": \"135(1)(a)(b)(c)x Act 2003\"}", "seconds": 2.07, "error": null}
+{"id": "fir78", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 246\n", "seconds": 6.05, "error": null}
+{"id": "fir78", "task": "actcopy", "output": "13. offence (s) u/s 420/167/462/471/120 registered", "seconds": 3.8, "error": null}
+{"id": "fir78", "task": "action", "output": "{\"statutes\": \"420/A65/167/462/471/12007.Pc\"}", "seconds": 1.72, "error": null}
+{"id": "fir78", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 246\n2. (i) Act Sections 420/465/467/468/471\nGeneral Diary\n13. offence (s) u/s 420/465/467/471 registered", "seconds": 15.97, "error": null}
+{"id": "fir78", "task": "topz", "output": "{\"statutes\": \"420/465/467/468/471/1200\"}", "seconds": 2.09, "error": null}
+{"id": "fir78", "task": "actz", "output": "{\"statutes\": \"420/465/167/468/471/12087.Pc\"}", "seconds": 2.31, "error": null}
+{"id": "fir79", "task": "topcopy", "output": "2. (i) Act Sections 420/468/471/120B\nGeneral Diary\n", "seconds": 5.72, "error": null}
+{"id": "fir79", "task": "actcopy", "output": "13. offence (s) u/s 420/468/471/120B registered", "seconds": 3.21, "error": null}
+{"id": "fir79", "task": "action", "output": "{\"statutes\": \"420/468/471/1208 I8e\"}", "seconds": 1.5, "error": null}
+{"id": "fir79", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 33\n2. (i) Act Sections 420/468/471/120B\nGeneral Diary\n", "seconds": 15.8, "error": null}
+{"id": "fir79", "task": "topz", "output": "{\"statutes\": \"420/468/471/120B\"}", "seconds": 1.87, "error": null}
+{"id": "fir79", "task": "actz", "output": "{\"statutes\": \"10. x x of x x / x ;\\n11. x x/U.D. : x No., if any ;\\n12. FIR x : (x x x, if x)\"}", "seconds": 2.68, "error": null}
+{"id": "fir80", "task": "topcopy", "output": "1. P.S. -- Year 2021\nFIR No. 58\n2. (i) Act Sections 420/384/506/120B\nGeneral Diary\n", "seconds": 7.3, "error": null}
+{"id": "fir80", "task": "actcopy", "output": "13. offence (s) u/s 120/384/506/120B registered", "seconds": 3.86, "error": null}
+{"id": "fir80", "task": "action", "output": "{\"statutes\": \"120/384/506/120B.76\"}", "seconds": 1.55, "error": null}
+{"id": "fir80", "task": "copy", "output": "1. P.S. -- Year 2021\nFIR No. 58\n2. (i) Act Sections 420/384/506/120B\nGeneral Diary\n13. offence (s) u/s 420/384/506/120 registered", "seconds": 17.78, "error": null}
+{"id": "fir80", "task": "topz", "output": "{\"statutes\": \"420/381/506/1203\"}", "seconds": 1.91, "error": null}
+{"id": "fir80", "task": "actz", "output": "{\"statutes\": \"120/384/506/120316\"}", "seconds": 2.07, "error": null}
+{"id": "fir81", "task": "topcopy", "output": "1. P.S. -- Year 2022\nFIR No. 12\n2. (i) Act Sections 183/247/270/277\nGeneral Diary\n", "seconds": 6.89, "error": null}
+{"id": "fir81", "task": "actcopy", "output": "13. offence (s) u/s 188/269/270/271/51 registered", "seconds": 4.76, "error": null}
+{"id": "fir81", "task": "action", "output": "{\"statutes\": \"188/269/270/271/PC 3\"}", "seconds": 1.55, "error": null}
+{"id": "fir81", "task": "copy", "output": "1. P.S. -- Year 2022\nFIR No. 12\n13. offence (s) u/s 138/69/274/291/18/51 registered", "seconds": 19.54, "error": null}
+{"id": "fir81", "task": "topz", "output": "{\"statutes\": \"x x & x\"}", "seconds": 1.62, "error": null}
+{"id": "fir81", "task": "actz", "output": "{\"statutes\": \"188/269/270/271/PC.3\"}", "seconds": 2.02, "error": null}
+{"id": "fir82", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 40\n2. (i) Act Sections 342/374/507\nGeneral Diary\n", "seconds": 6.08, "error": null}
+{"id": "fir82", "task": "actcopy", "output": "", "seconds": 3.3, "error": null}
+{"id": "fir82", "task": "action", "output": "{\"statutes\": \"342/374/506.1PC\"}", "seconds": 1.47, "error": null}
+{"id": "fir82", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 40\n2. (i) Act Sections 342/374/506\nGeneral Diary\n", "seconds": 15.66, "error": null}
+{"id": "fir82", "task": "topz", "output": "{\"statutes\": \"342/374/506\"}", "seconds": 1.8, "error": null}
+{"id": "fir82", "task": "actz", "output": "{\"statutes\": \"342/374/506.1PC\"}", "seconds": 1.98, "error": null}
+{"id": "fir83", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 17\n2. (i) Act Sections 20/406/34\nGeneral Diary\n", "seconds": 6.46, "error": null}
+{"id": "fir83", "task": "actcopy", "output": "13. offence (s) u/s 420/406/341 registered", "seconds": 3.39, "error": null}
+{"id": "fir83", "task": "action", "output": "{\"statutes\": \"420/406/341PC\"}", "seconds": 1.34, "error": null}
+{"id": "fir83", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 17\n13. offence (s) u/s 420/406/34 registered", "seconds": 17.1, "error": null}
+{"id": "fir83", "task": "topz", "output": "{\"statutes\": \"4.20/406/34 IPC\"}", "seconds": 1.77, "error": null}
+{"id": "fir83", "task": "actz", "output": "{\"statutes\": \"420/406/341PC\"}", "seconds": 1.81, "error": null}
+{"id": "fir84", "task": "topcopy", "output": "1. P.S. -- Year 2019\nFIR No. 504\n2. (i) Act Sections 341/325/506/314\nGeneral Diary\n", "seconds": 6.78, "error": null}
+{"id": "fir84", "task": "actcopy", "output": "13. offence (s) u/s 341/325/506/34 registered", "seconds": 4.1, "error": null}
+{"id": "fir84", "task": "action", "output": "{\"statutes\": \"341/325/506/34 I.P.C\"}", "seconds": 1.49, "error": null}
+{"id": "fir84", "task": "copy", "output": "2. (i) Act Sections 341/325/506/314\nGeneral Diary\n13. offence (s) u/s 341/325/506/314 registered", "seconds": 14.78, "error": null}
+{"id": "fir84", "task": "topz", "output": "{\"statutes\": \"341/325/506/314\"}", "seconds": 1.89, "error": null}
+{"id": "fir84", "task": "actz", "output": "{\"statutes\": \"341/325/506/34 I.P.C\"}", "seconds": 2.05, "error": null}
+{"id": "fir85", "task": "topcopy", "output": "1. P.S. -- Year 2021\nFIR No. 57\n2. (i) Act Sections 419/120B\nGeneral Diary\n", "seconds": 7.26, "error": null}
+{"id": "fir85", "task": "actcopy", "output": "13. offence (s) u/s 419/142/120B registered", "seconds": 3.3, "error": null}
+{"id": "fir85", "task": "action", "output": "{\"statutes\": \"419/420/120B\"}", "seconds": 1.31, "error": null}
+{"id": "fir85", "task": "copy", "output": "1. P.S. -- Year 2021\nFIR No. 57\n2. (i) Act Sections 120/120B\nGeneral Diary\n13. offence (s) u/s 120/120B registered", "seconds": 17.29, "error": null}
+{"id": "fir85", "task": "topz", "output": "{\"statutes\": \"TPC\"}", "seconds": 1.53, "error": null}
+{"id": "fir85", "task": "actz", "output": "{\"statutes\": \"419/120/120B\"}", "seconds": 1.83, "error": null}
+{"id": "fir86", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 226\n2. (i) Act Sections 143/145/283/196\nGeneral Diary\n", "seconds": 8.46, "error": null}
+{"id": "fir86", "task": "actcopy", "output": "13. offence (s) u/s 43/145/283 registered", "seconds": 3.26, "error": null}
+{"id": "fir86", "task": "action", "output": "{\"statutes\": \"43/145/283 I.P.C\"}", "seconds": 1.41, "error": null}
+{"id": "fir86", "task": "copy", "output": "1. P.S. -- Year 1971\nFIR No. 226\n2. (i) Act Sections 113/145/283\nGeneral Diary\n13. offence (s) u/s 13/11/15/283 registered", "seconds": 18.26, "error": null}
+{"id": "fir86", "task": "topz", "output": "{\"statutes\": \"x x & x\"}", "seconds": 1.68, "error": null}
+{"id": "fir86", "task": "actz", "output": "{\"statutes\": \"13. x x: x the x x x x of x (s) u/s 43/145/283 I.P.C\"}", "seconds": 2.43, "error": null}
+{"id": "fir87", "task": "topcopy", "output": "1. P.S. -- Year 2022\nFIR No. 12\n", "seconds": 5.31, "error": null}
+{"id": "fir87", "task": "actcopy", "output": "", "seconds": 4.08, "error": null}
+{"id": "fir87", "task": "action", "output": "{\"statutes\": \"188/269/271\"}", "seconds": 1.31, "error": null}
+{"id": "fir87", "task": "copy", "output": "1. P.S. -- Year 2022\nFIR No. 12\n13. offence (s) u/s 183/271/11 registered", "seconds": 15.24, "error": null}
+{"id": "fir87", "task": "topz", "output": "{\"statutes\": \"Sec 51 x x at-2005\"}", "seconds": 1.76, "error": null}
+{"id": "fir87", "task": "actz", "output": "{\"statutes\": \"188/269/270/271\"}", "seconds": 1.9, "error": null}
+{"id": "fir88", "task": "topcopy", "output": "", "seconds": 5.61, "error": null}
+{"id": "fir88", "task": "actcopy", "output": "13. offence (s) u/s 420/406 registered", "seconds": 3.87, "error": null}
+{"id": "fir88", "task": "action", "output": "{\"statutes\": \"420/406 IPC\"}", "seconds": 1.28, "error": null}
+{"id": "fir88", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 544\n13. offence (s) u/s 480/406/11 registered", "seconds": 15.96, "error": null}
+{"id": "fir88", "task": "topz", "output": "{\"statutes\": \"420/406\"}", "seconds": 1.68, "error": null}
+{"id": "fir88", "task": "actz", "output": "{\"statutes\": \"420/406 IPC\"}", "seconds": 1.84, "error": null}
+{"id": "fir89", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 23117\n2. (i) Act Sections 420/406\nGeneral Diary\n", "seconds": 7.22, "error": null}
+{"id": "fir89", "task": "actcopy", "output": "13. offence (s) u/s 420/406/11 registered", "seconds": 3.14, "error": null}
+{"id": "fir89", "task": "action", "output": "{\"statutes\": \"420/406 11:00\"}", "seconds": 1.34, "error": null}
+{"id": "fir89", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 23111\n2. (i) Act Sections 420/496\nGeneral Diary\n13. offence (s) u/s 420/496/122 registered", "seconds": 16.85, "error": null}
+{"id": "fir89", "task": "topz", "output": "{\"statutes\": \"42.0/44.06\"}", "seconds": 1.71, "error": null}
+{"id": "fir89", "task": "actz", "output": "{\"statutes\": \"420/406 122\"}", "seconds": 1.85, "error": null}
+{"id": "fir90", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 106\n", "seconds": 6.61, "error": null}
+{"id": "fir90", "task": "actcopy", "output": "13. offence (s) u/s 279/338/427 registered", "seconds": 3.72, "error": null}
+{"id": "fir90", "task": "action", "output": "{\"statutes\": \"279/338/427\"}", "seconds": 1.37, "error": null}
+{"id": "fir90", "task": "copy", "output": "13. offence (s) u/s 279/338/427 registered", "seconds": 13.42, "error": null}
+{"id": "fir90", "task": "topz", "output": "{\"statutes\": \"279/338/42710c\"}", "seconds": 1.88, "error": null}
+{"id": "fir90", "task": "actz", "output": "{\"statutes\": \"279/338/427 PC\"}", "seconds": 1.91, "error": null}
+{"id": "fir91", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 23\n2. (i) Act Sections 279/337/338/427\nGeneral Diary\n", "seconds": 5.94, "error": null}
+{"id": "fir91", "task": "actcopy", "output": "13. offence (s) u/s 279/337/538/927 registered", "seconds": 3.5, "error": null}
+{"id": "fir91", "task": "action", "output": "{\"statutes\": \"279/337/538/927\"}", "seconds": 1.44, "error": null}
+{"id": "fir91", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 23\n2. (i) Act Sections 279/337/338/487\nGeneral Diary\n13. offence (s) u/s 279/337/538/927 registered", "seconds": 15.18, "error": null}
+{"id": "fir91", "task": "topz", "output": "{\"statutes\": \"279/337/338/427\"}", "seconds": 1.84, "error": null}
+{"id": "fir91", "task": "actz", "output": "{\"statutes\": \"10. x x of x x / x ;\\n11. x x/U.D. : x No., if any ;\\n12. FIR x : (x x x, if x)\"}", "seconds": 2.77, "error": null}
+{"id": "fir92", "task": "topcopy", "output": "1. P.S. BDN(S) Year 2017\nFIR No. 119\n", "seconds": 7.52, "error": null}
+{"id": "fir92", "task": "actcopy", "output": "13. offence (s) u/s 504/406/379/408/384/385/386/387/506/120B/94 registered", "seconds": 4.49, "error": null}
+{"id": "fir92", "task": "action", "output": "{\"statutes\": \"504/406/379/408/384\"}", "seconds": 1.57, "error": null}
+{"id": "fir92", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 119\n13. offence (s) u/s 504/406/379/408/384/385/386/387/506/120B/34 registered", "seconds": 21.02, "error": null}
+{"id": "fir92", "task": "topz", "output": "{\"statutes\": \"386/387/506/120B/34 IPC\"}", "seconds": 2.03, "error": null}
+{"id": "fir92", "task": "actz", "output": "{\"statutes\": \"504/406/379/408/384\"}", "seconds": 2.09, "error": null}
+{"id": "fir93", "task": "topcopy", "output": "1. P.S. -- Year 2019\nFIR No. 511\n2. (i) Act Sections 420/406/384/120\nGeneral Diary\n", "seconds": 5.69, "error": null}
+{"id": "fir93", "task": "actcopy", "output": "13. offence (s) u/s 420/406/384/120B/19C registered", "seconds": 5.49, "error": null}
+{"id": "fir93", "task": "action", "output": "{\"statutes\": \"420/406/384/1208 19C\"}", "seconds": 1.57, "error": null}
+{"id": "fir93", "task": "copy", "output": "1. P.S. -- Year 2019\nFIR No. 511\n2. (i) Act Sections 185/20/406/384/120\nGeneral Diary\n13. offence (s) u/s 420/406/384/120/185 registered", "seconds": 19.0, "error": null}
+{"id": "fir93", "task": "topz", "output": "{\"statutes\": \"420/406/384/12031PC\"}", "seconds": 1.89, "error": null}
+{"id": "fir93", "task": "actz", "output": "{\"statutes\": \"420/406/384/1208 19C\"}", "seconds": 2.04, "error": null}
+{"id": "fir94", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 32\n2. (i) Act Sections 323/324/325/319/441/379/506\nGeneral Diary\n", "seconds": 7.77, "error": null}
+{"id": "fir94", "task": "actcopy", "output": "13. offence (s) u/s 323/324/325/319/441/379 registered", "seconds": 4.22, "error": null}
+{"id": "fir94", "task": "action", "output": "{\"statutes\": \"323/324/325/319/441/379/\"}", "seconds": 1.63, "error": null}
+{"id": "fir94", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 32\n2. (i) Act Sections 323/324/325/319/441/379/506\nGeneral Diary\n13. offence (s) u/s 323/324/325/319/441/379/506 registered", "seconds": 20.9, "error": null}
+{"id": "fir94", "task": "topz", "output": "{\"statutes\": \"506\"}", "seconds": 1.66, "error": null}
+{"id": "fir94", "task": "actz", "output": "{\"statutes\": \"323/324/325/319/441/379/\"}", "seconds": 2.22, "error": null}
+{"id": "fir95", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 111\n2. (i) Act Sections 279/338\nGeneral Diary\n", "seconds": 7.73, "error": null}
+{"id": "fir95", "task": "actcopy", "output": "", "seconds": 3.33, "error": null}
+{"id": "fir95", "task": "action", "output": "{\"statutes\": \"279/338 IPG\"}", "seconds": 1.26, "error": null}
+{"id": "fir95", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 111\n", "seconds": 15.85, "error": null}
+{"id": "fir95", "task": "topz", "output": "{\"statutes\": \"279/338 IPC\"}", "seconds": 1.69, "error": null}
+{"id": "fir95", "task": "actz", "output": "{\"statutes\": \"279/338 IPG\"}", "seconds": 1.75, "error": null}
+{"id": "fir96", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 534\n", "seconds": 7.0, "error": null}
+{"id": "fir96", "task": "actcopy", "output": "13. offence (s) u/s 341/323/506 registered", "seconds": 3.32, "error": null}
+{"id": "fir96", "task": "action", "output": "{\"statutes\": \"341/323/506 IPC...\"}", "seconds": 1.41, "error": null}
+{"id": "fir96", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 534\n13. offence (s) u/s 341/323/506 registered", "seconds": 16.8, "error": null}
+{"id": "fir96", "task": "topz", "output": "{\"statutes\": \"341/323/506\"}", "seconds": 1.82, "error": null}
+{"id": "fir96", "task": "actz", "output": "{\"statutes\": \"341/323/506 IPc...\"}", "seconds": 1.97, "error": null}
+{"id": "fir97", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 543\n", "seconds": 6.19, "error": null}
+{"id": "fir97", "task": "actcopy", "output": "13. offence (s) u/s 420/406 registered", "seconds": 3.62, "error": null}
+{"id": "fir97", "task": "action", "output": "{\"statutes\": \"420/406\"}", "seconds": 1.23, "error": null}
+{"id": "fir97", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 643\n13. offence (s) u/s 420/406 registered", "seconds": 17.32, "error": null}
+{"id": "fir97", "task": "topz", "output": "{\"statutes\": \"420/406\"}", "seconds": 1.65, "error": null}
+{"id": "fir97", "task": "actz", "output": "{\"statutes\": \"420/406\"}", "seconds": 1.72, "error": null}
+{"id": "fir98", "task": "topcopy", "output": "1. P.S. -- Year 2018\nFIR No. 36\n2. (i) Act Sections 341/324/307/120B/34\nGeneral Diary\n", "seconds": 6.64, "error": null}
+{"id": "fir98", "task": "actcopy", "output": "13. offence (s) u/s 341/324/307/120B registered", "seconds": 3.54, "error": null}
+{"id": "fir98", "task": "action", "output": "{\"statutes\": \"341/324/307/1208/341PC\"}", "seconds": 1.59, "error": null}
+{"id": "fir98", "task": "copy", "output": "1. P.S. -- Year 2018\nFIR No. 36\n2. (i) Act Sections 341/324/307/120B/24\nGeneral Diary\n", "seconds": 17.61, "error": null}
+{"id": "fir98", "task": "topz", "output": "{\"statutes\": \"341/324/307/120B/34\"}", "seconds": 2.01, "error": null}
+{"id": "fir98", "task": "actz", "output": "{\"statutes\": \"341/324/307/120B/341PC\"}", "seconds": 2.11, "error": null}
+{"id": "fir99", "task": "topcopy", "output": "1. P.S. -- Year 2017\nFIR No. 242\n2. (i) Act Sections 199C\nGeneral Diary\n", "seconds": 6.95, "error": null}
+{"id": "fir99", "task": "actcopy", "output": "13. offence (s) u/s 143/186/188/323/325/353/307/427/506/120 registered", "seconds": 5.58, "error": null}
+{"id": "fir99", "task": "action", "output": "{\"statutes\": \"427/506/120G I.P.C., And Sec.-819110.G.M.O.P.D.Act-1972, x-3 P.D.P.P Act.\"}", "seconds": 2.16, "error": null}
+{"id": "fir99", "task": "copy", "output": "1. P.S. -- Year 2017\nFIR No. 248\n2. (i) Act Sections 143/186/188/232/355/359/429/508\nGeneral Diary\n13. offence (s) u/s 143/186/188/232/355/359/429/508 registered", "seconds": 20.06, "error": null}
+{"id": "fir99", "task": "topz", "output": "{\"statutes\": \"8.9\"}", "seconds": 1.56, "error": null}
+{"id": "fir99", "task": "actz", "output": "{\"statutes\": \"427/506/1200 I.P.C\"}", "seconds": 1.95, "error": null}

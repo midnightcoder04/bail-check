@@ -1,0 +1,429 @@
+{
+ "34": {
+  "meaning": "Several people acting together with a shared plan. Each is treated as having done the act.",
+  "punishment": "Same as the main offence",
+  "bail": "depends",
+  "arrest": null,
+  "new": "3(5)"
+ },
+ "114": {
+  "meaning": "Being present and helping when the offence happens",
+  "punishment": "Same as the main offence",
+  "bail": "depends",
+  "arrest": null,
+  "new": "54"
+ },
+ "120B": {
+  "meaning": "Planning a crime together with others",
+  "punishment": "Depends on the crime planned",
+  "bail": "depends",
+  "arrest": null,
+  "new": "61(2)"
+ },
+ "143": {
+  "meaning": "Being part of an unlawful gathering",
+  "punishment": "6 months, or fine, or both",
+  "bail": "bailable",
+  "arrest": true,
+  "new": "189(2)"
+ },
+ "147": {
+  "meaning": "Rioting",
+  "punishment": "2 years, or fine, or both",
+  "bail": "bailable",
+  "arrest": true,
+  "new": "191(2)"
+ },
+ "148": {
+  "meaning": "Rioting with a deadly weapon",
+  "punishment": "3 years, or fine, or both",
+  "bail": "bailable",
+  "arrest": true,
+  "new": "191(3)"
+ },
+ "149": {
+  "meaning": "Everyone in an unlawful gathering is responsible for what it does",
+  "punishment": "Same as the main offence",
+  "bail": "depends",
+  "arrest": null,
+  "new": "190"
+ },
+ "186": {
+  "meaning": "Getting in the way of a public servant at work",
+  "punishment": "3 months, or fine, or both",
+  "bail": "bailable",
+  "arrest": false,
+  "new": "221"
+ },
+ "188": {
+  "meaning": "Disobeying an official order",
+  "punishment": "6 months, or fine, or both",
+  "bail": "bailable",
+  "arrest": true,
+  "new": "223"
+ },
+ "201": {
+  "meaning": "Hiding evidence of a crime",
+  "punishment": "7 years and fine, for the most serious crimes",
+  "bail": "bailable",
+  "arrest": false,
+  "new": "238"
+ },
+ "269": {
+  "meaning": "Carelessly risking the spread of a dangerous disease",
+  "punishment": "6 months, or fine, or both",
+  "bail": "bailable",
+  "arrest": true,
+  "new": "271"
+ },
+ "270": {
+  "meaning": "Deliberately risking the spread of a dangerous disease",
+  "punishment": "2 years, or fine, or both",
+  "bail": "bailable",
+  "arrest": true,
+  "new": "272"
+ },
+ "271": {
+  "meaning": "Breaking a quarantine rule",
+  "punishment": "6 months, or fine, or both",
+  "bail": "bailable",
+  "arrest": false,
+  "new": "273"
+ },
+ "279": {
+  "meaning": "Rash or careless driving on a public road",
+  "punishment": "6 months, or fine, or both",
+  "bail": "bailable",
+  "arrest": true,
+  "new": "281"
+ },
+ "290": {
+  "meaning": "Public nuisance",
+  "punishment": "Fine",
+  "bail": "bailable",
+  "arrest": false,
+  "new": "292"
+ },
+ "302": {
+  "meaning": "Murder",
+  "punishment": "Death or life imprisonment, and fine",
+  "bail": "non-bailable",
+  "arrest": true,
+  "new": "103(1)"
+ },
+ "304A": {
+  "meaning": "Causing a death by carelessness",
+  "punishment": "2 years, or fine, or both",
+  "bail": "bailable",
+  "arrest": true,
+  "new": "106(1)"
+ },
+ "307": {
+  "meaning": "Attempt to murder",
+  "punishment": "Life imprisonment if someone is hurt, otherwise 10 years and fine",
+  "bail": "non-bailable",
+  "arrest": true,
+  "new": "109"
+ },
+ "323": {
+  "meaning": "Hurting someone on purpose",
+  "punishment": "1 year, or fine, or both",
+  "bail": "bailable",
+  "arrest": false,
+  "new": "115(2)"
+ },
+ "324": {
+  "meaning": "Hurting someone with a dangerous weapon",
+  "punishment": "3 years, or fine, or both",
+  "bail": "depends",
+  "arrest": true,
+  "new": "118(1)"
+ },
+ "325": {
+  "meaning": "Causing a serious injury on purpose",
+  "punishment": "7 years and fine",
+  "bail": "bailable",
+  "arrest": true,
+  "new": "117(2)"
+ },
+ "326": {
+  "meaning": "Causing a serious injury with a dangerous weapon",
+  "punishment": "Life imprisonment, or 10 years and fine",
+  "bail": "non-bailable",
+  "arrest": true,
+  "new": "118(2)"
+ },
+ "332": {
+  "meaning": "Hurting a public servant to stop them doing their duty",
+  "punishment": "3 years, or fine, or both",
+  "bail": "non-bailable",
+  "arrest": true,
+  "new": "121(1)"
+ },
+ "336": {
+  "meaning": "Doing something that puts others in danger",
+  "punishment": "3 months, or fine, or both",
+  "bail": "bailable",
+  "arrest": true,
+  "new": "125"
+ },
+ "337": {
+  "meaning": "Hurting someone by a dangerous act",
+  "punishment": "6 months, or fine, or both",
+  "bail": "bailable",
+  "arrest": true,
+  "new": "125(a)"
+ },
+ "338": {
+  "meaning": "Seriously injuring someone by a dangerous act",
+  "punishment": "2 years, or fine, or both",
+  "bail": "bailable",
+  "arrest": true,
+  "new": "125(b)"
+ },
+ "341": {
+  "meaning": "Blocking someone from going where they have a right to go",
+  "punishment": "1 month, or fine, or both",
+  "bail": "bailable",
+  "arrest": true,
+  "new": "126(2)"
+ },
+ "342": {
+  "meaning": "Locking someone up or confining them",
+  "punishment": "1 year, or fine, or both",
+  "bail": "bailable",
+  "arrest": true,
+  "new": "127(2)"
+ },
+ "353": {
+  "meaning": "Using force to stop a public servant doing their duty",
+  "punishment": "2 years, or fine, or both",
+  "bail": "non-bailable",
+  "arrest": true,
+  "new": "132"
+ },
+ "363": {
+  "meaning": "Kidnapping",
+  "punishment": "7 years and fine",
+  "bail": "bailable",
+  "arrest": true,
+  "new": "137(2)"
+ },
+ "379": {
+  "meaning": "Theft",
+  "punishment": "3 years, or fine, or both",
+  "bail": "non-bailable",
+  "arrest": true,
+  "new": "303(2)"
+ },
+ "380": {
+  "meaning": "Theft from a house, tent or vessel",
+  "punishment": "7 years and fine",
+  "bail": "non-bailable",
+  "arrest": true,
+  "new": "305"
+ },
+ "384": {
+  "meaning": "Extortion: getting something by threats",
+  "punishment": "3 years, or fine, or both",
+  "bail": "non-bailable",
+  "arrest": true,
+  "new": "308(2)"
+ },
+ "385": {
+  "meaning": "Threatening someone in order to extort",
+  "punishment": "2 years, or fine, or both",
+  "bail": "bailable",
+  "arrest": true,
+  "new": "308(3)"
+ },
+ "392": {
+  "meaning": "Robbery",
+  "punishment": "10 years and fine, or 14 years on a highway at night",
+  "bail": "non-bailable",
+  "arrest": true,
+  "new": "309(4)"
+ },
+ "399": {
+  "meaning": "Preparing for a gang robbery",
+  "punishment": "10 years and fine",
+  "bail": "non-bailable",
+  "arrest": true,
+  "new": "310(4)"
+ },
+ "402": {
+  "meaning": "Gathering to carry out a gang robbery",
+  "punishment": "7 years and fine",
+  "bail": "non-bailable",
+  "arrest": true,
+  "new": "310(5)"
+ },
+ "406": {
+  "meaning": "Keeping or misusing property that was trusted to you",
+  "punishment": "3 years, or fine, or both",
+  "bail": "non-bailable",
+  "arrest": true,
+  "new": "316(2)"
+ },
+ "409": {
+  "meaning": "Misuse of trusted property by an official, banker or agent",
+  "punishment": "Life imprisonment, or 10 years and fine",
+  "bail": "non-bailable",
+  "arrest": true,
+  "new": "316(5)"
+ },
+ "411": {
+  "meaning": "Taking or keeping stolen property, knowing it is stolen",
+  "punishment": "3 years, or fine, or both",
+  "bail": "non-bailable",
+  "arrest": true,
+  "new": "317(2)"
+ },
+ "413": {
+  "meaning": "Regularly dealing in stolen property",
+  "punishment": "Life imprisonment, or 10 years and fine",
+  "bail": "non-bailable",
+  "arrest": true,
+  "new": "317(4)"
+ },
+ "414": {
+  "meaning": "Helping to hide or sell stolen property",
+  "punishment": "3 years, or fine, or both",
+  "bail": "non-bailable",
+  "arrest": true,
+  "new": "317(5)"
+ },
+ "417": {
+  "meaning": "Cheating",
+  "punishment": "1 year, or fine, or both",
+  "bail": "bailable",
+  "arrest": false,
+  "new": "318(2)"
+ },
+ "419": {
+  "meaning": "Cheating by pretending to be someone else",
+  "punishment": "3 years, or fine, or both",
+  "bail": "bailable",
+  "arrest": true,
+  "new": "319(2)"
+ },
+ "420": {
+  "meaning": "Cheating someone into handing over money or property",
+  "punishment": "7 years and fine",
+  "bail": "non-bailable",
+  "arrest": true,
+  "new": "318(4)"
+ },
+ "427": {
+  "meaning": "Damaging property",
+  "punishment": "2 years, or fine, or both",
+  "bail": "bailable",
+  "arrest": false,
+  "new": "324(4) or 324(5), by amount of damage"
+ },
+ "447": {
+  "meaning": "Trespass",
+  "punishment": "3 months, or fine, or both",
+  "bail": "bailable",
+  "arrest": true,
+  "new": "329(3)"
+ },
+ "448": {
+  "meaning": "Trespass into a house",
+  "punishment": "1 year, or fine, or both",
+  "bail": "bailable",
+  "arrest": true,
+  "new": "329(4)"
+ },
+ "452": {
+  "meaning": "Entering a house ready to hurt someone",
+  "punishment": "7 years and fine",
+  "bail": "non-bailable",
+  "arrest": true,
+  "new": "333"
+ },
+ "454": {
+  "meaning": "Breaking into a house to commit a crime",
+  "punishment": "3 years and fine, or 10 years if for theft",
+  "bail": "non-bailable",
+  "arrest": true,
+  "new": "331(3)"
+ },
+ "457": {
+  "meaning": "Breaking into a house at night to commit a crime",
+  "punishment": "5 years and fine, or 14 years if for theft",
+  "bail": "non-bailable",
+  "arrest": true,
+  "new": "331(4)"
+ },
+ "465": {
+  "meaning": "Forgery: making a false document",
+  "punishment": "2 years, or fine, or both",
+  "bail": "bailable",
+  "arrest": false,
+  "new": "336(2)"
+ },
+ "467": {
+  "meaning": "Forging a valuable document or a will",
+  "punishment": "Life imprisonment, or 10 years and fine",
+  "bail": "non-bailable",
+  "arrest": null,
+  "new": "338"
+ },
+ "468": {
+  "meaning": "Forging a document in order to cheat",
+  "punishment": "7 years and fine",
+  "bail": "non-bailable",
+  "arrest": true,
+  "new": "336(3)"
+ },
+ "471": {
+  "meaning": "Using a document you know is forged",
+  "punishment": "Same as for the forgery",
+  "bail": "bailable",
+  "arrest": true,
+  "new": "340(2)"
+ },
+ "477A": {
+  "meaning": "Falsifying accounts",
+  "punishment": "7 years, or fine, or both",
+  "bail": "bailable",
+  "arrest": false,
+  "new": "344"
+ },
+ "498A": {
+  "meaning": "Cruelty to a wife by her husband or his relatives",
+  "punishment": "3 years and fine",
+  "bail": "non-bailable",
+  "arrest": null,
+  "new": "85"
+ },
+ "500": {
+  "meaning": "Defamation",
+  "punishment": "2 years, or fine, or both",
+  "bail": "bailable",
+  "arrest": false,
+  "new": "356(2)"
+ },
+ "504": {
+  "meaning": "Insulting someone to provoke a fight",
+  "punishment": "2 years, or fine, or both",
+  "bail": "bailable",
+  "arrest": false,
+  "new": "352"
+ },
+ "506": {
+  "meaning": "Threatening someone",
+  "punishment": "2 years, or 7 years for a threat to kill or seriously hurt",
+  "bail": "bailable",
+  "arrest": false,
+  "new": "351(2) or 351(3)"
+ },
+ "507": {
+  "meaning": "Threatening someone anonymously",
+  "punishment": "2 years on top of the sentence for section 506",
+  "bail": "bailable",
+  "arrest": false,
+  "new": "351(4)"
+ }
+}

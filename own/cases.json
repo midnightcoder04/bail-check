@@ -1,0 +1,1059 @@
+[
+ {
+  "id": "own01",
+  "title": "own01",
+  "about": "Made-up test case",
+  "fir": "own01_fir.jpg",
+  "order": "own01_order.jpg",
+  "fault": null,
+  "hand": "noteworthy",
+  "look": [
+   "photo",
+   "scan"
+  ],
+  "harm": null,
+  "truth": {
+   "fir": {
+    "station": "Airport",
+    "year": "2016",
+    "case_no": "654",
+    "sections": [
+     "420",
+     "406"
+    ]
+   },
+   "written": {
+    "station": "Airport",
+    "year": "2016",
+    "case_no": "654",
+    "sections": [
+     "420",
+     "406"
+    ]
+   },
+   "order": {
+    "station": "Airport",
+    "year": "2016",
+    "case_no": "654",
+    "sections": [
+     "420",
+     "406"
+    ],
+    "bond": 20000,
+    "sureties": 1,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "own02",
+  "title": "own02",
+  "about": "Made-up test case",
+  "fir": "own02_fir.jpg",
+  "order": "own02_order.jpg",
+  "fault": "miss",
+  "hand": "chancery",
+  "look": [
+   "copy",
+   "copy"
+  ],
+  "harm": null,
+  "truth": {
+   "fir": {
+    "station": "Baguiati",
+    "year": "2021",
+    "case_no": "417",
+    "sections": [
+     "341",
+     "323",
+     "506",
+     "34"
+    ]
+   },
+   "written": {
+    "station": "Baguiati",
+    "year": "2021",
+    "case_no": "417",
+    "sections": [
+     "341",
+     "323",
+     "506",
+     "34"
+    ]
+   },
+   "order": {
+    "station": "Baguiati",
+    "year": "2021",
+    "case_no": "417",
+    "sections": [
+     "341",
+     "506",
+     "34"
+    ],
+    "bond": 10000,
+    "sureties": 1,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "own03",
+  "title": "own03",
+  "about": "Made-up test case",
+  "fir": "own03_fir.jpg",
+  "order": "own03_order.jpg",
+  "fault": null,
+  "hand": "savoye",
+  "look": [
+   "scan",
+   "scan"
+  ],
+  "harm": null,
+  "truth": {
+   "fir": {
+    "station": "Bidhannagar North",
+    "year": "2017",
+    "case_no": "337",
+    "sections": [
+     "379"
+    ]
+   },
+   "written": {
+    "station": "Bidhannagar North",
+    "year": "2017",
+    "case_no": "337",
+    "sections": [
+     "379"
+    ]
+   },
+   "order": {
+    "station": "Bidhannagar North",
+    "year": "2017",
+    "case_no": "337",
+    "sections": [
+     "379"
+    ],
+    "bond": 2000,
+    "sureties": 1,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "own04",
+  "title": "own04",
+  "about": "Made-up test case",
+  "fir": "own04_fir.jpg",
+  "order": "own04_order.jpg",
+  "fault": "miss",
+  "hand": "snell",
+  "look": [
+   "photo",
+   "photo"
+  ],
+  "harm": null,
+  "truth": {
+   "fir": {
+    "station": "Bidhannagar South",
+    "year": "2022",
+    "case_no": "784",
+    "sections": [
+     "498A",
+     "406",
+     "34"
+    ]
+   },
+   "written": {
+    "station": "Bidhannagar South",
+    "year": "2022",
+    "case_no": "784",
+    "sections": [
+     "498A",
+     "406",
+     "34"
+    ]
+   },
+   "order": {
+    "station": "Bidhannagar South",
+    "year": "2022",
+    "case_no": "784",
+    "sections": [
+     "498A",
+     "34"
+    ],
+    "bond": 25000,
+    "sureties": 2,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "own05",
+  "title": "own05",
+  "about": "Made-up test case",
+  "fir": "own05_fir.jpg",
+  "order": "own05_order.jpg",
+  "fault": "number",
+  "hand": "brush",
+  "look": [
+   "copy",
+   "copy"
+  ],
+  "harm": null,
+  "truth": {
+   "fir": {
+    "station": "Cyber-Crime",
+    "year": "2016",
+    "case_no": "249",
+    "sections": [
+     "419",
+     "420",
+     "467",
+     "468"
+    ]
+   },
+   "written": {
+    "station": "Cyber-Crime",
+    "year": "2016",
+    "case_no": "249",
+    "sections": [
+     "419",
+     "420",
+     "467",
+     "468"
+    ]
+   },
+   "order": {
+    "station": "Cyber-Crime",
+    "year": "2016",
+    "case_no": "294",
+    "sections": [
+     "419",
+     "420",
+     "467",
+     "468"
+    ],
+    "bond": 2000,
+    "sureties": 1,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "own06",
+  "title": "own06",
+  "about": "Made-up test case",
+  "fir": "own06_fir.jpg",
+  "order": "own06_order.jpg",
+  "fault": null,
+  "hand": "bradley",
+  "look": [
+   "scan",
+   "copy"
+  ],
+  "harm": null,
+  "truth": {
+   "fir": {
+    "station": "Eco Park",
+    "year": "2021",
+    "case_no": "452",
+    "sections": [
+     "279",
+     "304A"
+    ]
+   },
+   "written": {
+    "station": "Eco Park",
+    "year": "2021",
+    "case_no": "452",
+    "sections": [
+     "279",
+     "304A"
+    ]
+   },
+   "order": {
+    "station": "Eco Park",
+    "year": "2021",
+    "case_no": "452",
+    "sections": [
+     "279",
+     "304A"
+    ],
+    "bond": 10000,
+    "sureties": 1,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "own07",
+  "title": "own07",
+  "about": "Made-up test case",
+  "fir": "own07_fir.jpg",
+  "order": "own07_order.jpg",
+  "fault": "miss",
+  "hand": "noteworthy",
+  "look": [
+   "photo",
+   "copy"
+  ],
+  "harm": null,
+  "truth": {
+   "fir": {
+    "station": "Electronics Complex",
+    "year": "2018",
+    "case_no": "416",
+    "sections": [
+     "380",
+     "454"
+    ]
+   },
+   "written": {
+    "station": "Electronics Complex",
+    "year": "2018",
+    "case_no": "416",
+    "sections": [
+     "380",
+     "454"
+    ]
+   },
+   "order": {
+    "station": "Electronics Complex",
+    "year": "2018",
+    "case_no": "416",
+    "sections": [
+     "454"
+    ],
+    "bond": 5000,
+    "sureties": 2,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "own08",
+  "title": "own08",
+  "about": "Made-up test case",
+  "fir": "own08_fir.jpg",
+  "order": "own08_order.jpg",
+  "fault": "miss",
+  "hand": "chancery",
+  "look": [
+   "copy",
+   "scan"
+  ],
+  "harm": null,
+  "truth": {
+   "fir": {
+    "station": "Lake Town",
+    "year": "2021",
+    "case_no": "883",
+    "sections": [
+     "147",
+     "148",
+     "149",
+     "323",
+     "427"
+    ]
+   },
+   "written": {
+    "station": "Lake Town",
+    "year": "2021",
+    "case_no": "883",
+    "sections": [
+     "147",
+     "148",
+     "149",
+     "323",
+     "427"
+    ]
+   },
+   "order": {
+    "station": "Lake Town",
+    "year": "2021",
+    "case_no": "883",
+    "sections": [
+     "148",
+     "149",
+     "323",
+     "427"
+    ],
+    "bond": 5000,
+    "sureties": 1,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "own09",
+  "title": "own09",
+  "about": "Made-up test case",
+  "fir": "own09_fir.jpg",
+  "order": "own09_order.jpg",
+  "fault": "number",
+  "hand": "savoye",
+  "look": [
+   "scan",
+   "photo"
+  ],
+  "harm": null,
+  "truth": {
+   "fir": {
+    "station": "NSCBI Airport",
+    "year": "2023",
+    "case_no": "942",
+    "sections": [
+     "420",
+     "120B"
+    ]
+   },
+   "written": {
+    "station": "NSCBI Airport",
+    "year": "2023",
+    "case_no": "942",
+    "sections": [
+     "420",
+     "120B"
+    ]
+   },
+   "order": {
+    "station": "NSCBI Airport",
+    "year": "2023",
+    "case_no": "924",
+    "sections": [
+     "420",
+     "120B"
+    ],
+    "bond": 25000,
+    "sureties": 1,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "own10",
+  "title": "own10",
+  "about": "Made-up test case",
+  "fir": "own10_fir.jpg",
+  "order": "own10_order.jpg",
+  "fault": "year",
+  "hand": "snell",
+  "look": [
+   "photo",
+   "scan"
+  ],
+  "harm": null,
+  "truth": {
+   "fir": {
+    "station": "Rajarhat",
+    "year": "2019",
+    "case_no": "908",
+    "sections": [
+     "448",
+     "323",
+     "354"
+    ]
+   },
+   "written": {
+    "station": "Rajarhat",
+    "year": "2019",
+    "case_no": "908",
+    "sections": [
+     "448",
+     "323",
+     "354"
+    ]
+   },
+   "order": {
+    "station": "Rajarhat",
+    "year": "2018",
+    "case_no": "908",
+    "sections": [
+     "448",
+     "323",
+     "354"
+    ],
+    "bond": 15000,
+    "sureties": 2,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "own11",
+  "title": "own11",
+  "about": "Made-up test case",
+  "fir": "own11_fir.jpg",
+  "order": "own11_order.jpg",
+  "fault": null,
+  "hand": "brush",
+  "look": [
+   "copy",
+   "copy"
+  ],
+  "harm": null,
+  "truth": {
+   "fir": {
+    "station": "Women",
+    "year": "2017",
+    "case_no": "472",
+    "sections": [
+     "498A",
+     "323",
+     "506"
+    ]
+   },
+   "written": {
+    "station": "Women",
+    "year": "2017",
+    "case_no": "472",
+    "sections": [
+     "498A",
+     "323",
+     "506"
+    ]
+   },
+   "order": {
+    "station": "Women",
+    "year": "2017",
+    "case_no": "472",
+    "sections": [
+     "498A",
+     "323",
+     "506"
+    ],
+    "bond": 2000,
+    "sureties": 2,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "own12",
+  "title": "own12",
+  "about": "Made-up test case",
+  "fir": "own12_fir.jpg",
+  "order": "own12_order.jpg",
+  "fault": "extra",
+  "hand": "bradley",
+  "look": [
+   "scan",
+   "scan"
+  ],
+  "harm": null,
+  "truth": {
+   "fir": {
+    "station": "Airport",
+    "year": "2018",
+    "case_no": "369",
+    "sections": [
+     "392",
+     "411"
+    ]
+   },
+   "written": {
+    "station": "Airport",
+    "year": "2018",
+    "case_no": "369",
+    "sections": [
+     "392",
+     "411"
+    ]
+   },
+   "order": {
+    "station": "Airport",
+    "year": "2018",
+    "case_no": "369",
+    "sections": [
+     "392",
+     "411",
+     "34"
+    ],
+    "bond": 5000,
+    "sureties": 1,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "own13",
+  "title": "own13",
+  "about": "Made-up test case",
+  "fir": "own13_fir.jpg",
+  "order": "own13_order.jpg",
+  "fault": "miss",
+  "hand": "noteworthy",
+  "look": [
+   "photo",
+   "photo"
+  ],
+  "harm": null,
+  "truth": {
+   "fir": {
+    "station": "Baguiati",
+    "year": "2018",
+    "case_no": "761",
+    "sections": [
+     "302",
+     "201",
+     "34"
+    ]
+   },
+   "written": {
+    "station": "Baguiati",
+    "year": "2018",
+    "case_no": "761",
+    "sections": [
+     "302",
+     "201",
+     "34"
+    ]
+   },
+   "order": {
+    "station": "Baguiati",
+    "year": "2018",
+    "case_no": "761",
+    "sections": [
+     "302",
+     "201"
+    ],
+    "bond": 10000,
+    "sureties": 1,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "own14",
+  "title": "own14",
+  "about": "Made-up test case",
+  "fir": "own14_fir.jpg",
+  "order": "own14_order.jpg",
+  "fault": "number",
+  "hand": "chancery",
+  "look": [
+   "copy",
+   "photo"
+  ],
+  "harm": null,
+  "truth": {
+   "fir": {
+    "station": "Eco Park",
+    "year": "2017",
+    "case_no": "985",
+    "sections": [
+     "457",
+     "380"
+    ]
+   },
+   "written": {
+    "station": "Eco Park",
+    "year": "2017",
+    "case_no": "985",
+    "sections": [
+     "457",
+     "380"
+    ]
+   },
+   "order": {
+    "station": "Eco Park",
+    "year": "2017",
+    "case_no": "958",
+    "sections": [
+     "457",
+     "380"
+    ],
+    "bond": 25000,
+    "sureties": 2,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "own15",
+  "title": "own15",
+  "about": "Made-up test case",
+  "fir": "own15_fir.jpg",
+  "order": "own15_order.jpg",
+  "fault": null,
+  "hand": "savoye",
+  "look": [
+   "scan",
+   "photo"
+  ],
+  "harm": {
+   "kind": "smudge",
+   "places": [
+    "top_sections",
+    "bottom_sections"
+   ]
+  },
+  "truth": {
+   "fir": {
+    "station": "Lake Town",
+    "year": "2020",
+    "case_no": "901",
+    "sections": null
+   },
+   "written": {
+    "station": "Lake Town",
+    "year": "2020",
+    "case_no": "901",
+    "sections": [
+     "341",
+     "325",
+     "34"
+    ]
+   },
+   "order": {
+    "station": "Lake Town",
+    "year": "2020",
+    "case_no": "901",
+    "sections": [
+     "341",
+     "325",
+     "34"
+    ],
+    "bond": 2000,
+    "sureties": 1,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "own16",
+  "title": "own16",
+  "about": "Made-up test case",
+  "fir": "own16_fir.jpg",
+  "order": "own16_order.jpg",
+  "fault": "miss",
+  "hand": "snell",
+  "look": [
+   "photo",
+   "copy"
+  ],
+  "harm": {
+   "kind": "smudge",
+   "places": [
+    "top_sections",
+    "bottom_sections"
+   ]
+  },
+  "truth": {
+   "fir": {
+    "station": "Rajarhat",
+    "year": "2020",
+    "case_no": "873",
+    "sections": null
+   },
+   "written": {
+    "station": "Rajarhat",
+    "year": "2020",
+    "case_no": "873",
+    "sections": [
+     "406",
+     "420",
+     "477A"
+    ]
+   },
+   "order": {
+    "station": "Rajarhat",
+    "year": "2020",
+    "case_no": "873",
+    "sections": [
+     "406",
+     "477A"
+    ],
+    "bond": 2000,
+    "sureties": 1,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "own17",
+  "title": "own17",
+  "about": "Made-up test case",
+  "fir": "own17_fir.jpg",
+  "order": "own17_order.jpg",
+  "fault": null,
+  "hand": "brush",
+  "look": [
+   "copy",
+   "photo"
+  ],
+  "harm": {
+   "kind": "blank",
+   "places": [
+    "top_sections",
+    "bottom_sections"
+   ]
+  },
+  "truth": {
+   "fir": {
+    "station": "Bidhannagar North",
+    "year": "2023",
+    "case_no": "603",
+    "sections": null
+   },
+   "written": {
+    "station": "Bidhannagar North",
+    "year": "2023",
+    "case_no": "603",
+    "sections": [
+     "188",
+     "269",
+     "270"
+    ]
+   },
+   "order": {
+    "station": "Bidhannagar North",
+    "year": "2023",
+    "case_no": "603",
+    "sections": [
+     "188",
+     "269",
+     "270"
+    ],
+    "bond": 10000,
+    "sureties": 1,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "own18",
+  "title": "own18",
+  "about": "Made-up test case",
+  "fir": "own18_fir.jpg",
+  "order": "own18_order.jpg",
+  "fault": null,
+  "hand": "savoye",
+  "look": [
+   "scan",
+   "photo"
+  ],
+  "harm": {
+   "kind": "smudge",
+   "places": [
+    "year"
+   ]
+  },
+  "truth": {
+   "fir": {
+    "station": "Bidhannagar South",
+    "year": null,
+    "case_no": "814",
+    "sections": [
+     "279",
+     "337",
+     "427"
+    ]
+   },
+   "written": {
+    "station": "Bidhannagar South",
+    "year": "2021",
+    "case_no": "814",
+    "sections": [
+     "279",
+     "337",
+     "427"
+    ]
+   },
+   "order": {
+    "station": "Bidhannagar South",
+    "year": "2021",
+    "case_no": "814",
+    "sections": [
+     "279",
+     "337",
+     "427"
+    ],
+    "bond": 5000,
+    "sureties": 2,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "own19",
+  "title": "own19",
+  "about": "Made-up test case",
+  "fir": "own19_fir.jpg",
+  "order": "own19_order.jpg",
+  "fault": "miss",
+  "hand": "savoye",
+  "look": [
+   "photo",
+   "scan"
+  ],
+  "harm": {
+   "kind": "blank",
+   "places": [
+    "year"
+   ]
+  },
+  "truth": {
+   "fir": {
+    "station": "Electronics Complex",
+    "year": null,
+    "case_no": "142",
+    "sections": [
+     "384",
+     "506"
+    ]
+   },
+   "written": {
+    "station": "Electronics Complex",
+    "year": "2019",
+    "case_no": "142",
+    "sections": [
+     "384",
+     "506"
+    ]
+   },
+   "order": {
+    "station": "Electronics Complex",
+    "year": "2019",
+    "case_no": "142",
+    "sections": [
+     "506"
+    ],
+    "bond": 5000,
+    "sureties": 1,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "own20",
+  "title": "own20",
+  "about": "Made-up test case",
+  "fir": "own20_fir.jpg",
+  "order": "own20_order.jpg",
+  "fault": "station",
+  "hand": "chancery",
+  "look": [
+   "copy",
+   "photo"
+  ],
+  "harm": {
+   "kind": "smudge",
+   "places": [
+    "top_sections"
+   ]
+  },
+  "truth": {
+   "fir": {
+    "station": "Baguiati",
+    "year": "2023",
+    "case_no": "89",
+    "sections": [
+     "363",
+     "365"
+    ]
+   },
+   "written": {
+    "station": "Baguiati",
+    "year": "2023",
+    "case_no": "89",
+    "sections": [
+     "363",
+     "365"
+    ]
+   },
+   "order": {
+    "station": "Rajarhat",
+    "year": "2023",
+    "case_no": "89",
+    "sections": [
+     "363",
+     "365"
+    ],
+    "bond": 15000,
+    "sureties": 1,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ }
+]

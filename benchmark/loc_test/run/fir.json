@@ -1,0 +1,3190 @@
+[
+ {
+  "id": "fir00",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0050-2018-3683__1.jpg",
+  "path": "loc_test/run/images/fir00.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "323/326/307 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir01",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0022-2017-4797__1.jpg",
+  "path": "loc_test/run/images/fir01.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "498A/406 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir02",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0034-2017-1907__1.jpg",
+  "path": "loc_test/run/images/fir02.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport",
+    "Airport"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "279/338/427 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir03",
+  "set": "fir",
+  "source": "Baguiati PS525-18__1.jpg",
+  "path": "loc_test/run/images/fir03.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati",
+    "Baguiati",
+    "Baguiati"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "420/406 Ipc",
+    "420/406 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir04",
+  "set": "fir",
+  "source": "Baguiati PS527-18__1.jpg",
+  "path": "loc_test/run/images/fir04.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "420/406/468/471/120 B Ipc",
+    "420/406/468/471/120 B Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir05",
+  "set": "fir",
+  "source": "Bidhannagar South PSBDN-SOUTH-0127-2017-5323__1.jpg",
+  "path": "loc_test/run/images/fir05.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar South",
+    "Bidhannagar South"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "498(A)/506/324/406 And 3/4 D.P.Act.",
+    "498(A)/506/324/406 And 3/4 D.P.Act."
+   ]
+  }
+ },
+ {
+  "id": "fir06",
+  "set": "fir",
+  "source": "Bidhannagar South PSBDN-SOUTH-0109-2017-2365__1.jpg",
+  "path": "loc_test/run/images/fir06.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar South",
+    "Bidhannagar South",
+    "Bidhannagar South"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "279/338/427 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir07",
+  "set": "fir",
+  "source": "Electronics Complex PS9-21__1.jpg",
+  "path": "loc_test/run/images/fir07.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Electronics Complex",
+    "Electronics Complex",
+    "Electronics Complex",
+    "Electronics Complex",
+    "Electronics Complex"
+   ],
+   "year": [
+    "2021",
+    "2021"
+   ],
+   "statutes": [
+    "498A/307/325/506 Ipc.",
+    "498A/307/325/506 Ipc."
+   ]
+  }
+ },
+ {
+  "id": "fir08",
+  "set": "fir",
+  "source": "Bidhannagar South PSBDN-SOUTH-0142-2017-4460__1.jpg",
+  "path": "loc_test/run/images/fir08.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar South"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "406/420/506/120B Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir09",
+  "set": "fir",
+  "source": "Cyber-Crime PS41-20__1.jpg",
+  "path": "loc_test/run/images/fir09.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Cyber-Crime",
+    "Cyber-Crime"
+   ],
+   "year": [
+    "2020"
+   ],
+   "statutes": [
+    "419/420/120B/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir10",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0046-2018-2859__1.jpg",
+  "path": "loc_test/run/images/fir10.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport",
+    "Airport"
+   ],
+   "year": [
+    "2018",
+    "2018"
+   ],
+   "statutes": [
+    "420/406 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir11",
+  "set": "fir",
+  "source": "Baguiati PS501-19__1.jpg",
+  "path": "loc_test/run/images/fir11.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati"
+   ],
+   "year": [
+    "2019"
+   ],
+   "statutes": [
+    "341/325/506/34 Ipc",
+    "341/325/506/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir12",
+  "set": "fir",
+  "source": "Bidhannagar South PSBDN-SOUTH-0134-2017-9877__1.jpg",
+  "path": "loc_test/run/images/fir12.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar South"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "498A/406/323/506/34 Ipc",
+    "498A/406/323/506/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir13",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0031-2018-3685__1.jpg",
+  "path": "loc_test/run/images/fir13.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport",
+    "Airport"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "420/406 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir14",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0046-2017-4970__1.jpg",
+  "path": "loc_test/run/images/fir14.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "20(B)(Ii)(C) Nd Act"
+   ]
+  }
+ },
+ {
+  "id": "fir15",
+  "set": "fir",
+  "source": "Cyber-Crime PS44-20__1.jpg",
+  "path": "loc_test/run/images/fir15.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Cyber-Crime",
+    "Cyber-Crime",
+    "Cyber-Crime"
+   ],
+   "year": [
+    "2020"
+   ],
+   "statutes": [
+    "406/419/420/120B Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir16",
+  "set": "fir",
+  "source": "Bidhannagar North PSBDN-NORTH-0240-2017-1911__1.jpg",
+  "path": "loc_test/run/images/fir16.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar North",
+    "Bidhannagar North"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "326 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir17",
+  "set": "fir",
+  "source": "Bidhannagar South PSBDN-SOUTH-0137-2017-2921__1.jpg",
+  "path": "loc_test/run/images/fir17.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar South"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "498A/306/34 Ipc And 4 Dp Act."
+   ]
+  }
+ },
+ {
+  "id": "fir18",
+  "set": "fir",
+  "source": "Bidhannagar North PSBDN-NORTH-0201-2017-4187__1.jpg",
+  "path": "loc_test/run/images/fir18.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar North",
+    "Bidhannagar North",
+    "Bidhannagar North",
+    "Bidhannagar North",
+    "Bidhannagar North"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "406/420/467/468/471/120B Ipc",
+    "406/420/467/468/471/120B Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir19",
+  "set": "fir",
+  "source": "Electronics Complex PS16-22__1.jpg",
+  "path": "loc_test/run/images/fir19.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Electronics Complex"
+   ],
+   "year": [
+    "2022",
+    "2022"
+   ],
+   "statutes": [
+    "188/269/270/271 Ipc &Amp; 51 Disaster Management Act-2005."
+   ]
+  }
+ },
+ {
+  "id": "fir20",
+  "set": "fir",
+  "source": "Baguiati PS502-19__1.jpg",
+  "path": "loc_test/run/images/fir20.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati"
+   ],
+   "year": [
+    "2019"
+   ],
+   "statutes": [
+    "341/186/506 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir21",
+  "set": "fir",
+  "source": "Baguiati PS510-19__1.jpg",
+  "path": "loc_test/run/images/fir21.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati",
+    "Baguiati"
+   ],
+   "year": [
+    "2019"
+   ],
+   "statutes": [
+    "420/406/408/409 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir22",
+  "set": "fir",
+  "source": "NSCBI Airport PSNSCBI-AIRPORT-0012-2017-1812__1.jpg",
+  "path": "loc_test/run/images/fir22.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Nscbi Airport"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "U/S 465/468/471 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir23",
+  "set": "fir",
+  "source": "Bidhannagar North PSBDN-NORTH-0203-2017-4270__1.jpg",
+  "path": "loc_test/run/images/fir23.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar North",
+    "Bidhannagar North"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "363/365 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir24",
+  "set": "fir",
+  "source": "Bidhannagar South PSBDN-SOUTH-0128-2017-5391__1.jpg",
+  "path": "loc_test/run/images/fir24.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar South"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "279/338 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir25",
+  "set": "fir",
+  "source": "Bidhannagar North PSBDN-NORTH-0205-2017-1730__1.jpg",
+  "path": "loc_test/run/images/fir25.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar North"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "279/337/338 Ipc",
+    "279/337/338 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir26",
+  "set": "fir",
+  "source": "Bidhannagar South PSBDN-SOUTH-0115-2017-5789__1.jpg",
+  "path": "loc_test/run/images/fir26.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar South"
+   ],
+   "year": [
+    "2017",
+    "2017"
+   ],
+   "statutes": [
+    "379 Ipc",
+    "379 Ipc",
+    "379 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir27",
+  "set": "fir",
+  "source": "Bidhannagar North PSBDN-NORTH-0202-2017-4251__1.jpg",
+  "path": "loc_test/run/images/fir27.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar North",
+    "Bidhannagar North",
+    "Bidhannagar North"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "135(I)(E) Electricity Act"
+   ]
+  }
+ },
+ {
+  "id": "fir28",
+  "set": "fir",
+  "source": "Bidhannagar South PSBDN-SOUTH-0138-2017-3231__1.jpg",
+  "path": "loc_test/run/images/fir28.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar South"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "392 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir29",
+  "set": "fir",
+  "source": "Cyber-Crime PS51-21__1.jpg",
+  "path": "loc_test/run/images/fir29.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Cyber-Crime"
+   ],
+   "year": [
+    "2021",
+    "2021"
+   ],
+   "statutes": [
+    "419/420/120B Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir30",
+  "set": "fir",
+  "source": "Cyber-Crime PS47-20__1.jpg",
+  "path": "loc_test/run/images/fir30.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Cyber-Crime",
+    "Cyber-Crime"
+   ],
+   "year": [
+    "2020"
+   ],
+   "statutes": [
+    "419/420/120B Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir31",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0043-2017-3250__1.jpg",
+  "path": "loc_test/run/images/fir31.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport",
+    "Airport"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "114/116/341/323/352/386/448/427/379/506 And 120B Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir32",
+  "set": "fir",
+  "source": "Bidhannagar South PSBDN-SOUTH-0113-2017-5336__1.jpg",
+  "path": "loc_test/run/images/fir32.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar South"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "379/427/34"
+   ]
+  }
+ },
+ {
+  "id": "fir33",
+  "set": "fir",
+  "source": "Baguiati PS504-18__1.jpg",
+  "path": "loc_test/run/images/fir33.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "420/406/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir34",
+  "set": "fir",
+  "source": "Baguiati PS508-19__1.jpg",
+  "path": "loc_test/run/images/fir34.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati"
+   ],
+   "year": [
+    "2019"
+   ],
+   "statutes": [
+    "498A/306 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir35",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0047-2018-3672__1.jpg",
+  "path": "loc_test/run/images/fir35.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "451/323/324/327/380/506/120B/34 Pc"
+   ]
+  }
+ },
+ {
+  "id": "fir36",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0018-2018-9649__1.jpg",
+  "path": "loc_test/run/images/fir36.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "379 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir37",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0020-2017-4612__1.jpg",
+  "path": "loc_test/run/images/fir37.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "14 Foreighners Act"
+   ]
+  }
+ },
+ {
+  "id": "fir38",
+  "set": "fir",
+  "source": "Bidhannagar South PSBDN-SOUTH-0105-2017-1202__1.jpg",
+  "path": "loc_test/run/images/fir38.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar South"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "135 (I)(A) Electricity Act. 2003 As Amended 2007"
+   ]
+  }
+ },
+ {
+  "id": "fir39",
+  "set": "fir",
+  "source": "Baguiati PS532-18__1.jpg",
+  "path": "loc_test/run/images/fir39.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "147/323/427/504/506/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir40",
+  "set": "fir",
+  "source": "Baguiati PS520-18__1.jpg",
+  "path": "loc_test/run/images/fir40.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati",
+    "Baguiati"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "498A/406/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir41",
+  "set": "fir",
+  "source": "Bidhannagar North PSBDN-NORTH-0230-2017-5923__1.jpg",
+  "path": "loc_test/run/images/fir41.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar North"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "279/338 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir42",
+  "set": "fir",
+  "source": "Electronics Complex PS8-21__1.jpg",
+  "path": "loc_test/run/images/fir42.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Electronics Complex",
+    "Electronics Complex"
+   ],
+   "year": [
+    "2021"
+   ],
+   "statutes": [
+    "341/325/307/506/34 Ipc. And 25/27 Arms Act.",
+    "341/325/307/506/34 Ipc. And 25/27 Arms Act."
+   ]
+  }
+ },
+ {
+  "id": "fir43",
+  "set": "fir",
+  "source": "Baguiati PS512-19__1.jpg",
+  "path": "loc_test/run/images/fir43.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati",
+    "Baguiati",
+    "Baguiati"
+   ],
+   "year": [
+    "2019"
+   ],
+   "statutes": [
+    "498A/323/506/34 Ipc",
+    "498A/323/506/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir44",
+  "set": "fir",
+  "source": "Baguiati PS515-18__1.jpg",
+  "path": "loc_test/run/images/fir44.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "498A/406/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir45",
+  "set": "fir",
+  "source": "Bidhannagar South PSBDN-SOUTH-0117-2017-7825__1.jpg",
+  "path": "loc_test/run/images/fir45.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar South"
+   ],
+   "year": [
+    "2017",
+    "2017"
+   ],
+   "statutes": [
+    "498A/323/506/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir46",
+  "set": "fir",
+  "source": "Baguiati PS518-19__1.jpg",
+  "path": "loc_test/run/images/fir46.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati",
+    "Baguiati"
+   ],
+   "year": [
+    "2019"
+   ],
+   "statutes": [
+    "341/506/323/325/379/307/34 Ipc",
+    "341/506/323/325/379/307/34 Ipc",
+    "341/506/323/325/379/307/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir47",
+  "set": "fir",
+  "source": "Bidhannagar North PSBDN-NORTH-0237-2017-8509__1.jpg",
+  "path": "loc_test/run/images/fir47.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar North"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "498A/406 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir48",
+  "set": "fir",
+  "source": "Baguiati PS536-18__1.jpg",
+  "path": "loc_test/run/images/fir48.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "21 (C)/29 Nd Act 1985 As Amended In 2001"
+   ]
+  }
+ },
+ {
+  "id": "fir49",
+  "set": "fir",
+  "source": "Bidhannagar North PSBDN-NORTH-0207-2017-1747__1.jpg",
+  "path": "loc_test/run/images/fir49.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar North"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "279/304 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir50",
+  "set": "fir",
+  "source": "Bidhannagar North PSBDN-NORTH-0239-2017-1973__1.jpg",
+  "path": "loc_test/run/images/fir50.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar North"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "363/365 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir51",
+  "set": "fir",
+  "source": "Bidhannagar South PSBDN-SOUTH-0104-2017-1191__1.jpg",
+  "path": "loc_test/run/images/fir51.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar South"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "381 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir52",
+  "set": "fir",
+  "source": "Bidhannagar North PSBDN-NORTH-0245-2017-4850__1.jpg",
+  "path": "loc_test/run/images/fir52.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar North"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "186/332/353/506 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir53",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0044-2018-1206__1.jpg",
+  "path": "loc_test/run/images/fir53.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "379"
+   ]
+  }
+ },
+ {
+  "id": "fir54",
+  "set": "fir",
+  "source": "Bidhannagar South PSBDN-SOUTH-0141-2017-4466__1.jpg",
+  "path": "loc_test/run/images/fir54.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar South",
+    "Bidhannagar South",
+    "Bidhannagar South"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "325/364/365/382/506 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir55",
+  "set": "fir",
+  "source": "Bidhannagar South PSBDN-SOUTH-0101-2017-5779__1.jpg",
+  "path": "loc_test/run/images/fir55.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar South"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "406/420/467(Para-Ii)/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir56",
+  "set": "fir",
+  "source": "Bidhannagar North PSBDN-NORTH-0218-2017-3621__1.jpg",
+  "path": "loc_test/run/images/fir56.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar North"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "381/120B Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir57",
+  "set": "fir",
+  "source": "Baguiati PS500-19__1.jpg",
+  "path": "loc_test/run/images/fir57.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati"
+   ],
+   "year": [
+    "2019"
+   ],
+   "statutes": [
+    "420/406/506 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir58",
+  "set": "fir",
+  "source": "Baguiati PS540-18__1.jpg",
+  "path": "loc_test/run/images/fir58.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "135(I)(E)  Electricity Act 2003"
+   ]
+  }
+ },
+ {
+  "id": "fir59",
+  "set": "fir",
+  "source": "Bidhannagar North PSBDN-NORTH-0221-2017-5340__1.jpg",
+  "path": "loc_test/run/images/fir59.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar North"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "285/286/188 Ipc And 24Wb Fire Service Act"
+   ]
+  }
+ },
+ {
+  "id": "fir60",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0037-2017-2758__1.jpg",
+  "path": "loc_test/run/images/fir60.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "341/325/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir61",
+  "set": "fir",
+  "source": "Baguiati PS506-19__1.jpg",
+  "path": "loc_test/run/images/fir61.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati"
+   ],
+   "year": [
+    "2019"
+   ],
+   "statutes": [
+    "342/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir62",
+  "set": "fir",
+  "source": "Baguiati PS507-19__1.jpg",
+  "path": "loc_test/run/images/fir62.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati"
+   ],
+   "year": [
+    "2019"
+   ],
+   "statutes": [
+    "302/201 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir63",
+  "set": "fir",
+  "source": "Baguiati PS542-18__1.jpg",
+  "path": "loc_test/run/images/fir63.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "304 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir64",
+  "set": "fir",
+  "source": "Electronics Complex PS10-22__1.jpg",
+  "path": "loc_test/run/images/fir64.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Electronics Complex"
+   ],
+   "year": [
+    "2022",
+    "2022"
+   ],
+   "statutes": [
+    "341/279/338/195A/506 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir65",
+  "set": "fir",
+  "source": "Baguiati PS509-18__1.jpg",
+  "path": "loc_test/run/images/fir65.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "363/365/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir66",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0045-2018-3130__1.jpg",
+  "path": "loc_test/run/images/fir66.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "498A/324/307 Ipc And 3/4 Dp Act.",
+    "498A/324/307 Ipc And 3/4 Dp Act."
+   ]
+  }
+ },
+ {
+  "id": "fir67",
+  "set": "fir",
+  "source": "Cyber-Crime PS64-21__1.jpg",
+  "path": "loc_test/run/images/fir67.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Cyber-Crime"
+   ],
+   "year": [
+    "2021",
+    "2021"
+   ],
+   "statutes": [
+    "419/420/120B Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir68",
+  "set": "fir",
+  "source": "Cyber-Crime PS40-20__1.jpg",
+  "path": "loc_test/run/images/fir68.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Cyber-Crime",
+    "Cyber-Crime",
+    "Cyber-Crime"
+   ],
+   "year": [
+    "2020"
+   ],
+   "statutes": [
+    "468/469/471/419/420/120B/34"
+   ]
+  }
+ },
+ {
+  "id": "fir69",
+  "set": "fir",
+  "source": "Baguiati PS520-19__1.jpg",
+  "path": "loc_test/run/images/fir69.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati",
+    "Baguiati"
+   ],
+   "year": [
+    "2019"
+   ],
+   "statutes": [
+    "279/338/427 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir70",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0009-2018-3628__1.jpg",
+  "path": "loc_test/run/images/fir70.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport",
+    "Airport"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "420/406/120B Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir71",
+  "set": "fir",
+  "source": "Bidhannagar South PSBDN-SOUTH-0100-2017-4941__1.jpg",
+  "path": "loc_test/run/images/fir71.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar South",
+    "Bidhannagar South",
+    "Bidhannagar South"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "419/420/467/468/471/120B Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir72",
+  "set": "fir",
+  "source": "Bidhannagar North PSBDN-NORTH-0243-2017-4780__1.jpg",
+  "path": "loc_test/run/images/fir72.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar North"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "166/325/506/34 Ipc",
+    "166/325/506/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir73",
+  "set": "fir",
+  "source": "Bidhannagar North PSBDN-NORTH-0210-2017-2578__1.jpg",
+  "path": "loc_test/run/images/fir73.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar North"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "323/325/34 Ipc",
+    "323/325/34 Ipc",
+    "323/325/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir74",
+  "set": "fir",
+  "source": "Cyber-Crime PS54-21__1.jpg",
+  "path": "loc_test/run/images/fir74.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Cyber-Crime"
+   ],
+   "year": [
+    "2021"
+   ],
+   "statutes": [
+    "419/420/120B Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir75",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0043-2018-3085__1.jpg",
+  "path": "loc_test/run/images/fir75.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport",
+    "Airport"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "279/338/427 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir76",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0041-2018-3121__1.jpg",
+  "path": "loc_test/run/images/fir76.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport",
+    "Airport"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "279/338/427 Ipc",
+    "279/338/427 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir77",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0016-2017-4225__1.jpg",
+  "path": "loc_test/run/images/fir77.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport",
+    "Airport",
+    "Airport"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "135(I)(A)And (B)Electritycity Act 2003 Read With Ammendment Of 2007"
+   ]
+  }
+ },
+ {
+  "id": "fir78",
+  "set": "fir",
+  "source": "Bidhannagar North PSBDN-NORTH-0246-2017-2293__1.jpg",
+  "path": "loc_test/run/images/fir78.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar North"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "420/465/467/468/471/120B Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir79",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0033-2018-3668__1.jpg",
+  "path": "loc_test/run/images/fir79.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport",
+    "Airport"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "420/468/471/120B Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir80",
+  "set": "fir",
+  "source": "Cyber-Crime PS58-21__1.jpg",
+  "path": "loc_test/run/images/fir80.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Cyber-Crime"
+   ],
+   "year": [
+    "2021"
+   ],
+   "statutes": [
+    "420/384/506/120B Ipc."
+   ]
+  }
+ },
+ {
+  "id": "fir81",
+  "set": "fir",
+  "source": "Electronics Complex PS13-22__1.jpg",
+  "path": "loc_test/run/images/fir81.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Electronics Complex",
+    "Electronics Complex",
+    "Electronics Complex"
+   ],
+   "year": [
+    "2022"
+   ],
+   "statutes": [
+    "188/269/270/271 Ipc &Amp; 51 Disaster Management Act-2005.",
+    "188/269/270/271 Ipc &Amp; 51 Disaster Management Act-2005."
+   ]
+  }
+ },
+ {
+  "id": "fir82",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0040-2018-3130__1.jpg",
+  "path": "loc_test/run/images/fir82.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "342/374/506 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir83",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0017-2018-6685__1.jpg",
+  "path": "loc_test/run/images/fir83.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "420/406/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir84",
+  "set": "fir",
+  "source": "Baguiati PS504-19__1.jpg",
+  "path": "loc_test/run/images/fir84.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati",
+    "Baguiati"
+   ],
+   "year": [
+    "2019"
+   ],
+   "statutes": [
+    "341/325/506/34 Ipc",
+    "341/325/506/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir85",
+  "set": "fir",
+  "source": "Cyber-Crime PS57-21__1.jpg",
+  "path": "loc_test/run/images/fir85.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Cyber-Crime"
+   ],
+   "year": [
+    "2021"
+   ],
+   "statutes": [
+    "419/420/120B Ipc",
+    "419/420/120B Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir86",
+  "set": "fir",
+  "source": "Bidhannagar North PSBDN-NORTH-0226-2017-5903__1.jpg",
+  "path": "loc_test/run/images/fir86.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar North",
+    "Bidhannagar North"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "143/145/283 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir87",
+  "set": "fir",
+  "source": "Electronics Complex PS12-22__1.jpg",
+  "path": "loc_test/run/images/fir87.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Electronics Complex",
+    "Electronics Complex",
+    "Electronics Complex",
+    "Electronics Complex",
+    "Electronics Complex"
+   ],
+   "year": [
+    "2022"
+   ],
+   "statutes": [
+    "188/269/270/271 Ipc &Amp; 51 Disaster Management Act-2005.",
+    "188/269/270/271 Ipc &Amp; 51 Disaster Management Act-2005.",
+    "188/269/270/271 Ipc &Amp; 51 Disaster Management Act-2005."
+   ]
+  }
+ },
+ {
+  "id": "fir88",
+  "set": "fir",
+  "source": "Baguiati PS544-18__1.jpg",
+  "path": "loc_test/run/images/fir88.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "420/406 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir89",
+  "set": "fir",
+  "source": "Bidhannagar North PSBDN-NORTH-0231-2017-5927__1.jpg",
+  "path": "loc_test/run/images/fir89.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar North"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "420/406 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir90",
+  "set": "fir",
+  "source": "Bidhannagar South PSBDN-SOUTH-0106-2017-1612__1.jpg",
+  "path": "loc_test/run/images/fir90.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar South"
+   ],
+   "year": [
+    "2017",
+    "2017"
+   ],
+   "statutes": [
+    "279/338/427 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir91",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0023-2018-2380__1.jpg",
+  "path": "loc_test/run/images/fir91.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport",
+    "Airport"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "279/337/338/427 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir92",
+  "set": "fir",
+  "source": "Bidhannagar South PSBDN-SOUTH-0119-2017-8072__1.jpg",
+  "path": "loc_test/run/images/fir92.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar South"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "504/406/379/408/384/385/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir93",
+  "set": "fir",
+  "source": "Baguiati PS511-19__1.jpg",
+  "path": "loc_test/run/images/fir93.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati",
+    "Baguiati"
+   ],
+   "year": [
+    "2019"
+   ],
+   "statutes": [
+    "420/406/408/409/120B Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir94",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0032-2018-3668__1.jpg",
+  "path": "loc_test/run/images/fir94.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "323/324/325/319/441/379/506 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir95",
+  "set": "fir",
+  "source": "Bidhannagar South PSBDN-SOUTH-0111-2017-3455__1.jpg",
+  "path": "loc_test/run/images/fir95.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar South"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "279/338 Ipc",
+    "279/338 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir96",
+  "set": "fir",
+  "source": "Baguiati PS534-18__1.jpg",
+  "path": "loc_test/run/images/fir96.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati",
+    "Baguiati"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "341/323/506 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir97",
+  "set": "fir",
+  "source": "Baguiati PS543-18__1.jpg",
+  "path": "loc_test/run/images/fir97.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "420/406 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir98",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0036-2018-3858__1.jpg",
+  "path": "loc_test/run/images/fir98.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "341/324/307/120B/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir99",
+  "set": "fir",
+  "source": "Bidhannagar North PSBDN-NORTH-0242-2017-4759__1.jpg",
+  "path": "loc_test/run/images/fir99.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar North"
+   ],
+   "year": [
+    "2017",
+    "2017"
+   ],
+   "statutes": [
+    "143/186/188/323/325/353/307/427/506/120B Ipc And Sec- 8/9/W.B.M.O.P.O Act 1972 And Sec- 3 P.D.P.P Act"
+   ]
+  }
+ },
+ {
+  "id": "fir100",
+  "set": "fir",
+  "source": "Baguiati PS510-18__1.jpg",
+  "path": "loc_test/run/images/fir100.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati",
+    "Baguiati"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "420/406/120B Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir101",
+  "set": "fir",
+  "source": "Bidhannagar North PSBDN-NORTH-0219-2017-3662__1.jpg",
+  "path": "loc_test/run/images/fir101.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar North",
+    "Bidhannagar North"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "341/323/325 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir102",
+  "set": "fir",
+  "source": "Baguiati PS519-19__1.jpg",
+  "path": "loc_test/run/images/fir102.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati",
+    "Baguiati"
+   ],
+   "year": [
+    "2019"
+   ],
+   "statutes": [
+    "420/406/467/468/471/120B Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir103",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0021-2018-2312__1.jpg",
+  "path": "loc_test/run/images/fir103.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport"
+   ],
+   "year": [
+    "2018",
+    "2018"
+   ],
+   "statutes": [
+    "341/323/325/506/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir104",
+  "set": "fir",
+  "source": "Baguiati PS501-18__1.jpg",
+  "path": "loc_test/run/images/fir104.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati",
+    "Baguiati"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "420/406 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir105",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0042-2018-3079__1.jpg",
+  "path": "loc_test/run/images/fir105.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "399/402 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir106",
+  "set": "fir",
+  "source": "Bidhannagar South PSBDN-SOUTH-0131-2017-5735__1.jpg",
+  "path": "loc_test/run/images/fir106.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar South"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "399/402 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir107",
+  "set": "fir",
+  "source": "Baguiati PS517-19__1.jpg",
+  "path": "loc_test/run/images/fir107.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati",
+    "Baguiati"
+   ],
+   "year": [
+    "2019"
+   ],
+   "statutes": [
+    "341/506/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir108",
+  "set": "fir",
+  "source": "Baguiati PS530-18__1.jpg",
+  "path": "loc_test/run/images/fir108.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "279/338/427/186/353/332/333/325/307/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir109",
+  "set": "fir",
+  "source": "Bidhannagar North PSBDN-NORTH-0215-2017-2477__1.jpg",
+  "path": "loc_test/run/images/fir109.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar North"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "381 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir110",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0048-2018-3695__1.jpg",
+  "path": "loc_test/run/images/fir110.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport",
+    "Airport"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "135(1)(A)Of Electricity Act 2003 And Ammenment Of 2007",
+    "135(1)(A)Of Electricity Act 2003 And Ammenment Of 2007"
+   ]
+  }
+ },
+ {
+  "id": "fir111",
+  "set": "fir",
+  "source": "Baguiati PS533-18__1.jpg",
+  "path": "loc_test/run/images/fir111.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati",
+    "Baguiati"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "448/323/325/506/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir112",
+  "set": "fir",
+  "source": "Bidhannagar North PSBDN-NORTH-0212-2017-2522__1.jpg",
+  "path": "loc_test/run/images/fir112.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar North",
+    "Bidhannagar North"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "279/337/338 Ipc",
+    "279/337/338 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir113",
+  "set": "fir",
+  "source": "Baguiati PS537-18__1.jpg",
+  "path": "loc_test/run/images/fir113.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "341/325/379/506/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir114",
+  "set": "fir",
+  "source": "Baguiati PS505-18__1.jpg",
+  "path": "loc_test/run/images/fir114.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "341/323/427/506/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir115",
+  "set": "fir",
+  "source": "Baguiati PS522-19__1.jpg",
+  "path": "loc_test/run/images/fir115.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati",
+    "Baguiati"
+   ],
+   "year": [
+    "2019"
+   ],
+   "statutes": [
+    "341/323/325/506/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir116",
+  "set": "fir",
+  "source": "Baguiati PS521-18__1.jpg",
+  "path": "loc_test/run/images/fir116.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "135(I)(A)(B) Of Electricity Act, 2003"
+   ]
+  }
+ },
+ {
+  "id": "fir117",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0048-2017-2735__1.jpg",
+  "path": "loc_test/run/images/fir117.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "279/338 Ipc",
+    "279/338 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir118",
+  "set": "fir",
+  "source": "Baguiati PS506-18__1.jpg",
+  "path": "loc_test/run/images/fir118.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "188 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir119",
+  "set": "fir",
+  "source": "Bidhannagar North PSBDN-NORTH-0233-2017-5916__1.jpg",
+  "path": "loc_test/run/images/fir119.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar North",
+    "Bidhannagar North"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "135 (I) (E) Electricity Act"
+   ]
+  }
+ },
+ {
+  "id": "fir120",
+  "set": "fir",
+  "source": "Baguiati PS549-18__1.jpg",
+  "path": "loc_test/run/images/fir120.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "341/325/506/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir121",
+  "set": "fir",
+  "source": "Electronics Complex PS11-22__1.jpg",
+  "path": "loc_test/run/images/fir121.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Electronics Complex"
+   ],
+   "year": [
+    "2022"
+   ],
+   "statutes": [
+    "188/269/270/271 Ipc &Amp; 51 Disaster Management Act-2005."
+   ]
+  }
+ },
+ {
+  "id": "fir122",
+  "set": "fir",
+  "source": "Baguiati PS509-19__1.jpg",
+  "path": "loc_test/run/images/fir122.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati",
+    "Baguiati"
+   ],
+   "year": [
+    "2019",
+    "2019"
+   ],
+   "statutes": [
+    "341/323/325/506/379/34 Ipc",
+    "341/323/325/506/379/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir123",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0022-2018-2306__1.jpg",
+  "path": "loc_test/run/images/fir123.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "341/323/325/506/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir124",
+  "set": "fir",
+  "source": "Baguiati PS516-18__1.jpg",
+  "path": "loc_test/run/images/fir124.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "341/323/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir125",
+  "set": "fir",
+  "source": "Baguiati PS521-19__1.jpg",
+  "path": "loc_test/run/images/fir125.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati"
+   ],
+   "year": [
+    "2019"
+   ],
+   "statutes": [
+    "341/323/325/506/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir126",
+  "set": "fir",
+  "source": "Bidhannagar South PSBDN-SOUTH-0146-2017-7844__1.jpg",
+  "path": "loc_test/run/images/fir126.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar South",
+    "Bidhannagar South",
+    "Bidhannagar South"
+   ],
+   "year": [
+    "2017",
+    "2017"
+   ],
+   "statutes": [
+    "341/323/427/506/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir127",
+  "set": "fir",
+  "source": "Bidhannagar South PSBDN-SOUTH-0139-2017-3674__1.jpg",
+  "path": "loc_test/run/images/fir127.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar South"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "419/468/471 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir128",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0025-2017-5144__1.jpg",
+  "path": "loc_test/run/images/fir128.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "341/323/279/338/186/322/506 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir129",
+  "set": "fir",
+  "source": "Bidhannagar South PSBDN-SOUTH-0130-2017-5777__1.jpg",
+  "path": "loc_test/run/images/fir129.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar South"
+   ],
+   "year": [
+    "2017",
+    "2017"
+   ],
+   "statutes": [
+    "380 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir130",
+  "set": "fir",
+  "source": "Cyber-Crime PS45-20__1.jpg",
+  "path": "loc_test/run/images/fir130.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Cyber-Crime",
+    "Cyber-Crime"
+   ],
+   "year": [
+    "2020"
+   ],
+   "statutes": [
+    "419/420/120B Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir131",
+  "set": "fir",
+  "source": "Baguiati PS514-18__1.jpg",
+  "path": "loc_test/run/images/fir131.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "135(I)(A) Of Electricity Act, 2003"
+   ]
+  }
+ },
+ {
+  "id": "fir132",
+  "set": "fir",
+  "source": "Baguiati PS512-18__1.jpg",
+  "path": "loc_test/run/images/fir132.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati",
+    "Baguiati"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "379 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir133",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0052-2018-3609__1.jpg",
+  "path": "loc_test/run/images/fir133.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "323/498A/406/120B Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir134",
+  "set": "fir",
+  "source": "Bidhannagar South PSBDN-SOUTH-0122-2017-2304__1.jpg",
+  "path": "loc_test/run/images/fir134.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar South"
+   ],
+   "year": [
+    "2017",
+    "2017"
+   ],
+   "statutes": [
+    "431/379/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir135",
+  "set": "fir",
+  "source": "Baguiati PS523-19__1.jpg",
+  "path": "loc_test/run/images/fir135.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati"
+   ],
+   "year": [
+    "2019"
+   ],
+   "statutes": [
+    "498A Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir136",
+  "set": "fir",
+  "source": "Baguiati PS538-18__1.jpg",
+  "path": "loc_test/run/images/fir136.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "420/120B/506 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir137",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0053-2017-2737__1.jpg",
+  "path": "loc_test/run/images/fir137.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "420/406/120B Ipc",
+    "420/406/120B Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir138",
+  "set": "fir",
+  "source": "Bidhannagar South PSBDN-SOUTH-0135-2017-2524__1.jpg",
+  "path": "loc_test/run/images/fir138.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar South",
+    "Bidhannagar South"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "419/420/120B/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir139",
+  "set": "fir",
+  "source": "Baguiati PS539-18__1.jpg",
+  "path": "loc_test/run/images/fir139.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "135 (I)(A )Electricity Act 2003"
+   ]
+  }
+ },
+ {
+  "id": "fir140",
+  "set": "fir",
+  "source": "Baguiati PS519-18__1.jpg",
+  "path": "loc_test/run/images/fir140.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Baguiati"
+   ],
+   "year": [
+    "2018"
+   ],
+   "statutes": [
+    "379/323/427/448/506 Ipc",
+    "379/323/427/448/506 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir141",
+  "set": "fir",
+  "source": "Bidhannagar South PSBDN-SOUTH-0144-2017-4861__1.jpg",
+  "path": "loc_test/run/images/fir141.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar South"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "279/338 Ipc",
+    "279/338 Ipc",
+    "279/338 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir142",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0011-2017-4014__1.jpg",
+  "path": "loc_test/run/images/fir142.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport",
+    "Airport"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "420/406/323/379/506/34 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir143",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0028-2017-3873__1.jpg",
+  "path": "loc_test/run/images/fir143.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "279/338 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir144",
+  "set": "fir",
+  "source": "Bidhannagar North PSBDN-NORTH-0214-2017-2568__1.jpg",
+  "path": "loc_test/run/images/fir144.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Bidhannagar North",
+    "Bidhannagar North"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "406/420/506 Ipc"
+   ]
+  }
+ },
+ {
+  "id": "fir145",
+  "set": "fir",
+  "source": "Airport PSAIRPORT-0038-2017-3070__1.jpg",
+  "path": "loc_test/run/images/fir145.png",
+  "size": [
+   740,
+   1180
+  ],
+  "gold": {
+   "station": [
+    "Airport",
+    "Airport"
+   ],
+   "year": [
+    "2017"
+   ],
+   "statutes": [
+    "341/326/307 Ipc"
+   ]
+  }
+ }
+]

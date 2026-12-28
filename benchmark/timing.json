@@ -1,0 +1,240 @@
+{
+ "0": {
+  "memory": [
+   7.3,
+   8.2
+  ],
+  "pages": [
+   {
+    "doc": "own/own01_fir.jpg",
+    "seconds": {
+     "top": 6.23,
+     "action": 4.15,
+     "topz": 3.92,
+     "actz": 3.36,
+     "topcopy": 25.1,
+     "actcopy": 14.9
+    },
+    "total": 57.7
+   },
+   {
+    "doc": "own/own05_fir.jpg",
+    "seconds": {
+     "top": 6.7,
+     "action": 4.41,
+     "topz": 4.3,
+     "actz": 3.38,
+     "topcopy": 23.65,
+     "actcopy": 16.46
+    },
+    "total": 58.9
+   },
+   {
+    "doc": "own/own09_fir.jpg",
+    "seconds": {
+     "top": 6.72,
+     "action": 4.24,
+     "topz": 4.08,
+     "actz": 3.38,
+     "topcopy": 26.13,
+     "actcopy": 16.05
+    },
+    "total": 60.6
+   },
+   {
+    "doc": "own/own11_fir.jpg",
+    "seconds": {
+     "top": 6.47,
+     "action": 4.25,
+     "topz": 4.15,
+     "actz": 3.08,
+     "topcopy": 25.98,
+     "actcopy": 16.54
+    },
+    "total": 60.5
+   },
+   {
+    "doc": "own/own13_fir.jpg",
+    "seconds": {
+     "top": 6.72,
+     "action": 4.25,
+     "topz": 4.15,
+     "actz": 3.38,
+     "topcopy": 19.82,
+     "actcopy": 15.01
+    },
+    "total": 53.3
+   },
+   {
+    "doc": "own/own14_fir.jpg",
+    "seconds": {
+     "top": 6.4,
+     "action": 3.95,
+     "topz": 4.0,
+     "actz": 3.09,
+     "topcopy": 25.87,
+     "actcopy": 16.12
+    },
+    "total": 59.4
+   }
+  ]
+ },
+ "8": {
+  "memory": [
+   9.1
+  ],
+  "pages": [
+   {
+    "doc": "own/own01_fir.jpg",
+    "seconds": {
+     "top": 7.13,
+     "action": 3.72,
+     "topz": 3.98,
+     "actz": 3.5,
+     "topcopy": 24.7,
+     "actcopy": 19.06
+    },
+    "total": 62.1
+   },
+   {
+    "doc": "own/own05_fir.jpg",
+    "seconds": {
+     "top": 7.6,
+     "action": 4.38,
+     "topz": 3.96,
+     "actz": 3.06,
+     "topcopy": 34.77,
+     "actcopy": 21.27
+    },
+    "total": 75.0
+   },
+   {
+    "doc": "own/own09_fir.jpg",
+    "seconds": {
+     "top": 7.61,
+     "action": 4.21,
+     "topz": 4.12,
+     "actz": 3.52,
+     "topcopy": 34.69,
+     "actcopy": 19.74
+    },
+    "total": 73.9
+   },
+   {
+    "doc": "own/own11_fir.jpg",
+    "seconds": {
+     "top": 7.31,
+     "action": 4.3,
+     "topz": 3.77,
+     "actz": 3.07,
+     "topcopy": 34.41,
+     "actcopy": 21.38
+    },
+    "total": 74.2
+   },
+   {
+    "doc": "own/own13_fir.jpg",
+    "seconds": {
+     "top": 7.65,
+     "action": 4.22,
+     "topz": 3.79,
+     "actz": 3.52,
+     "topcopy": 23.07,
+     "actcopy": 19.27
+    },
+    "total": 61.5
+   },
+   {
+    "doc": "own/own14_fir.jpg",
+    "seconds": {
+     "top": 7.21,
+     "action": 3.71,
+     "topz": 4.02,
+     "actz": 3.54,
+     "topcopy": 36.11,
+     "actcopy": 20.73
+    },
+    "total": 75.3
+   }
+  ]
+ },
+ "4": {
+  "memory": [
+   6.2
+  ],
+  "pages": [
+   {
+    "doc": "own/own01_fir.jpg",
+    "seconds": {
+     "top": 5.87,
+     "action": 4.13,
+     "topz": 3.86,
+     "actz": 3.31,
+     "topcopy": 20.33,
+     "actcopy": 12.27
+    },
+    "total": 49.8
+   },
+   {
+    "doc": "own/own05_fir.jpg",
+    "seconds": {
+     "top": 6.06,
+     "action": 4.55,
+     "topz": 4.14,
+     "actz": 3.34,
+     "topcopy": 19.5,
+     "actcopy": 13.98
+    },
+    "total": 51.6
+   },
+   {
+    "doc": "own/own09_fir.jpg",
+    "seconds": {
+     "top": 6.11,
+     "action": 4.15,
+     "topz": 3.92,
+     "actz": 3.32,
+     "topcopy": 18.92,
+     "actcopy": 12.36
+    },
+    "total": 48.8
+   },
+   {
+    "doc": "own/own11_fir.jpg",
+    "seconds": {
+     "top": 6.09,
+     "action": 4.16,
+     "topz": 4.02,
+     "actz": 3.33,
+     "topcopy": 20.95,
+     "actcopy": 13.78
+    },
+    "total": 52.3
+   },
+   {
+    "doc": "own/own13_fir.jpg",
+    "seconds": {
+     "top": 6.12,
+     "action": 4.21,
+     "topz": 4.01,
+     "actz": 3.34,
+     "topcopy": 15.98,
+     "actcopy": 12.58
+    },
+    "total": 46.2
+   },
+   {
+    "doc": "own/own14_fir.jpg",
+    "seconds": {
+     "top": 5.85,
+     "action": 3.94,
+     "topz": 3.88,
+     "actz": 3.33,
+     "topcopy": 20.71,
+     "actcopy": 13.72
+    },
+    "total": 51.4
+   }
+  ]
+ }
+}

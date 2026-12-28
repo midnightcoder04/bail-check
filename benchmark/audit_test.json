@@ -1,0 +1,1704 @@
+{
+ "Airport PSAIRPORT-0050-2018-3683__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "323",
+   "326",
+   "307"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2018"
+ },
+ "Airport PSAIRPORT-0022-2017-4797__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "498A",
+   "406"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2017"
+ },
+ "Airport PSAIRPORT-0034-2017-1907__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "279",
+   "338",
+   "427"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2017"
+ },
+ "Baguiati PS525-18__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "420",
+   "406"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2018"
+ },
+ "Baguiati PS527-18__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "420",
+   "406",
+   "468",
+   "471",
+   "120B"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2018"
+ },
+ "Bidhannagar South PSBDN-SOUTH-0127-2017-5323__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "498A",
+   "506",
+   "324",
+   "406"
+  ],
+  "other": [
+   "3",
+   "4"
+  ],
+  "station": "Bidhannagar South",
+  "year": "2017"
+ },
+ "Bidhannagar South PSBDN-SOUTH-0109-2017-2365__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "279",
+   "338",
+   "427"
+  ],
+  "other": [],
+  "station": "Bidhannagar South",
+  "year": "2017"
+ },
+ "Electronics Complex PS9-21__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "498A",
+   "307",
+   "325",
+   "506"
+  ],
+  "other": [],
+  "station": "Electronics Complex",
+  "year": "2021"
+ },
+ "Bidhannagar South PSBDN-SOUTH-0142-2017-4460__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "406",
+   "420",
+   "506",
+   "120B"
+  ],
+  "other": [],
+  "station": "Bidhannagar South",
+  "year": "2017"
+ },
+ "Cyber-Crime PS41-20__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "419",
+   "420",
+   "120B",
+   "34"
+  ],
+  "other": [],
+  "station": "Cyber-Crime",
+  "year": "2020"
+ },
+ "Airport PSAIRPORT-0046-2018-2859__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "420",
+   "406"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2018"
+ },
+ "Baguiati PS501-19__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "341",
+   "325",
+   "506",
+   "34"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2019"
+ },
+ "Bidhannagar South PSBDN-SOUTH-0134-2017-9877__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "498A",
+   "406",
+   "323",
+   "506",
+   "34"
+  ],
+  "other": [
+   "3",
+   "4"
+  ],
+  "station": "Bidhannagar South",
+  "year": "2017"
+ },
+ "Airport PSAIRPORT-0031-2018-3685__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "420",
+   "406"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2018"
+ },
+ "Airport PSAIRPORT-0046-2017-4970__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "20"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2017"
+ },
+ "Cyber-Crime PS44-20__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "406",
+   "419",
+   "420",
+   "120B"
+  ],
+  "other": [],
+  "station": "Cyber-Crime",
+  "year": "2020"
+ },
+ "Bidhannagar North PSBDN-NORTH-0240-2017-1911__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "326"
+  ],
+  "other": [],
+  "station": "Bidhannagar North",
+  "year": "2017"
+ },
+ "Bidhannagar South PSBDN-SOUTH-0137-2017-2921__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "498A",
+   "306",
+   "34"
+  ],
+  "other": [
+   "4"
+  ],
+  "station": "Bidhannagar South",
+  "year": "2017"
+ },
+ "Bidhannagar North PSBDN-NORTH-0201-2017-4187__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "406",
+   "420",
+   "467",
+   "468",
+   "471",
+   "120B"
+  ],
+  "other": [],
+  "station": "Bidhannagar North",
+  "year": "2017"
+ },
+ "Electronics Complex PS16-22__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "188",
+   "269",
+   "270",
+   "271"
+  ],
+  "other": [
+   "51"
+  ],
+  "station": "Electronics Complex",
+  "year": "2022"
+ },
+ "Baguiati PS502-19__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "341",
+   "186",
+   "506"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2019"
+ },
+ "Baguiati PS510-19__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "420",
+   "406",
+   "408",
+   "409"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2019"
+ },
+ "NSCBI Airport PSNSCBI-AIRPORT-0012-2017-1812__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "465",
+   "468",
+   "471"
+  ],
+  "other": [
+   "12",
+   "13",
+   "14"
+  ],
+  "station": "NSCBI Airport",
+  "year": "2017"
+ },
+ "Bidhannagar North PSBDN-NORTH-0203-2017-4270__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "363",
+   "365"
+  ],
+  "other": [],
+  "station": "Bidhannagar North",
+  "year": "2017"
+ },
+ "Bidhannagar South PSBDN-SOUTH-0128-2017-5391__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "279",
+   "338"
+  ],
+  "other": [],
+  "station": "Bidhannagar South",
+  "year": "2017"
+ },
+ "Bidhannagar North PSBDN-NORTH-0205-2017-1730__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "279",
+   "337",
+   "338"
+  ],
+  "other": [],
+  "station": "Bidhannagar North",
+  "year": "2017"
+ },
+ "Bidhannagar South PSBDN-SOUTH-0115-2017-5789__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "379"
+  ],
+  "other": [],
+  "station": "Bidhannagar South",
+  "year": "2017"
+ },
+ "Bidhannagar North PSBDN-NORTH-0202-2017-4251__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "135"
+  ],
+  "other": [],
+  "station": "Bidhannagar North",
+  "year": "2017"
+ },
+ "Bidhannagar South PSBDN-SOUTH-0138-2017-3231__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "392"
+  ],
+  "other": [],
+  "station": "Bidhannagar South",
+  "year": "2017"
+ },
+ "Cyber-Crime PS51-21__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "419",
+   "420",
+   "120B"
+  ],
+  "other": [],
+  "station": "Cyber-Crime",
+  "year": "2021"
+ },
+ "Cyber-Crime PS47-20__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "419",
+   "420",
+   "120B"
+  ],
+  "other": [],
+  "station": "Cyber-Crime",
+  "year": "2020"
+ },
+ "Airport PSAIRPORT-0043-2017-3250__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "114",
+   "116",
+   "341",
+   "323",
+   "352",
+   "386",
+   "448",
+   "427",
+   "379",
+   "506",
+   "120B"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2017"
+ },
+ "Bidhannagar South PSBDN-SOUTH-0113-2017-5336__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "379",
+   "427",
+   "34"
+  ],
+  "other": [],
+  "station": "Bidhannagar South",
+  "year": "2017"
+ },
+ "Baguiati PS504-18__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "420",
+   "406",
+   "34"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2018"
+ },
+ "Baguiati PS508-19__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "498A",
+   "306"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2019"
+ },
+ "Airport PSAIRPORT-0047-2018-3672__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "451",
+   "323",
+   "324",
+   "327",
+   "380",
+   "506",
+   "120B",
+   "34"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2018"
+ },
+ "Airport PSAIRPORT-0018-2018-9649__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "379"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2018"
+ },
+ "Airport PSAIRPORT-0020-2017-4612__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "14"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2017"
+ },
+ "Bidhannagar South PSBDN-SOUTH-0105-2017-1202__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "135"
+  ],
+  "other": [],
+  "station": "Bidhannagar South",
+  "year": "2017"
+ },
+ "Baguiati PS532-18__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "147",
+   "323",
+   "427",
+   "504",
+   "506",
+   "34"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2018"
+ },
+ "Baguiati PS520-18__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "498A",
+   "406",
+   "34"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2018"
+ },
+ "Bidhannagar North PSBDN-NORTH-0230-2017-5923__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "279",
+   "338"
+  ],
+  "other": [],
+  "station": "Bidhannagar North",
+  "year": "2017"
+ },
+ "Electronics Complex PS8-21__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "341",
+   "325",
+   "307",
+   "506",
+   "34"
+  ],
+  "other": [
+   "25",
+   "27"
+  ],
+  "station": "Electronics Complex",
+  "year": "2021"
+ },
+ "Baguiati PS512-19__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "498A",
+   "323",
+   "506",
+   "34"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2019"
+ },
+ "Baguiati PS515-18__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "498A",
+   "406",
+   "34"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2018"
+ },
+ "Bidhannagar South PSBDN-SOUTH-0117-2017-7825__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "498A",
+   "323",
+   "506",
+   "34"
+  ],
+  "other": [],
+  "station": "Bidhannagar South",
+  "year": "2017"
+ },
+ "Baguiati PS518-19__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "341",
+   "506",
+   "323",
+   "325",
+   "379",
+   "307",
+   "34"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2019"
+ },
+ "Bidhannagar North PSBDN-NORTH-0237-2017-8509__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "498A",
+   "406"
+  ],
+  "other": [
+   "4"
+  ],
+  "station": "Bidhannagar North",
+  "year": "2017"
+ },
+ "Baguiati PS536-18__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "21",
+   "29"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2018"
+ },
+ "Bidhannagar North PSBDN-NORTH-0207-2017-1747__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "279",
+   "304"
+  ],
+  "other": [],
+  "station": "Bidhannagar North",
+  "year": "2017"
+ },
+ "Bidhannagar North PSBDN-NORTH-0239-2017-1973__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "363",
+   "365"
+  ],
+  "other": [],
+  "station": "Bidhannagar North",
+  "year": "2017"
+ },
+ "Bidhannagar South PSBDN-SOUTH-0104-2017-1191__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "381"
+  ],
+  "other": [],
+  "station": "Bidhannagar South",
+  "year": "2017"
+ },
+ "Bidhannagar North PSBDN-NORTH-0245-2017-4850__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "186",
+   "332",
+   "353",
+   "506"
+  ],
+  "other": [],
+  "station": "Bidhannagar North",
+  "year": "2017"
+ },
+ "Airport PSAIRPORT-0044-2018-1206__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "379"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2018"
+ },
+ "Bidhannagar South PSBDN-SOUTH-0141-2017-4466__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "325",
+   "364",
+   "365",
+   "382",
+   "506"
+  ],
+  "other": [],
+  "station": "Bidhannagar South",
+  "year": "2017"
+ },
+ "Bidhannagar South PSBDN-SOUTH-0101-2017-5779__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "406",
+   "420",
+   "467",
+   "34"
+  ],
+  "other": [],
+  "station": "Bidhannagar South",
+  "year": "2017"
+ },
+ "Bidhannagar North PSBDN-NORTH-0218-2017-3621__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "381",
+   "120B"
+  ],
+  "other": [],
+  "station": "Bidhannagar North",
+  "year": "2017"
+ },
+ "Baguiati PS500-19__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "420",
+   "406",
+   "506"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2019"
+ },
+ "Baguiati PS540-18__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "135"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2018"
+ },
+ "Bidhannagar North PSBDN-NORTH-0221-2017-5340__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "285",
+   "286",
+   "188"
+  ],
+  "other": [
+   "24"
+  ],
+  "station": "Bidhannagar North",
+  "year": "2017"
+ },
+ "Airport PSAIRPORT-0037-2017-2758__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "341",
+   "325",
+   "34"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2017"
+ },
+ "Baguiati PS506-19__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "342",
+   "34"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2019"
+ },
+ "Baguiati PS507-19__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "302",
+   "201"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2019"
+ },
+ "Baguiati PS542-18__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "304"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2018"
+ },
+ "Electronics Complex PS10-22__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "341",
+   "279",
+   "338",
+   "195A",
+   "506"
+  ],
+  "other": [],
+  "station": "Electronics Complex",
+  "year": "2022"
+ },
+ "Baguiati PS509-18__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "363",
+   "365",
+   "34"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2018"
+ },
+ "Airport PSAIRPORT-0045-2018-3130__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "498A",
+   "324",
+   "307"
+  ],
+  "other": [
+   "3",
+   "4"
+  ],
+  "station": "Airport",
+  "year": "2018"
+ },
+ "Cyber-Crime PS64-21__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "419",
+   "420",
+   "120B"
+  ],
+  "other": [],
+  "station": "Cyber-Crime",
+  "year": "2021"
+ },
+ "Cyber-Crime PS40-20__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "468",
+   "469",
+   "471",
+   "419",
+   "420",
+   "120B",
+   "34"
+  ],
+  "other": [
+   "102",
+   "103"
+  ],
+  "station": "Cyber-Crime",
+  "year": "2020"
+ },
+ "Baguiati PS520-19__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "279",
+   "338",
+   "427"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2017"
+ },
+ "Airport PSAIRPORT-0009-2018-3628__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "420",
+   "406",
+   "120B"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2018"
+ },
+ "Bidhannagar South PSBDN-SOUTH-0100-2017-4941__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "419",
+   "420",
+   "467",
+   "468",
+   "471",
+   "120B"
+  ],
+  "other": [],
+  "station": "Bidhannagar South",
+  "year": "2017"
+ },
+ "Bidhannagar North PSBDN-NORTH-0243-2017-4780__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "166",
+   "325",
+   "506",
+   "34"
+  ],
+  "other": [
+   "23"
+  ],
+  "station": "Bidhannagar North",
+  "year": "2017"
+ },
+ "Bidhannagar North PSBDN-NORTH-0210-2017-2578__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "323",
+   "325",
+   "34"
+  ],
+  "other": [],
+  "station": "Bidhannagar North",
+  "year": "2017"
+ },
+ "Cyber-Crime PS54-21__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "419",
+   "420",
+   "120B"
+  ],
+  "other": [],
+  "station": "Cyber-Crime",
+  "year": "2021"
+ },
+ "Airport PSAIRPORT-0043-2018-3085__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "279",
+   "338",
+   "427"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2018"
+ },
+ "Airport PSAIRPORT-0041-2018-3121__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "279",
+   "338",
+   "427"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2018"
+ },
+ "Airport PSAIRPORT-0016-2017-4225__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "135"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2017"
+ },
+ "Bidhannagar North PSBDN-NORTH-0246-2017-2293__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "420",
+   "465",
+   "467",
+   "468",
+   "471",
+   "120B"
+  ],
+  "other": [],
+  "station": "Bidhannagar North",
+  "year": "2017"
+ },
+ "Airport PSAIRPORT-0033-2018-3668__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "420",
+   "468",
+   "471",
+   "120B"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2018"
+ },
+ "Cyber-Crime PS58-21__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "420",
+   "384",
+   "506",
+   "120B"
+  ],
+  "other": [],
+  "station": "Cyber-Crime",
+  "year": "2021"
+ },
+ "Electronics Complex PS13-22__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "188",
+   "269",
+   "270",
+   "271"
+  ],
+  "other": [
+   "51"
+  ],
+  "station": "Electronics Complex",
+  "year": "2022"
+ },
+ "Airport PSAIRPORT-0040-2018-3130__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "342",
+   "374",
+   "506"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2018"
+ },
+ "Airport PSAIRPORT-0017-2018-6685__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "420",
+   "406",
+   "34"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2018"
+ },
+ "Baguiati PS504-19__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "341",
+   "325",
+   "506",
+   "34"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2019"
+ },
+ "Cyber-Crime PS57-21__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "419",
+   "420",
+   "120B"
+  ],
+  "other": [],
+  "station": "Cyber-Crime",
+  "year": "2021"
+ },
+ "Bidhannagar North PSBDN-NORTH-0226-2017-5903__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "143",
+   "145",
+   "283"
+  ],
+  "other": [],
+  "station": "Bidhannagar North",
+  "year": "2017"
+ },
+ "Electronics Complex PS12-22__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "188",
+   "269",
+   "270",
+   "271"
+  ],
+  "other": [
+   "51"
+  ],
+  "station": "Electronics Complex",
+  "year": "2022"
+ },
+ "Baguiati PS544-18__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "420",
+   "406"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2018"
+ },
+ "Bidhannagar North PSBDN-NORTH-0231-2017-5927__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "420",
+   "406"
+  ],
+  "other": [],
+  "station": "Bidhannagar North",
+  "year": "2017"
+ },
+ "Bidhannagar South PSBDN-SOUTH-0106-2017-1612__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "279",
+   "338",
+   "427"
+  ],
+  "other": [],
+  "station": "Bidhannagar South",
+  "year": "2017"
+ },
+ "Airport PSAIRPORT-0023-2018-2380__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "279",
+   "337",
+   "338",
+   "427"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2018"
+ },
+ "Bidhannagar South PSBDN-SOUTH-0119-2017-8072__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "504",
+   "406",
+   "379",
+   "408",
+   "384",
+   "385",
+   "386",
+   "387",
+   "506",
+   "120B",
+   "34"
+  ],
+  "other": [],
+  "station": "Bidhannagar South",
+  "year": "2017"
+ },
+ "Baguiati PS511-19__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "420",
+   "406",
+   "384",
+   "408",
+   "409",
+   "120B"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2019"
+ },
+ "Airport PSAIRPORT-0032-2018-3668__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "323",
+   "324",
+   "325",
+   "319",
+   "441",
+   "379",
+   "506"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2018"
+ },
+ "Bidhannagar South PSBDN-SOUTH-0111-2017-3455__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "279",
+   "338"
+  ],
+  "other": [],
+  "station": "Bidhannagar South",
+  "year": "2017"
+ },
+ "Baguiati PS534-18__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "341",
+   "323",
+   "506"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2018"
+ },
+ "Baguiati PS543-18__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "420",
+   "406"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2018"
+ },
+ "Airport PSAIRPORT-0036-2018-3858__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "341",
+   "324",
+   "307",
+   "120B",
+   "34"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2018"
+ },
+ "Bidhannagar North PSBDN-NORTH-0242-2017-4759__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "143",
+   "186",
+   "188",
+   "323",
+   "325",
+   "353",
+   "307",
+   "427",
+   "506",
+   "120B"
+  ],
+  "other": [
+   "3",
+   "8",
+   "9"
+  ],
+  "station": "Bidhannagar North",
+  "year": "2017"
+ },
+ "Baguiati PS510-18__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "420",
+   "406",
+   "120B"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2018"
+ },
+ "Bidhannagar North PSBDN-NORTH-0219-2017-3662__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "341",
+   "323",
+   "325"
+  ],
+  "other": [],
+  "station": "Bidhannagar North",
+  "year": "2017"
+ },
+ "Baguiati PS519-19__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "420",
+   "406",
+   "467",
+   "468",
+   "471",
+   "120B"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2019"
+ },
+ "Airport PSAIRPORT-0021-2018-2312__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "341",
+   "323",
+   "325",
+   "506",
+   "34"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2018"
+ },
+ "Baguiati PS501-18__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "420",
+   "406"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2018"
+ },
+ "Airport PSAIRPORT-0042-2018-3079__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "399",
+   "402"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2018"
+ },
+ "Bidhannagar South PSBDN-SOUTH-0131-2017-5735__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "399",
+   "402"
+  ],
+  "other": [],
+  "station": "Bidhannagar South",
+  "year": "2017"
+ },
+ "Baguiati PS517-19__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "341",
+   "506",
+   "34"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2019"
+ },
+ "Baguiati PS530-18__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "279",
+   "338",
+   "427",
+   "186",
+   "353",
+   "332",
+   "333",
+   "325",
+   "307",
+   "34"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2018"
+ },
+ "Bidhannagar North PSBDN-NORTH-0215-2017-2477__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "381"
+  ],
+  "other": [],
+  "station": "Bidhannagar North",
+  "year": "2017"
+ },
+ "Airport PSAIRPORT-0048-2018-3695__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "135"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2018"
+ },
+ "Baguiati PS533-18__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "448",
+   "323",
+   "325",
+   "506",
+   "34"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2018"
+ },
+ "Bidhannagar North PSBDN-NORTH-0212-2017-2522__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "279",
+   "337",
+   "338"
+  ],
+  "other": [],
+  "station": "Bidhannagar North",
+  "year": "2017"
+ },
+ "Baguiati PS537-18__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "341",
+   "325",
+   "379",
+   "506",
+   "34"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2018"
+ },
+ "Baguiati PS505-18__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "341",
+   "323",
+   "427",
+   "506",
+   "34"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2018"
+ },
+ "Baguiati PS522-19__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "341",
+   "323",
+   "325",
+   "506",
+   "34"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2019"
+ },
+ "Baguiati PS521-18__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "135"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2018"
+ },
+ "Airport PSAIRPORT-0048-2017-2735__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "279",
+   "338"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2017"
+ },
+ "Baguiati PS506-18__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "188"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2018"
+ },
+ "Bidhannagar North PSBDN-NORTH-0233-2017-5916__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "135"
+  ],
+  "other": [],
+  "station": "Bidhannagar North",
+  "year": "2017"
+ },
+ "Baguiati PS549-18__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "341",
+   "325",
+   "506",
+   "34"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2018"
+ },
+ "Electronics Complex PS11-22__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "188",
+   "269",
+   "270",
+   "271"
+  ],
+  "other": [
+   "51"
+  ],
+  "station": "Electronics Complex",
+  "year": "2022"
+ },
+ "Baguiati PS509-19__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "341",
+   "323",
+   "325",
+   "506",
+   "379",
+   "34"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2019"
+ },
+ "Airport PSAIRPORT-0022-2018-2306__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "341",
+   "323",
+   "325",
+   "506",
+   "34"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2018"
+ },
+ "Baguiati PS516-18__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "341",
+   "323",
+   "34"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2018"
+ },
+ "Baguiati PS521-19__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "341",
+   "323",
+   "325",
+   "506",
+   "34"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2019"
+ },
+ "Bidhannagar South PSBDN-SOUTH-0146-2017-7844__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "341",
+   "323",
+   "427",
+   "506",
+   "34"
+  ],
+  "other": [],
+  "station": "Bidhannagar South",
+  "year": "2017"
+ },
+ "Bidhannagar South PSBDN-SOUTH-0139-2017-3674__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "419",
+   "468",
+   "471"
+  ],
+  "other": [],
+  "station": "Bidhannagar South",
+  "year": "2017"
+ },
+ "Airport PSAIRPORT-0025-2017-5144__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "341",
+   "323",
+   "279",
+   "338",
+   "186",
+   "333",
+   "506"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2017"
+ },
+ "Bidhannagar South PSBDN-SOUTH-0130-2017-5777__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "380"
+  ],
+  "other": [],
+  "station": "Bidhannagar South",
+  "year": "2017"
+ },
+ "Cyber-Crime PS45-20__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "419",
+   "420",
+   "120B"
+  ],
+  "other": [],
+  "station": "Cyber-Crime",
+  "year": "2020"
+ },
+ "Baguiati PS514-18__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "135"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2018"
+ },
+ "Baguiati PS512-18__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "379"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2018"
+ },
+ "Airport PSAIRPORT-0052-2018-3609__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "323",
+   "498A",
+   "406",
+   "120B"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2018"
+ },
+ "Bidhannagar South PSBDN-SOUTH-0122-2017-2304__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "431",
+   "379",
+   "34"
+  ],
+  "other": [],
+  "station": "Bidhannagar South",
+  "year": "2017"
+ },
+ "Baguiati PS523-19__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "498A"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2019"
+ },
+ "Baguiati PS538-18__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "420",
+   "120B",
+   "506"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2018"
+ },
+ "Airport PSAIRPORT-0053-2017-2737__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "420",
+   "406",
+   "120B"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2017"
+ },
+ "Bidhannagar South PSBDN-SOUTH-0135-2017-2524__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "419",
+   "420",
+   "120B",
+   "34"
+  ],
+  "other": [],
+  "station": "Bidhannagar South",
+  "year": "2017"
+ },
+ "Baguiati PS539-18__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "135"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2018"
+ },
+ "Baguiati PS519-18__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "379",
+   "323",
+   "427",
+   "448",
+   "506"
+  ],
+  "other": [],
+  "station": "Baguiati",
+  "year": "2018"
+ },
+ "Bidhannagar South PSBDN-SOUTH-0144-2017-4861__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "279",
+   "338"
+  ],
+  "other": [],
+  "station": "Bidhannagar South",
+  "year": "2017"
+ },
+ "Airport PSAIRPORT-0011-2017-4014__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "420",
+   "406",
+   "323",
+   "379",
+   "506",
+   "34"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2017"
+ },
+ "Airport PSAIRPORT-0028-2017-3873__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "279",
+   "338"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2017"
+ },
+ "Bidhannagar North PSBDN-NORTH-0214-2017-2568__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "406",
+   "420",
+   "506"
+  ],
+  "other": [],
+  "station": "Bidhannagar North",
+  "year": "2017"
+ },
+ "Airport PSAIRPORT-0038-2017-3070__1.jpg": {
+  "exclude": false,
+  "ipc": [
+   "341",
+   "326",
+   "307"
+  ],
+  "other": [],
+  "station": "Airport",
+  "year": "2017"
+ }
+}

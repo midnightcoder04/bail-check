@@ -1,0 +1,381 @@
+[
+ {
+  "id": "case7",
+  "title": "Sub-section left out",
+  "about": "The report says 5(1). The order says only 5.",
+  "fir": "case7_fir.jpg",
+  "order": "case7_order.jpg",
+  "fault": "part",
+  "law": "UP Act",
+  "truth": {
+   "fir": {
+    "station": "Rajarhat",
+    "year": "2023",
+    "case_no": "246",
+    "sections": [
+     "3",
+     "5(1)"
+    ]
+   },
+   "written": {
+    "station": "Rajarhat",
+    "year": "2023",
+    "case_no": "246",
+    "sections": [
+     "3",
+     "5(1)"
+    ]
+   },
+   "order": {
+    "station": "Rajarhat",
+    "year": "2023",
+    "case_no": "246",
+    "sections": [
+     "3",
+     "5"
+    ],
+    "bond": 10000,
+    "sureties": 1,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "case8",
+  "title": "Real handwriting",
+  "about": "Written by a person, not a font. The order skips section 506.",
+  "fir": "case8_fir.jpg",
+  "order": "case8_order.jpg",
+  "fault": "miss",
+  "special": null,
+  "truth": {
+   "fir": {
+    "station": "Lake Town",
+    "year": "2021",
+    "case_no": "86",
+    "sections": [
+     "341",
+     "323",
+     "506",
+     "34"
+    ]
+   },
+   "written": {
+    "station": "Lake Town",
+    "year": "2021",
+    "case_no": "86",
+    "sections": [
+     "341",
+     "323",
+     "506",
+     "34"
+    ]
+   },
+   "order": {
+    "station": "Lake Town",
+    "year": "2021",
+    "case_no": "86",
+    "sections": [
+     "341",
+     "323",
+     "34"
+    ],
+    "bond": 7000,
+    "sureties": 1,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "case1",
+  "title": "One offence left out",
+  "about": "The report lists sections 379, 411 and 34. The order skips 411.",
+  "fir": "case1_fir.jpg",
+  "order": "case1_order.jpg",
+  "fault": "miss",
+  "truth": {
+   "fir": {
+    "station": "Lake Town",
+    "year": "2019",
+    "case_no": "214",
+    "sections": [
+     "379",
+     "411",
+     "34"
+    ]
+   },
+   "written": {
+    "station": "Lake Town",
+    "year": "2019",
+    "case_no": "214",
+    "sections": [
+     "379",
+     "411",
+     "34"
+    ]
+   },
+   "order": {
+    "station": "Lake Town",
+    "year": "2019",
+    "case_no": "214",
+    "sections": [
+     "379",
+     "34"
+    ],
+    "bond": 10000,
+    "sureties": 1,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "case3",
+  "title": "Wrong FIR number",
+  "about": "The report says 163. The order says 136.",
+  "fir": "case3_fir.jpg",
+  "order": "case3_order.jpg",
+  "fault": "number",
+  "truth": {
+   "fir": {
+    "station": "Electronics Complex",
+    "year": "2020",
+    "case_no": "163",
+    "sections": [
+     "420",
+     "406",
+     "120B"
+    ]
+   },
+   "written": {
+    "station": "Electronics Complex",
+    "year": "2020",
+    "case_no": "163",
+    "sections": [
+     "420",
+     "406",
+     "120B"
+    ]
+   },
+   "order": {
+    "station": "Electronics Complex",
+    "year": "2020",
+    "case_no": "136",
+    "sections": [
+     "420",
+     "406",
+     "120B"
+    ],
+    "bond": 20000,
+    "sureties": 2,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "case2",
+  "title": "Everything matches",
+  "about": "Both papers agree, so only the bond and surety are left.",
+  "fir": "case2_fir.jpg",
+  "order": "case2_order.jpg",
+  "fault": null,
+  "truth": {
+   "fir": {
+    "station": "Baguiati",
+    "year": "2018",
+    "case_no": "87",
+    "sections": [
+     "279",
+     "338",
+     "427"
+    ]
+   },
+   "written": {
+    "station": "Baguiati",
+    "year": "2018",
+    "case_no": "87",
+    "sections": [
+     "279",
+     "338",
+     "427"
+    ]
+   },
+   "order": {
+    "station": "Baguiati",
+    "year": "2018",
+    "case_no": "87",
+    "sections": [
+     "279",
+     "338",
+     "427"
+    ],
+    "bond": 5000,
+    "sureties": 1,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "case4",
+  "title": "Water damage",
+  "about": "The offence numbers on the report are destroyed.",
+  "fir": "case4_fir.jpg",
+  "order": "case4_order.jpg",
+  "fault": null,
+  "truth": {
+   "fir": {
+    "station": "Bidhannagar South",
+    "year": "2019",
+    "case_no": "58",
+    "sections": null
+   },
+   "written": {
+    "station": "Bidhannagar South",
+    "year": "2019",
+    "case_no": "58",
+    "sections": [
+     "341",
+     "323",
+     "506",
+     "34"
+    ]
+   },
+   "order": {
+    "station": "Bidhannagar South",
+    "year": "2019",
+    "case_no": "58",
+    "sections": [
+     "341",
+     "323",
+     "506",
+     "34"
+    ],
+    "bond": 10000,
+    "sureties": 1,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "case5",
+  "title": "Year left blank",
+  "about": "The officer never filled in the year.",
+  "fir": "case5_fir.jpg",
+  "order": "case5_order.jpg",
+  "fault": null,
+  "truth": {
+   "fir": {
+    "station": "Rajarhat",
+    "year": null,
+    "case_no": "302",
+    "sections": [
+     "380",
+     "457"
+    ]
+   },
+   "written": {
+    "station": "Rajarhat",
+    "year": "2017",
+    "case_no": "302",
+    "sections": [
+     "380",
+     "457"
+    ]
+   },
+   "order": {
+    "station": "Rajarhat",
+    "year": "2017",
+    "case_no": "302",
+    "sections": [
+     "380",
+     "457"
+    ],
+    "bond": 10000,
+    "sureties": 1,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ },
+ {
+  "id": "case6",
+  "title": "Long list, one missing",
+  "about": "Six offences in the report, five in the order.",
+  "fir": "case6_fir.jpg",
+  "order": "case6_order.jpg",
+  "fault": "miss",
+  "truth": {
+   "fir": {
+    "station": "Airport",
+    "year": "2018",
+    "case_no": "119",
+    "sections": [
+     "420",
+     "467",
+     "468",
+     "471",
+     "120B",
+     "34"
+    ]
+   },
+   "written": {
+    "station": "Airport",
+    "year": "2018",
+    "case_no": "119",
+    "sections": [
+     "420",
+     "467",
+     "468",
+     "471",
+     "120B",
+     "34"
+    ]
+   },
+   "order": {
+    "station": "Airport",
+    "year": "2018",
+    "case_no": "119",
+    "sections": [
+     "420",
+     "467",
+     "468",
+     "120B",
+     "34"
+    ],
+    "bond": 25000,
+    "sureties": 2,
+    "conditions": [
+     "The accused shall appear before the Investigating Officer once a week.",
+     "The accused shall not leave the district without permission of this Court.",
+     "The accused shall not contact or threaten any witness."
+    ]
+   }
+  }
+ }
+]
