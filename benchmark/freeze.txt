@@ -94,3 +94,6 @@ ccac6c8461b1ab462a104ff63046d0d8392d1b2bbe4622a67bae222a0f9b43c1  demo/release.p
 2026-12-28 21:28 IST screen layout and wording only; reading and scoring rules unchanged
 8345fbe25c1e1803febe5b406f4e35abcba00e7d13b858690a98a05b96a82511  demo/static/index.html
 087a4c5ae1f48c60d6d4a9e553bc2a66d5e3f6e54c36b0a6931439f9623c5b75  demo/reader.py
+
+2026-12-28 22:10 IST screen layout only; reading and scoring rules unchanged
+b000f603a3b87de6533272d043d76bdfbafa055c91142114ef7f4b00ccbb24fc  demo/static/index.html

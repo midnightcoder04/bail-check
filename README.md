@@ -2,7 +2,7 @@
 
 **Reads a handwritten police report and the bail order, and shows what could hold up release. It tells you when it is not sure.**
 
-In 2025 the Supreme Court of India ordered Rs 5 lakh in interim compensation for a man who stayed in jail 28 days after bail because a sub-section was missing from his release papers ([LiveLaw](https://www.livelaw.in/top-stories/supreme-court-slams-up-govt-for-not-releasing-prisoner-over-clerical-omission-in-bail-order-5-lakh-interim-compensation-295703)). A clerk can't catch an error that nobody flags. An advocate we asked agreed that this problem has happened in the past. Bail Check compares the police station, FIR number, year and offence sections on both papers, down to the sub-section, and drafts a request to correct the order.
+In 2025 the Supreme Court of India ordered Rs 5 lakh in interim compensation for a man who stayed in jail 28 days after bail because a sub-section was missing from his release papers ([LiveLaw](https://www.livelaw.in/top-stories/supreme-court-slams-up-govt-for-not-releasing-prisoner-over-clerical-omission-in-bail-order-5-lakh-interim-compensation-295703)). A clerk can't catch an error that nobody flags. Advocate Gaurav, who saw the result screen, agreed that this problem has happened in the past, and sees potential in it as part of a verification system that makes legal papers easy for ordinary people to understand and act on. Bail Check compares the police station, FIR number, year and offence sections on both papers, down to the sub-section, and drafts a request to correct the order.
 
 ![The app's result for a made-up case: section 506 is in the handwritten police report but missing from the bail order.](docs/app.jpg)
 
