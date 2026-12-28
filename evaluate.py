@@ -1,7 +1,7 @@
 """Scores Bail Check on a set of made-up papers with known answers.
   python evaluate.py                 score the saved readings of the own test set (no GPU)
   python evaluate.py --read          read every page again on this computer's GPUs, then score
-  options: --set DIR   --bits 8|4|0   --price 0.35 (US dollars per hour for the whole machine)   -v (list every miss)   --saved NAME (another file of saved readings in DIR)
+  options: --set DIR   --bits 8|4|0   --price 60 (rupees per hour for the whole machine)   -v (list every miss)   --saved NAME (another file of saved readings in DIR)
 Rules, fixed before any model read these pages:
   Baseline: Patram is asked once per page and every value it gives is believed.
   Bail Check: only accepted values are believed. The rest go to a person.
@@ -76,5 +76,5 @@ def main():
     w = {k: [src.data['answers'][c[k]].get('wall') for c in cases] for k in ('fir', 'order')}
     if all(x for v in w.values() for x in v):
         t = sum(map(sum, w.values())); pages = 2 * len(cases); med = lambda v: sorted(v)[len(v) // 2]; print(f"\nSpeed: {60 * pages / t:.2f} pages a minute, median {med(w['fir']):.0f} s per report and {med(w['order']):.0f} s per order")
-        if a.price: print(f'Cost: ${1000 * t / pages / 3600 * a.price:.2f} per 1,000 pages at ${a.price} an hour')
+        if a.price: print(f'Cost: Rs {1000 * t / pages / 3600 * a.price:,.0f} per 1,000 pages at Rs {a.price:g} an hour')
 if __name__ == '__main__': main()

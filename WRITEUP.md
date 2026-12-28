@@ -4,7 +4,7 @@ Patram Innovision Hackathon, Track 4 (Built for Bharat)
 
 ## Problem
 
-In 2025 the Supreme Court of India ordered Rs 5 lakh in interim compensation for a man held 28 days after bail because a sub-section was missing from his release papers ([LiveLaw](https://www.livelaw.in/top-stories/supreme-court-slams-up-govt-for-not-releasing-prisoner-over-clerical-omission-in-bail-order-5-lakh-interim-compensation-295703)). The bail order must match a police First Information Report (FIR) that is often handwritten. A clerk can't catch an error that nobody flags.
+In 2025 the Supreme Court of India ordered Rs 5 lakh in interim compensation for a man held 28 days after bail because a sub-section was missing from his release papers ([LiveLaw](https://www.livelaw.in/top-stories/supreme-court-slams-up-govt-for-not-releasing-prisoner-over-clerical-omission-in-bail-order-5-lakh-interim-compensation-295703)). The bail order must match a police First Information Report (FIR) that is often handwritten. A clerk can't catch an error that nobody flags. An advocate we asked agreed that this problem has happened in the past.
 
 Bail Check is for district legal aid offices. It reads both papers, compares police station, FIR number, year and offence sections, and drafts a correction request. Sureties and bail conditions keep far more people in jail than typing errors do, so it also lists what is still to be met.
 
@@ -72,9 +72,9 @@ On the BNS pages every value Bail Check accepted was right (96 of 96, against 85
 | Patram's time per report (median of 6 reports) | 59 s | 74 s | 51 s |
 | Memory once loaded | 15.5 GB, two cards | 9.1 GB | 6.2 GB |
 
-At 4-bit the real-handwriting set cost $21 per 1,000 pages, against $29 at 8-bit. One pair's difference is too small to say 4-bit reads better, and it got fewer section lists right on real reports.
+At 4-bit the real-handwriting set cost Rs 1,430 per 1,000 pages, against Rs 1,970 at 8-bit. One pair is too small a gap to call 4-bit better, and it got fewer section lists right on real reports.
 
-**Speed and cost**, whole pipeline on 2 x Tesla T4: about 0.5 pages a minute, or 3 to 3.5 minutes per report and 1 minute per order. At $0.89 an hour for the two cards and a small server, 1,000 pages cost $29 to $33.
+**Speed and cost**, whole pipeline on 2 x Tesla T4: about 0.5 pages a minute, or 3 to 3.5 minutes per report and 1 minute per order. 1,000 pages cost Rs 1,970 to Rs 2,220 before tax, or about Rs 2 a page. That uses Rs 30 an hour per T4, server included, at [E2E Networks](https://www.e2enetworks.com/pricing) in India (list price, 28 December 2026). One 24 GB card could cost less, but we haven't tested that.
 
 ## What failed
 
@@ -89,8 +89,8 @@ At 4-bit the real-handwriting set cost $21 per 1,000 pages, against $29 at 8-bit
 
 - We tested one form, from one police district, in English. Other forms need their own crops.
 - All bail orders are made up, since real ones aren't public. The new criminal law (BNS) was tested only on made-up pages.
-- One set uses script fonts. The other is a team member's handwriting, photographed and placed on blank forms digitally.
-- Early feedback on the result screen showed we had called the FIR number the "case number", which is a separate number given by the court. We renamed it, and a number the order doesn't label as the FIR or P.S. case number now goes to a person. Our test orders never listed both a court case number and an FIR number, so that rule is tested only on edited readings.
+- Two sets use script fonts. The third is a team member's handwriting, photographed and placed on blank forms digitally.
+- The advocate, who saw the result screen, told us we had called the FIR number the "case number", which is a separate number given by the court. We renamed it, and a number the order doesn't label as the FIR or P.S. case number now goes to a person. That rule is tested only on edited readings, because no test order had both numbers.
 - No legal aid office has used it yet. That is the next step, followed by more states' forms, Hindi and Bengali, and one faster GPU.
 
-The FIR dataset's licence (MIT text) allows this use. Names are removed from everything we publish, sexual-offence cases were excluded, and uploaded pages stay on the user's machine.
+The FIR dataset's licence (MIT text) allows this use. We removed names, left out sexual-offence cases, and keep uploads on the user's machine.

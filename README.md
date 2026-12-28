@@ -2,7 +2,7 @@
 
 **Reads a handwritten police report and the bail order, and shows what could hold up release. It tells you when it is not sure.**
 
-In 2025 the Supreme Court of India ordered Rs 5 lakh in interim compensation for a man who stayed in jail 28 days after bail because a sub-section was missing from his release papers ([LiveLaw](https://www.livelaw.in/top-stories/supreme-court-slams-up-govt-for-not-releasing-prisoner-over-clerical-omission-in-bail-order-5-lakh-interim-compensation-295703)). A clerk can't catch an error that nobody flags. Bail Check compares the police station, FIR number, year and offence sections on both papers, down to the sub-section, and drafts a request to correct the order.
+In 2025 the Supreme Court of India ordered Rs 5 lakh in interim compensation for a man who stayed in jail 28 days after bail because a sub-section was missing from his release papers ([LiveLaw](https://www.livelaw.in/top-stories/supreme-court-slams-up-govt-for-not-releasing-prisoner-over-clerical-omission-in-bail-order-5-lakh-interim-compensation-295703)). A clerk can't catch an error that nobody flags. An advocate we asked agreed that this problem has happened in the past. Bail Check compares the police station, FIR number, year and offence sections on both papers, down to the sub-section, and drafts a request to correct the order.
 
 ![The app's result for a made-up case: section 506 is in the handwritten police report but missing from the bail order.](docs/app.jpg)
 
@@ -32,7 +32,7 @@ bash run_gpu.sh --live         # the app, now with uploads (JPG, PNG or PDF)
 bash run_gpu.sh --pages report.jpg order.jpg     # or print the result for two pages
 ```
 
-Reading one case takes about four minutes on two T4s. Pages stay on your machine.
+Reading one case takes about four minutes on two T4s. Pages stay on your machine. At Indian cloud prices for two T4s (Rs 60 an hour before tax), it costs about Rs 2 a page.
 
 ## Reproduce the numbers
 

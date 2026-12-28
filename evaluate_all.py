@@ -3,7 +3,7 @@
   python evaluate_all.py --read   reads our own made-up pages again on this machine's GPUs first (several hours on 2 x T4)
 The 146 real reports are scored from saved readings with everything except the scored fields removed, because the pages name real people."""
 import json, os, subprocess, sys, statistics
-H = os.path.dirname(os.path.abspath(__file__)); B = os.path.join(H, 'benchmark'); env = dict(os.environ, PYTHONPATH=os.pathsep.join([H, os.path.join(H, 'core')]), PYTHONDONTWRITEBYTECODE='1'); PRICE = os.environ.get('GPU_PRICE', '0.89')
+H = os.path.dirname(os.path.abspath(__file__)); B = os.path.join(H, 'benchmark'); env = dict(os.environ, PYTHONPATH=os.pathsep.join([H, os.path.join(H, 'core')]), PYTHONDONTWRITEBYTECODE='1'); PRICE = os.environ.get('GPU_PRICE', '60')
 def run(title, *a, cwd=H):
     print('\n' + '=' * 100 + f'\n{title}\n' + '=' * 100, flush=True)
     if subprocess.run([sys.executable, *a], cwd=cwd, env=env).returncode: sys.exit(f'FAILED: {title}')
@@ -20,4 +20,4 @@ for s, t in own:
 if os.path.exists(f'{H}/hand/answers_4.json'): run('COMPRESSION, whole pipeline: OWN PAGES 2 again with Patram at 4-bit', 'evaluate.py', '--set', 'hand', '-v', '--price', PRICE, '--saved', 'answers_4.json')
 p = f'{B}/compression.json'
 if os.path.exists(p): run('COMPRESSION: accuracy, speed and memory of Patram at full size, 8-bit and 4-bit', 'compress_score.py', cwd=B)
-print(f'\nCost uses ${PRICE} an hour for two T4 cards and a small server. Set GPU_PRICE to change it.')
+print(f'\nCost uses Rs {PRICE} an hour: two T4 cards at Rs 30 each, before tax, E2E Networks list price on 28 Dec 2026. Set GPU_PRICE (rupees an hour) to change it.')
