@@ -27,7 +27,7 @@ Most delays have other causes. In 2023 the Supreme Court recorded 5,000 undertri
 
 `python evaluate_all.py` prints these scores from saved readings (our own documents in three sets, added up here). We trained no model. Rules were fixed on 53 development reports, plus how often each section appears in 153 others. None are in the test set.
 
-**Public benchmark:** 146 real handwritten FIRs ([ICDAR 2023](https://github.com/LegalDocumentProcessing/FIR_Dataset_ICDAR2023)), full-size Patram, scored once. We then paired each with a made-up bail order and planted a mistake in half.
+**Public benchmark:** 146 real handwritten FIRs ([ICDAR 2023](https://github.com/LegalDocumentProcessing/FIR_Dataset_ICDAR2023)), full-size Patram, scored once. To test the comparison, we built a typed bail order for each. The report's real station, FIR number, year and offences went into the fields of a court-order layout, with fictional names, dates and bond. We gave the pages the look of a scan, photocopy or phone photo, and planted one mistake in half.
 
 | | Patram asked once | Bail Check |
 |---|---|---|
@@ -45,7 +45,7 @@ Most delays have other causes. In 2023 the Supreme Court recorded 5,000 undertri
 
 Bail Check names fewer mistakes because it won't claim one from a value it hasn't confirmed. The gain from 23% to 73% is far beyond chance (p < 0.001). With the same method, Qwen alone got 98 reports fully right. GLM-OCR got 102 section lists right against Patram's 121, and Tesseract 0.
 
-**Our own documents:** 40 made-up pairs (80 pages), 8-bit Patram. 10 pairs use real handwriting and 10 use the new criminal law (BNS).
+**Our own documents:** 40 pairs (80 pages), read by 8-bit Patram. We filled the fields of the police form and a court-order layout with fictional cases. In 10 reports the writing is a person's own, photographed on paper and placed on the form. The other 30 use handwriting fonts, and 6 of those use the new criminal law (BNS).
 
 | Right, of those readable | Station | FIR number | Year | Sections | Bond | Sureties |
 |---|---|---|---|---|---|---|
@@ -87,6 +87,6 @@ For scale, Delhi's legal services authority pays a panel lawyer [Rs 1,350 per ba
 
 ## Limits and next steps
 
-We tested one form, from one police district, in English. All bail orders are made up, since real ones aren't public, and so are the BNS pages. The FIR number rule was tested only on edited readings. Names aren't compared yet, so the 2020 error would be missed. No legal aid office has used it yet. Next: a legal aid trial, name checks, more states' forms, Hindi and Bengali, and the wider verification tool Advocate Gaurav described.
+We tested one form, from one police district, in English. We had no real bail orders to test on, so every order is one we built as described above. The BNS pages are fictional cases too. The FIR number rule was tested only on edited readings. Names aren't compared yet, so the 2020 error would be missed. No legal aid office has used it yet. Next: a legal aid trial, name checks, more states' forms, Hindi and Bengali, and the wider verification tool Advocate Gaurav described.
 
 The dataset's licence (MIT text) allows this use. We removed names and left out sexual-offence cases. Uploads stay on the user's machine.

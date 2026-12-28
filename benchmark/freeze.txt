@@ -100,3 +100,6 @@ b000f603a3b87de6533272d043d76bdfbafa055c91142114ef7f4b00ccbb24fc  demo/static/in
 
 2026-12-28 22:22 IST one line of screen text removed; reading and scoring rules unchanged
 010d87c8c91ae73da6213f2110b12ac233dde0e1dbc0c0c205a40f7c0d5b4589  demo/static/index.html
+
+2026-12-28 22:25 IST wording on the home screen only; reading and scoring rules unchanged
+67790d844ea1b3a45e70add2f2443876de3954589906423a00a858be1af889c6  demo/static/index.html

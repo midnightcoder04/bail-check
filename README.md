@@ -4,7 +4,7 @@
 
 In 2025 the Supreme Court of India ordered Rs 5 lakh in interim compensation for a man who stayed in jail 28 days after bail because a sub-section was missing from his release papers ([LiveLaw](https://www.livelaw.in/top-stories/supreme-court-slams-up-govt-for-not-releasing-prisoner-over-clerical-omission-in-bail-order-5-lakh-interim-compensation-295703)). A clerk can't catch an error that nobody flags. Advocate Gaurav, who saw the result screen, agreed that this problem has happened in the past, and sees potential in it as part of a verification system that makes legal papers easy for ordinary people to understand and act on. Bail Check compares the police station, FIR number, year and offence sections on both papers, down to the sub-section, and drafts a request to correct the order.
 
-![The app's result for a made-up case: section 506 is in the handwritten police report but missing from the bail order.](docs/app.jpg)
+![The app's result for a sample case with fictional details: section 506 is in the handwritten police report but missing from the bail order.](docs/app.jpg)
 
 It is made for district legal aid offices. Most people who stay in jail after getting bail are held up by sureties and bail conditions, not typing errors, so it also lists the bond, sureties and conditions still to be met.
 
@@ -17,7 +17,7 @@ pip install pillow
 python app.py
 ```
 
-Open http://localhost:8765 and pick a case. The eight sample cases are made up. Their readings came from Patram on two Tesla T4 cards and were saved.
+Open http://localhost:8765 and pick a case. The eight sample cases are fictional, filled into the fields of the police form and a court-order layout. Their readings came from Patram on two Tesla T4 cards and were saved.
 
 ## Read your own pages
 
@@ -58,7 +58,7 @@ This prints every result in [WRITEUP.md](WRITEUP.md) from the saved readings in 
 | `app.py`, `static/`, `worker.py` | The app and the two model processes |
 | `evaluate_all.py` | Prints every number |
 | `benchmark/` | Saved readings and answer key for the 146 real reports, and `freeze.txt`, our log of what was fixed when |
-| `own/`, `hand/`, `new/` | Our own made-up pages with answers |
+| `own/`, `hand/`, `new/` | The 40 pairs we built, with answers |
 | `make_*.py`, `place_hand.py` | How those pages were made |
 
 ## Know its limits
@@ -66,10 +66,21 @@ This prints every result in [WRITEUP.md](WRITEUP.md) from the saved readings in 
 - **"Accepted" does not mean certain.** About 1 in 10 of the real reports accepted in full still had an error. Always compare with the page.
 - It was built and tested on one form: the West Bengal FIR form from the Bidhannagar police district. Elsewhere, choose "Somewhere else" and the station will always go to a person.
 - English only.
-- The new law (BNS) and bracketed sub-sections were tested only on made-up pages.
-- Bail orders were all made up by us, because real ones are not public.
+- The new law (BNS) and bracketed sub-sections were tested only on pages we built.
+- We had no real bail orders to test on. Every order is one we built, as described below.
 - The FIR number ("P.S. Case No." on West Bengal orders) is not the court's own case number. If the order doesn't clearly label the number, a person has to confirm it.
 - This is a reading aid, not legal advice. Free legal aid in India: call 15100 (NALSA).
+
+## How the test documents were made
+
+| Set | Police report | Bail order |
+|---|---|---|
+| 146 public reports | Real handwritten FIRs from the ICDAR 2023 dataset | Built by us. The report's real station, FIR number, year and offences are typed into a court-order layout. Names, dates and bond are fictional. Half carry one planted mistake |
+| `own/`, 20 pairs | The police form, filled in with fictional details in handwriting fonts. Some fields are smudged or left blank on purpose | The same fictional details, typed into the court-order layout |
+| `hand/`, 10 pairs | Fictional details written by a person on paper, photographed, and placed on the form | As above |
+| `new/`, 10 pairs | As `own/`, with the new law (BNS) in 6 and other Acts and lookalike sections in 4 | As above |
+
+Our pages were also given the look of a scan, a photocopy or a phone photo. Each one says it is a specimen.
 
 ## Data and privacy
 
