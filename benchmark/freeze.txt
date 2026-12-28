@@ -97,3 +97,6 @@ ccac6c8461b1ab462a104ff63046d0d8392d1b2bbe4622a67bae222a0f9b43c1  demo/release.p
 
 2026-12-28 22:10 IST screen layout only; reading and scoring rules unchanged
 b000f603a3b87de6533272d043d76bdfbafa055c91142114ef7f4b00ccbb24fc  demo/static/index.html
+
+2026-12-28 22:22 IST one line of screen text removed; reading and scoring rules unchanged
+010d87c8c91ae73da6213f2110b12ac233dde0e1dbc0c0c205a40f7c0d5b4589  demo/static/index.html
