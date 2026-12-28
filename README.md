@@ -2,6 +2,8 @@
 
 **Reads a handwritten police report and the bail order, and shows what could hold up release. It tells you when it is not sure.**
 
+**[Open the live site](https://midnightcoder04.github.io/bail-check/)** to try the eight sample cases in your browser. Nothing to install.
+
 In 2025 the Supreme Court of India ordered Rs 5 lakh in interim compensation for a man who stayed in jail 28 days after bail because a sub-section was missing from his release papers ([LiveLaw](https://www.livelaw.in/top-stories/supreme-court-slams-up-govt-for-not-releasing-prisoner-over-clerical-omission-in-bail-order-5-lakh-interim-compensation-295703)). A clerk can't catch an error that nobody flags. Advocate Gaurav, who saw the result screen, agreed that this problem has happened in the past, and sees potential in it as part of a verification system that makes legal papers easy for ordinary people to understand and act on. Bail Check compares the police station, FIR number, year and offence sections on both papers, down to the sub-section, and drafts a request to correct the order.
 
 ![The app's result for a sample case with fictional details: section 506 is in the handwritten police report but missing from the bail order.](docs/app.jpg)
@@ -11,6 +13,8 @@ It is made for district legal aid offices. Most people who stay in jail after ge
 Patram Innovision Hackathon, Track 4 (Built for Bharat). Patram1.5-7B does the document reading.
 
 ## Try it without a GPU
+
+The [live site](https://midnightcoder04.github.io/bail-check/) has the same eight cases with their saved readings. Uploads are off there, because reading new pages needs a GPU. To run it on your own computer:
 
 ```bash
 pip install pillow
